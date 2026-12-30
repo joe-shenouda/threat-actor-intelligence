@@ -521,6 +521,14 @@
       .actor-card.clickable { cursor:pointer; }
       .intel-hint { color:var(--accent); font-size:12px; font-weight:600; margin-top:4px; opacity:.85; }
       .actor-card.clickable:hover .intel-hint { opacity:1; }
+      .attack-chip { display:inline-block; margin-top:4px; padding:2px 8px; border:1px solid rgba(88,166,255,.35); border-radius:999px; font-size:10px; letter-spacing:.3px; color:var(--accent); background:rgba(88,166,255,.08); }
+      .attack-source { font-size:12px; color:var(--text-secondary); margin-bottom:10px; line-height:1.55; }
+      .attack-source a { color:var(--accent); text-decoration:none; }
+      .attack-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:10px; margin-top:8px; }
+      .attack-box { background:var(--bg-dark); border:1px solid var(--border); border-radius:8px; padding:10px 12px; }
+      .attack-box h4 { font-size:11px; text-transform:uppercase; letter-spacing:.4px; color:var(--text-secondary); margin-bottom:6px; }
+      .attack-box .attack-item { font-size:12px; color:var(--text-primary); line-height:1.55; }
+      .attack-box .attack-item span { color:var(--text-secondary); font-family:ui-monospace,monospace; font-size:11px; }
       /* modal */
       .modal-overlay {
         position:fixed; inset:0; background:rgba(1,4,9,.75); backdrop-filter:blur(4px);
@@ -613,6 +621,15 @@
       @media (max-width:768px){ .whats-new{ max-width:100%; } .hero-banner{ padding:14px 16px; } }
         .source-audit-note { font-size:12px; color:var(--text-secondary); margin:-2px 0 8px; }
       @media (max-width:768px){ .header{ position:static; } .filters{ position:static; } }
+      /* Keep long unbreakable card values from expanding the mobile grid. */
+      .actors-grid { grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr)); }
+      .actor-card { min-width:0; }
+      .actor-card-body > div { min-width:0; }
+      .actor-card-body .value { min-width:0; }
+      @media (max-width:768px){
+        .actors-grid { grid-template-columns:minmax(0,1fr); }
+        .actor-card-body .value { white-space:normal; overflow-wrap:anywhere; }
+      }
       </style>
     <meta property="og:image" content="https://www.shenouda.nl/og/v2/threat-actor.png">
     <meta property="og:image:width" content="1200">
@@ -699,6 +716,13 @@
 <option value="estimated">Estimated Last Seen</option>
 </select>
 </div>
+<div class="filter-item" style="flex:0 1 190px; min-width:150px;">
+<select id="attackSelect">
+<option value="">Any ATT&amp;CK Mapping</option>
+<option value="mapped">Mapped to MITRE ATT&amp;CK</option>
+<option value="unmapped">Not mapped to ATT&amp;CK</option>
+</select>
+</div>
 <div class="filter-item">
 <select id="sortSelect">
 <option value="incidents_desc">Sort by Incidents (High to Low)</option>
@@ -720,12 +744,14 @@
 <button class="qf-btn" data-qf="high">🔴 High Sophistication</button>
 <button class="qf-btn" data-qf="ransomware">💰 Ransomware</button>
 <button class="qf-btn" data-qf="apt">🛰️ Nation-State / APT</button>
+<button class="qf-btn" data-qf="attack">🎯 MITRE ATT&amp;CK Mapped</button>
 <button class="qf-btn" data-qf="clear">Reset</button>
 </div>
 </div>
 <div class="hb-badges">
 <div class="hb-badge" id="verifiedBadge">427 verified Last Seen dates</div>
 <div class="hb-badge" id="mergedBadge">766 profiles with cited sources</div>
+<div class="hb-badge" id="attackBadge" style="display:none"></div>
 </div>
 </div>
 <main class="main">
@@ -761,6 +787,7 @@
 <li>Severity, status, targets and notable campaigns reflect open-source reporting through Dec-2026 (2025-2026).</li>
 <li>Incident counts are tracked / observed figures, not exhaustive victim totals. For ransomware and extortion operations they are taken from a single public breach tracker and re-checked each month; for other actor classes they are analyst tallies.</li><li>Every profile links the reporting it was built from. 766 of 766 actors currently carry cited sources.</li>
 <li>Every actor now carries a "Last Seen" date. "Verified" means it's grounded in a specific cited event; "Est." means it's a best-available estimate derived from the actor's tracked status where public reporting doesn't specify an exact date.</li>
+<li>MITRE ATT&amp;CK mappings are matched by exact name or alias against the official Enterprise STIX collection (v20.2, commit 1a83e72, 30 December 2026). Unmatched or ambiguous names stay unmapped, and malware and tools come only from explicit STIX uses relationships.</li>
 <li>Click any actor for a full intelligence profile and research links.</li>
 </ul>
 </div>
@@ -802,6 +829,8 @@
       let selectedStatus = '';
       let selectedYear = '';
       let selectedPrecision = '';
+      let selectedAttack = '';
+      let attackMapping = null;
       let sortBy = 'incidents_desc';
       let viewMode = 'grid';
 
@@ -818,6 +847,7 @@
       const statusSelect = document.getElementById('statusSelect');
       const yearSelect = document.getElementById('yearSelect');
       const precisionSelect = document.getElementById('precisionSelect');
+      const attackSelect = document.getElementById('attackSelect');
       const sortSelect = document.getElementById('sortSelect');
       const gridViewBtn = document.getElementById('gridViewBtn');
       const chartViewBtn = document.getElementById('chartViewBtn');
@@ -904,6 +934,7 @@
 
       function openDetail(actor) {
         lastFocusedEl = document.activeElement;
+        const attackEntry = attackMapping && attackMapping.entries ? attackMapping.entries[actor.id] : null;
         const status = actor.status || 'Tracked';
         const sCls = status.toLowerCase().replace(/[^a-z]/g, '');
         modalTitleEl.innerHTML = escapeHtml(actor.name) +
@@ -924,6 +955,21 @@
           html += '<div class="cell"><div class="k">' + escapeHtml(k) + '</div><div class="v">' + escapeHtml(v) + '</div></div>';
         });
         html += '</div>';
+
+        if (attackEntry) {
+          const source = attackMapping.source || {};
+          const software = attackEntry.software || [];
+          const renderSoftware = (items) => {
+            if (!items.length) return '<div class="attack-item">None recorded in STIX uses relationships.</div>';
+            let out = items.slice(0, 12).map(s => '<div class="attack-item">' + escapeHtml(s.name) + ' <span>' + escapeHtml(s.id || '') + '</span></div>').join('');
+            if (items.length > 12) out += '<div class="attack-item">+' + (items.length - 12) + ' more on the ATT&amp;CK group page.</div>';
+            return out;
+          };
+          html += '<div class="modal-section"><h3>MITRE ATT&amp;CK Enterprise</h3>' +
+            '<p class="attack-source">Matched by exact name or alias to <a href="' + escapeAttr(attackEntry.url) + '" target="_blank" rel="noopener">' + escapeHtml(attackEntry.attackId + ' · ' + attackEntry.attackName) + ' ↗</a>. Matched on <strong>' + escapeHtml(attackEntry.matchedOn) + '</strong>. Source: ATT&amp;CK Enterprise v' + escapeHtml(source.attackVersion || '') + ', collection modified ' + escapeHtml((source.collectionModified || '').slice(0, 10)) + ', commit ' + escapeHtml((source.commit || '').slice(0, 7)) + '.</p>' +
+            '<div class="attack-grid"><div class="attack-box"><h4>Malware (' + software.filter(s => s.type === 'malware').length + ')</h4>' + renderSoftware(software.filter(s => s.type === 'malware')) + '</div>' +
+            '<div class="attack-box"><h4>Tools (' + software.filter(s => s.type === 'tool').length + ')</h4>' + renderSoftware(software.filter(s => s.type === 'tool')) + '</div></div></div>';
+        }
 
         if (actor.summary) {
           html += '<div class="modal-section"><h3>Overview</h3><p>' + escapeHtml(actor.summary) + '</p></div>';
@@ -1055,17 +1101,20 @@
             // Shared filter predicate (used by grid toggle, chart, export)
       function matchActor(actor) {
         const searchLower = searchTerm.toLowerCase();
+        const attack = attackMapping && attackMapping.entries ? attackMapping.entries[actor.id] : null;
         const matchesSearch = searchLower === '' ||
           actor.name.toLowerCase().includes(searchLower) ||
           (actor.type || '').toLowerCase().includes(searchLower) ||
-          (actor.aliases || []).some(alias => alias.toLowerCase().includes(searchLower));
+          (actor.aliases || []).some(alias => alias.toLowerCase().includes(searchLower)) ||
+          (attack && ((attack.attackName || '').toLowerCase().includes(searchLower) || (attack.attackId || '').toLowerCase().includes(searchLower)));
         const matchesOrigin = selectedOrigin === '' || actor.origin === selectedOrigin;
         const matchesType = selectedType === '' || actor.type === selectedType;
         const matchesSophistication = selectedSophistication === '' || actor.sophistication === selectedSophistication;
         const matchesStatus = selectedStatus === '' || (actor.status || 'Tracked') === selectedStatus;
         const matchesYear = selectedYear === '' || String(actor.lastSeen || '').indexOf(selectedYear) > -1;
         const matchesPrecision = selectedPrecision === '' || (actor.lastSeenPrecision || 'estimated') === selectedPrecision;
-        return matchesSearch && matchesOrigin && matchesType && matchesSophistication && matchesStatus && matchesYear && matchesPrecision;
+        const matchesAttack = selectedAttack === '' || (selectedAttack === 'mapped' ? !!attack : !attack);
+        return matchesSearch && matchesOrigin && matchesType && matchesSophistication && matchesStatus && matchesYear && matchesPrecision && matchesAttack;
       }
 
       // Shared sort comparator
@@ -1170,6 +1219,7 @@
             <div class="actor-card-header-badges">
               <span class="actor-sophistication">${escapeHtml(actor.sophistication)} Sophistication</span>
               <span class="status-badge s-${(actor.status||'Tracked').toLowerCase().replace(/[^a-z]/g,'')}">${escapeHtml(actor.status||'Tracked')}</span>
+              ${(attackMapping && attackMapping.entries && attackMapping.entries[actor.id]) ? '<span class="attack-chip">ATT&amp;CK ' + escapeHtml(attackMapping.entries[actor.id].attackId) + '</span>' : ''}
             </div>
           </div>
         `;
@@ -1377,6 +1427,12 @@
         const verifiedCount = allActors.filter(a => a.lastSeenPrecision === 'verified').length;
         const vb = document.getElementById('verifiedBadge');
         if (vb) vb.textContent = verifiedCount.toLocaleString() + ' verified Last Seen dates';
+        const ab = document.getElementById('attackBadge');
+        if (ab && attackMapping && attackMapping.summary) {
+          ab.textContent = attackMapping.summary.matchedActors.toLocaleString() + ' mapped to MITRE ATT&CK';
+          ab.title = 'ATT&CK Enterprise v' + (attackMapping.source && attackMapping.source.attackVersion ? attackMapping.source.attackVersion : '') + '; exact name or alias matching only';
+          ab.style.display = '';
+        }
       }
 
       // ----- Quick filter chips (hero banner) -----
@@ -1398,12 +1454,14 @@
           selectedStatus = '';
           selectedYear = '';
           selectedPrecision = '';
+          selectedAttack = '';
           originSelect.value = '';
           typeSelect.value = '';
           sophisticationSelect.value = '';
           statusSelect.value = '';
           if (yearSelect) yearSelect.value = '';
           if (precisionSelect) precisionSelect.value = '';
+          if (attackSelect) attackSelect.value = '';
           sortBy = 'incidents_desc';
           sortSelect.value = 'incidents_desc';
           if (qf === 'recent') {
@@ -1425,6 +1483,10 @@
           } else if (qf === 'apt') {
             selectedType = 'APT';
             typeSelect.value = 'APT';
+            btn.classList.add('active');
+          } else if (qf === 'attack') {
+            selectedAttack = 'mapped';
+            if (attackSelect) attackSelect.value = 'mapped';
             btn.classList.add('active');
           }
           updateUI();
@@ -1469,6 +1531,11 @@
         updateUI();
       });
 
+      if (attackSelect) attackSelect.addEventListener('change', (e) => {
+        selectedAttack = e.target.value;
+        updateUI();
+      });
+
       sortSelect.addEventListener('change', (e) => {
         sortBy = e.target.value;
         updateUI();
@@ -1480,6 +1547,12 @@
           const res = await fetch('intel-data.json', { cache: 'no-cache' });
           if (!res.ok) throw new Error('HTTP ' + res.status);
           allActors = await res.json();
+          try {
+            const attackRes = await fetch('attack_mapping.json', { cache: 'no-cache' });
+            if (attackRes.ok) attackMapping = await attackRes.json();
+          } catch (attackErr) {
+            attackMapping = null;
+          }
         LATEST_SCORE = allActors.reduce((m, a) => Math.max(m, lastSeenScore(a)), 0);
         } catch (err) {
           actorsGridEl.innerHTML = '<div style="padding:48px 16px;color:var(--text-secondary);grid-column:1/-1;text-align:center">' +

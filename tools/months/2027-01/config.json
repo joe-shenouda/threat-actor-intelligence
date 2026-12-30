@@ -1,0 +1,12 @@
+{
+ "month": "2027-01",
+ "draft": true,
+ "month_title": "January 2027 Refresh",
+ "new_actors": "tools/months/2027-01/new_actors.json",
+ "updates_existing": "tools/months/2027-01/updates_existing.json",
+ "tracker_evidence": "tools/months/2027-01/tracker_evidence.json",
+ "tracker_skip": [],
+ "tracker_manual": {},
+ "prune_ledger": "tools/dead_urls.json",
+ "copy": "tools/months/2027-01/copy.json"
+}

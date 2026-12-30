@@ -1,0 +1,11 @@
+{
+ "status_pill": "Intel refreshed monthly",
+ "month_title": "January 2027 Refresh",
+ "whats_new": "✨ <strong>What's new:</strong> DRAFT TEMPLATE. Replace this text with verified January 2027 additions, re-based tracker profiles and enforcement actions after the research inputs are filled in. <strong>{WITH_SRC} profiles now link their research sources directly.</strong>",
+ "hero_paragraph": "<strong>{N} threat actors</strong> across {TYPES} actor types and {ORIGINS} origins, carrying {INC} tracked incidents. DRAFT TEMPLATE: replace this paragraph with the verified January 2027 summary once the month's inputs are complete. Every one of the {N} profiles links straight to the reporting it was built from.",
+ "meta_description": "Track {N} global cyber threat actors including ransomware gangs, nation-state APTs and e-crime groups, with severity, targets, campaigns and cited sources.",
+ "og_description": "Track {N} cyber threat actors including ransomware, nation-state APTs and e-crime, with severity, targets, campaigns and sources.",
+ "twitter_description": "Track {N} cyber threat actors including ransomware, nation-state APTs and e-crime, with severity, targets, campaigns and sources.",
+ "cutoff_short": "Jan-2027",
+ "previous_cutoff_short": "Dec-2026"
+}

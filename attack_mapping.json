@@ -1,0 +1,8109 @@
+{
+  "schema": 1,
+  "snapshot": "2026-12-30",
+  "source": {
+    "repository": "https://github.com/mitre-attack/attack-stix-data",
+    "collection": "enterprise-attack/enterprise-attack.json",
+    "commit": "1a83e72713353005cd271abcf6a7ff18dae2e80f",
+    "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/1a83e72713353005cd271abcf6a7ff18dae2e80f/enterprise-attack/enterprise-attack.json",
+    "specVersion": "2.1",
+    "attackVersion": "20.2",
+    "collectionModified": "2026-12-23T17:20:18.575Z",
+    "rawSha256": "3c1241303e9bac247574e1754c37cb0c21358b322fa95e6475c454c279b0a577",
+    "rawBytes": 55674127
+  },
+  "matchingRule": "Exact equality after Unicode NFKD, ASCII folding, lowercasing and removal of every non-alphanumeric character. Only active intrusion-set names and aliases. Multi-group collisions are recorded as ambiguous and left unmapped. Malware and tools come only from explicit STIX uses relationships.",
+  "summary": {
+    "actors": 766,
+    "matchedActors": 156,
+    "unmatchedActors": 609,
+    "ambiguousActors": 1,
+    "activeAttackGroups": 180,
+    "excludedRevokedOrDeprecatedGroups": 15,
+    "matchedAttackGroups": 149,
+    "softwareLinks": 1156,
+    "malwareLinks": 683,
+    "toolLinks": 473
+  },
+  "ambiguous": [
+    {
+      "actorId": "Fishmaster-752",
+      "actorName": "Fishmaster",
+      "candidates": [
+        "G0143",
+        "G1006"
+      ]
+    }
+  ],
+  "entries": {
+    "APT1-597": {
+      "attackId": "G0006",
+      "attackName": "APT1",
+      "url": "https://attack.mitre.org/groups/G0006/",
+      "matchedOn": "APT1",
+      "aliases": [
+        "APT1",
+        "Comment Crew",
+        "Comment Group",
+        "Comment Panda"
+      ],
+      "modified": "2026-07-31T18:47:59.697Z",
+      "software": [
+        {
+          "id": "S0012",
+          "name": "PoisonIvy",
+          "type": "malware"
+        },
+        {
+          "id": "S0017",
+          "name": "BISCUIT",
+          "type": "malware"
+        },
+        {
+          "id": "S0025",
+          "name": "CALENDAR",
+          "type": "malware"
+        },
+        {
+          "id": "S0026",
+          "name": "GLOOXMAIL",
+          "type": "malware"
+        },
+        {
+          "id": "S0109",
+          "name": "WEBC2",
+          "type": "malware"
+        },
+        {
+          "id": "S0345",
+          "name": "Seasalt",
+          "type": "malware"
+        },
+        {
+          "id": "S0002",
+          "name": "Mimikatz",
+          "type": "tool"
+        },
+        {
+          "id": "S0006",
+          "name": "pwdump",
+          "type": "tool"
+        },
+        {
+          "id": "S0008",
+          "name": "gsecdump",
+          "type": "tool"
+        },
+        {
+          "id": "S0029",
+          "name": "PsExec",
+          "type": "tool"
+        },
+        {
+          "id": "S0039",
+          "name": "Net",
+          "type": "tool"
+        },
+        {
+          "id": "S0057",
+          "name": "Tasklist",
+          "type": "tool"
+        },
+        {
+          "id": "S0100",
+          "name": "ipconfig",
+          "type": "tool"
+        },
+        {
+          "id": "S0119",
+          "name": "Cachedump",
+          "type": "tool"
+        },
+        {
+          "id": "S0121",
+          "name": "Lslsass",
+          "type": "tool"
+        },
+        {
+          "id": "S0122",
+          "name": "Pass-The-Hash Toolkit",
+          "type": "tool"
+        },
+        {
+          "id": "S0123",
+          "name": "xCmd",
+          "type": "tool"
+        }
+      ]
+    },
+    "APT10-188": {
+      "attackId": "G0045",
+      "attackName": "menuPass",
+      "url": "https://attack.mitre.org/groups/G0045/",
+      "matchedOn": "APT10",
+      "aliases": [
+        "menuPass",
+        "Cicada",
+        "POTASSIUM",
+        "Stone Panda",
+        "APT10",
+        "Red Apollo",
+        "CVNX",
+        "HOGFISH",
+        "BRONZE RIVERSIDE"
+      ],
+      "modified": "2026-07-31T18:47:42.898Z",
+      "software": [
+        {
+          "id": "S0012",
+          "name": "PoisonIvy",
+          "type": "malware"
+        },
+        {
+          "id": "S0013",
+          "name": "PlugX",
+          "type": "malware"
+        },
+        {
+          "id": "S0144",
+          "name": "ChChes",
+          "type": "malware"
+        },
+        {
+          "id": "S0152",
+          "name": "EvilGrab",
+          "type": "malware"
+        },
+        {
+          "id": "S0153",
+          "name": "RedLeaves",
+          "type": "malware"
+        },
+        {
+          "id": "S0154",
+          "name": "Cobalt Strike",
+          "type": "malware"
+        },
+        {
+          "id": "S0159",
+          "name": "SNUGRIDE",
+          "type": "malware"
+        },
+        {
+          "id": "S0275",
+          "name": "UPPERCUT",
+          "type": "malware"
+        },
+        {
+          "id": "S0624",
+          "name": "Ecipekac",
+          "type": "malware"
+        },
+        {
+          "id": "S0626",
+          "name": "P8RAT",
+          "type": "malware"
+        },
+        {
+          "id": "S0627",
+          "name": "SodaMaster",
+          "type": "malware"
+        },
+        {
+          "id": "S0628",
+          "name": "FYAnti",
+          "type": "malware"
+        },
+        {
+          "id": "S1097",
+          "name": "HUI Loader",
+          "type": "malware"
+        },
+        {
+          "id": "S0002",
+          "name": "Mimikatz",
+          "type": "tool"
+        },
+        {
+          "id": "S0006",
+          "name": "pwdump",
+          "type": "tool"
+        },
+        {
+          "id": "S0029",
+          "name": "PsExec",
+          "type": "tool"
+        },
+        {
+          "id": "S0039",
+          "name": "Net",
+          "type": "tool"
+        },
+        {
+          "id": "S0097",
+          "name": "Ping",
+          "type": "tool"
+        },
+        {
+          "id": "S0106",
+          "name": "cmd",
+          "type": "tool"
+        },
+        {
+          "id": "S0160",
+          "name": "certutil",
+          "type": "tool"
+        },
+        {
+          "id": "S0194",
+          "name": "PowerSploit",
+          "type": "tool"
+        },
+        {
+          "id": "S0262",
+          "name": "QuasarRAT",
+          "type": "tool"
+        },
+        {
+          "id": "S0357",
+          "name": "Impacket",
+          "type": "tool"
+        },
+        {
+          "id": "S0404",
+          "name": "esentutl",
+          "type": "tool"
+        },
+        {
+          "id": "S0552",
+          "name": "AdFind",
+          "type": "tool"
+        }
+      ]
+    },
+    "APT12-486": {
+      "attackId": "G0005",
+      "attackName": "APT12",
+      "url": "https://attack.mitre.org/groups/G0005/",
+      "matchedOn": "APT12",
+      "aliases": [
+        "APT12",
+        "IXESHE",
+        "DynCalc",
+        "Numbered Panda",
+        "DNSCALC"
+      ],
+      "modified": "2026-07-31T18:48:17.463Z",
+      "software": [
+        {
+          "id": "S0003",
+          "name": "RIPTIDE",
+          "type": "malware"
+        },
+        {
+          "id": "S0015",
+          "name": "Ixeshe",
+          "type": "malware"
+        },
+        {
+          "id": "S0040",
+          "name": "HTRAN",
+          "type": "tool"
+        }
+      ]
+    },
+    "APT15-682": {
+      "attackId": "G0004",
+      "attackName": "Ke3chang",
+      "url": "https://attack.mitre.org/groups/G0004/",
+      "matchedOn": "APT15",
+      "aliases": [
+        "Ke3chang",
+        "APT15",
+        "Mirage",
+        "Vixen Panda",
+        "GREF",
+        "Playful Dragon",
+        "RoyalAPT",
+        "NICKEL",
+        "Nylon Typhoon"
+      ],
+      "modified": "2026-07-31T18:47:59.619Z",
+      "software": [
+        {
+          "id": "S0280",
+          "name": "MirageFox",
+          "type": "malware"
+        },
+        {
+          "id": "S0439",
+          "name": "Okrum",
+          "type": "malware"
+        },
+        {
+          "id": "S0691",
+          "name": "Neoichor",
+          "type": "malware"
+        },
+        {
+          "id": "S0002",
+          "name": "Mimikatz",
+          "type": "tool"
+        },
+        {
+          "id": "S0039",
+          "name": "Net",
+          "type": "tool"
+        },
+        {
+          "id": "S0057",
+          "name": "Tasklist",
+          "type": "tool"
+        },
+        {
+          "id": "S0096",
+          "name": "Systeminfo",
+          "type": "tool"
+        },
+        {
+          "id": "S0097",
+          "name": "Ping",
+          "type": "tool"
+        },
+        {
+          "id": "S0100",
+          "name": "ipconfig",
+          "type": "tool"
+        },
+        {
+          "id": "S0104",
+          "name": "netstat",
+          "type": "tool"
+        },
+        {
+          "id": "S0227",
+          "name": "spwebmember",
+          "type": "tool"
+        }
+      ]
+    },
+    "APT16-208": {
+      "attackId": "G0023",
+      "attackName": "APT16",
+      "url": "https://attack.mitre.org/groups/G0023/",
+      "matchedOn": "APT16",
+      "aliases": [
+        "APT16"
+      ],
+      "modified": "2026-07-31T18:48:21.512Z",
+      "software": [
+        {
+          "id": "S0064",
+          "name": "ELMER",
+          "type": "malware"
+        }
+      ]
+    },
+    "APT17-303": {
+      "attackId": "G0025",
+      "attackName": "APT17",
+      "url": "https://attack.mitre.org/groups/G0025/",
+      "matchedOn": "APT17",
+      "aliases": [
+        "APT17",
+        "Deputy Dog"
+      ],
+      "modified": "2026-07-31T18:47:36.723Z",
+      "software": [
+        {
+          "id": "S0069",
+          "name": "BLACKCOFFEE",
+          "type": "malware"
+        }
+      ]
+    },
+    "APT18-604": {
+      "attackId": "G0026",
+      "attackName": "APT18",
+      "url": "https://attack.mitre.org/groups/G0026/",
+      "matchedOn": "APT18",
+      "aliases": [
+        "APT18",
+        "TG-0416",
+        "Dynamite Panda",
+        "Threat Group-0416"
+      ],
+      "modified": "2026-07-31T18:47:50.082Z",
+      "software": [
+        {
+          "id": "S0032",
+          "name": "gh0st RAT",
+          "type": "malware"
+        },
+        {
+          "id": "S0070",
+          "name": "HTTPBrowser",
+          "type": "malware"
+        },
+        {
+          "id": "S0071",
+          "name": "hcdLoader",
+          "type": "malware"
+        },
+        {
+          "id": "S0124",
+          "name": "Pisloader",
+          "type": "malware"
+        },
+        {
+          "id": "S0106",
+          "name": "cmd",
+          "type": "tool"
+        }
+      ]
+    },
+    "APT19-444": {
+      "attackId": "G0073",
+      "attackName": "APT19",
+      "url": "https://attack.mitre.org/groups/G0073/",
+      "matchedOn": "APT19",
+      "aliases": [
+        "APT19",
+        "Codoso",
+        "C0d0so0",
+        "Codoso Team",
+        "Sunshop Group"
+      ],
+      "modified": "2026-07-31T18:48:29.759Z",
+      "software": [
+        {
+          "id": "S0154",
+          "name": "Cobalt Strike",
+          "type": "malware"
+        },
+        {
+          "id": "S0363",
+          "name": "Empire",
+          "type": "tool"
+        }
+      ]
+    },
+    "APT2-771": {
+      "attackId": "G0024",
+      "attackName": "Putter Panda",
+      "url": "https://attack.mitre.org/groups/G0024/",
+      "matchedOn": "APT2",
+      "aliases": [
+        "Putter Panda",
+        "APT2",
+        "MSUpdater"
+      ],
+      "modified": "2026-07-31T18:47:57.762Z",
+      "software": [
+        {
+          "id": "S0065",
+          "name": "4H RAT",
+          "type": "malware"
+        },
+        {
+          "id": "S0066",
+          "name": "3PARA RAT",
+          "type": "malware"
+        },
+        {
+          "id": "S0067",
+          "name": "pngdowner",
+          "type": "malware"
+        },
+        {
+          "id": "S0068",
+          "name": "httpclient",
+          "type": "malware"
+        }
+      ]
+    },
+    "APT22-706": {
+      "attackId": "G0039",
+      "attackName": "Suckfly",
+      "url": "https://attack.mitre.org/groups/G0039/",
+      "matchedOn": "Suckfly",
+      "aliases": [
+        "Suckfly"
+      ],
+      "modified": "2026-07-31T18:47:57.501Z",
+      "software": [
+        {
+          "id": "S0118",
+          "name": "Nidiran",
+          "type": "malware"
+        }
+      ]
+    },
+    "APT26-702": {
+      "attackId": "G0009",
+      "attackName": "Deep Panda",
+      "url": "https://attack.mitre.org/groups/G0009/",
+      "matchedOn": "KungFu Kittens",
+      "aliases": [
+        "Deep Panda",
+        "Shell Crew",
+        "WebMasters",
+        "KungFu Kittens",
+        "PinkPanther",
+        "Black Vine"
+      ],
+      "modified": "2026-07-31T18:48:11.915Z",
+      "software": [
+        {
+          "id": "S0021",
+          "name": "Derusbi",
+          "type": "malware"
+        },
+        {
+          "id": "S0074",
+          "name": "Sakula",
+          "type": "malware"
+        },
+        {
+          "id": "S0080",
+          "name": "Mivast",
+          "type": "malware"
+        },
+        {
+          "id": "S0142",
+          "name": "StreamEx",
+          "type": "malware"
+        },
+        {
+          "id": "S0039",
+          "name": "Net",
+          "type": "tool"
+        },
+        {
+          "id": "S0057",
+          "name": "Tasklist",
+          "type": "tool"
+        },
+        {
+          "id": "S0097",
+          "name": "Ping",
+          "type": "tool"
+        }
+      ]
+    },
+    "APT27-66": {
+      "attackId": "G0027",
+      "attackName": "Threat Group-3390",
+      "url": "https://attack.mitre.org/groups/G0027/",
+      "matchedOn": "APT27",
+      "aliases": [
+        "Threat Group-3390",
+        "Earth Smilodon",
+        "TG-3390",
+        "Emissary Panda",
+        "BRONZE UNION",
+        "APT27",
+        "Iron Tiger",
+        "LuckyMouse",
+        "Linen Typhoon"
+      ],
+      "modified": "2026-07-31T18:48:27.731Z",
+      "software": [
+        {
+          "id": "S0013",
+          "name": "PlugX",
+          "type": "malware"
+        },
+        {
+          "id": "S0020",
+          "name": "China Chopper",
+          "type": "malware"
+        },
+        {
+          "id": "S0032",
+          "name": "gh0st RAT",
+          "type": "malware"
+        },
+        {
+          "id": "S0070",
+          "name": "HTTPBrowser",
+          "type": "malware"
+        },
+        {
+          "id": "S0073",
+          "name": "ASPXSpy",
+          "type": "malware"
+        },
+        {
+          "id": "S0154",
+          "name": "Cobalt Strike",
+          "type": "malware"
+        },
+        {
+          "id": "S0398",
+          "name": "HyperBro",
+          "type": "malware"
+        },
+        {
+          "id": "S0412",
+          "name": "ZxShell",
+          "type": "malware"
+        },
+        {
+          "id": "S0660",
+          "name": "Clambling",
+          "type": "malware"
+        },
+        {
+          "id": "S0662",
+          "name": "RCSession",
+          "type": "malware"
+        },
+        {
+          "id": "S0663",
+          "name": "SysUpdate",
+          "type": "malware"
+        },
+        {
+          "id": "S0664",
+          "name": "Pandora",
+          "type": "malware"
+        },
+        {
+          "id": "S0002",
+          "name": "Mimikatz",
+          "type": "tool"
+        },
+        {
+          "id": "S0005",
+          "name": "Windows Credential Editor",
+          "type": "tool"
+        },
+        {
+          "id": "S0006",
+          "name": "pwdump",
+          "type": "tool"
+        },
+        {
+          "id": "S0008",
+          "name": "gsecdump",
+          "type": "tool"
+        },
+        {
+          "id": "S0039",
+          "name": "Net",
+          "type": "tool"
+        },
+        {
+          "id": "S0057",
+          "name": "Tasklist",
+          "type": "tool"
+        },
+        {
+          "id": "S0096",
+          "name": "Systeminfo",
+          "type": "tool"
+        },
+        {
+          "id": "S0100",
+          "name": "ipconfig",
+          "type": "tool"
+        },
+        {
+          "id": "S0104",
+          "name": "netstat",
+          "type": "tool"
+        },
+        {
+          "id": "S0160",
+          "name": "certutil",
+          "type": "tool"
+        },
+        {
+          "id": "S0357",
+          "name": "Impacket",
+          "type": "tool"
+        },
+        {
+          "id": "S0590",
+          "name": "NBTscan",
+          "type": "tool"
+        }
+      ]
+    },
+    "APT28-28": {
+      "attackId": "G0007",
+      "attackName": "APT28",
+      "url": "https://attack.mitre.org/groups/G0007/",
+      "matchedOn": "APT28",
+      "aliases": [
+        "APT28",
+        "IRON TWILIGHT",
+        "SNAKEMACKEREL",
+        "Swallowtail",
+        "Group 74",
+        "Sednit",
+        "Sofacy",
+        "Pawn Storm",
+        "Fancy Bear",
+        "STRONTIUM",
+        "Tsar Team",
+        "Threat Group-4127",
+        "TG-4127",
+        "Forest Blizzard",
+        "FROZENLAKE",
+        "GruesomeLarch"
+      ],
+      "modified": "2026-07-31T20:48:44.067Z",
+      "software": [
+        {
+          "id": "S0023",
+          "name": "CHOPSTICK",
+          "type": "malware"
+        },
+        {
+          "id": "S0044",
+          "name": "JHUHUGIT",
+          "type": "malware"
+        },
+        {
+          "id": "S0045",
+          "name": "ADVSTORESHELL",
+          "type": "malware"
+        },
+        {
+          "id": "S0117",
+          "name": "XTunnel",
+          "type": "malware"
+        },
+        {
+          "id": "S0134",
+          "name": "Downdelph",
+          "type": "malware"
+        },
+        {
+          "id": "S0135",
+          "name": "HIDEDRV",
+          "type": "malware"
+        },
+        {
+          "id": "S0136",
+          "name": "USBStealer",
+          "type": "malware"
+        },
+        {
+          "id": "S0137",
+          "name": "CORESHELL",
+          "type": "malware"
+        },
+        {
+          "id": "S0138",
+          "name": "OLDBAIT",
+          "type": "malware"
+        },
+        {
+          "id": "S0161",
+          "name": "XAgentOSX",
+          "type": "malware"
+        },
+        {
+          "id": "S0162",
+          "name": "Komplex",
+          "type": "malware"
+        },
+        {
+          "id": "S0243",
+          "name": "DealersChoice",
+          "type": "malware"
+        },
+        {
+          "id": "S0251",
+          "name": "Zebrocy",
+          "type": "malware"
+        },
+        {
+          "id": "S0351",
+          "name": "Cannon",
+          "type": "malware"
+        },
+        {
+          "id": "S0397",
+          "name": "LoJax",
+          "type": "malware"
+        },
+        {
+          "id": "S0410",
+          "name": "Fysbis",
+          "type": "malware"
+        },
+        {
+          "id": "S0502",
+          "name": "Drovorub",
+          "type": "malware"
+        },
+        {
+          "id": "S1187",
+          "name": "reGeorg",
+          "type": "malware"
+        },
+        {
+          "id": "S9035",
+          "name": "LAMEHUG",
+          "type": "malware"
+        },
+        {
+          "id": "S0002",
+          "name": "Mimikatz",
+          "type": "tool"
+        },
+        {
+          "id": "S0039",
+          "name": "Net",
+          "type": "tool"
+        },
+        {
+          "id": "S0160",
+          "name": "certutil",
+          "type": "tool"
+        },
+        {
+          "id": "S0174",
+          "name": "Responder",
+          "type": "tool"
+        },
+        {
+          "id": "S0183",
+          "name": "Tor",
+          "type": "tool"
+        },
+        {
+          "id": "S0191",
+          "name": "Winexe",
+          "type": "tool"
+        },
+        {
+          "id": "S0193",
+          "name": "Forfiles",
+          "type": "tool"
+        },
+        {
+          "id": "S0250",
+          "name": "Koadic",
+          "type": "tool"
+        },
+        {
+          "id": "S0645",
+          "name": "Wevtutil",
+          "type": "tool"
+        },
+        {
+          "id": "S1205",
+          "name": "cipher.exe",
+          "type": "tool"
+        }
+      ]
+    },
+    "APT29-25": {
+      "attackId": "G0016",
+      "attackName": "APT29",
+      "url": "https://attack.mitre.org/groups/G0016/",
+      "matchedOn": "APT29",
+      "aliases": [
+        "APT29",
+        "IRON RITUAL",
+        "IRON HEMLOCK",
+        "NobleBaron",
+        "Dark Halo",
+        "NOBELIUM",
+        "UNC2452",
+        "YTTRIUM",
+        "The Dukes",
+        "Cozy Bear",
+        "CozyDuke",
+        "SolarStorm",
+        "Blue Kitsune",
+        "UNC3524",
+        "Midnight Blizzard"
+      ],
+      "modified": "2026-07-31T18:48:06.517Z",
+      "software": [
+        {
+          "id": "S0037",
+          "name": "HAMMERTOSS",
+          "type": "malware"
+        },
+        {
+          "id": "S0046",
+          "name": "CozyCar",
+          "type": "malware"
+        },
+        {
+          "id": "S0048",
+          "name": "PinchDuke",
+          "type": "malware"
+        },
+        {
+          "id": "S0049",
+          "name": "GeminiDuke",
+          "type": "malware"
+        },
+        {
+          "id": "S0050",
+          "name": "CosmicDuke",
+          "type": "malware"
+        },
+        {
+          "id": "S0051",
+          "name": "MiniDuke",
+          "type": "malware"
+        },
+        {
+          "id": "S0052",
+          "name": "OnionDuke",
+          "type": "malware"
+        },
+        {
+          "id": "S0053",
+          "name": "SeaDuke",
+          "type": "malware"
+        },
+        {
+          "id": "S0054",
+          "name": "CloudDuke",
+          "type": "malware"
+        },
+        {
+          "id": "S0139",
+          "name": "PowerDuke",
+          "type": "malware"
+        },
+        {
+          "id": "S0150",
+          "name": "POSHSPY",
+          "type": "malware"
+        },
+        {
+          "id": "S0154",
+          "name": "Cobalt Strike",
+          "type": "malware"
+        },
+        {
+          "id": "S0511",
+          "name": "RegDuke",
+          "type": "malware"
+        },
+        {
+          "id": "S0512",
+          "name": "FatDuke",
+          "type": "malware"
+        },
+        {
+          "id": "S0513",
+          "name": "LiteDuke",
+          "type": "malware"
+        },
+        {
+          "id": "S0514",
+          "name": "WellMess",
+          "type": "malware"
+        },
+        {
+          "id": "S0515",
+          "name": "WellMail",
+          "type": "malware"
+        },
+        {
+          "id": "S0516",
+          "name": "SoreFang",
+          "type": "malware"
+        },
+        {
+          "id": "S0518",
+          "name": "PolyglotDuke",
+          "type": "malware"
+        },
+        {
+          "id": "S0559",
+          "name": "SUNBURST",
+          "type": "malware"
+        },
+        {
+          "id": "S0560",
+          "name": "TEARDROP",
+          "type": "malware"
+        },
+        {
+          "id": "S0562",
+          "name": "SUNSPOT",
+          "type": "malware"
+        },
+        {
+          "id": "S0565",
+          "name": "Raindrop",
+          "type": "malware"
+        },
+        {
+          "id": "S0588",
+          "name": "GoldMax",
+          "type": "malware"
+        },
+        {
+          "id": "S0589",
+          "name": "Sibot",
+          "type": "malware"
+        },
+        {
+          "id": "S0597",
+          "name": "GoldFinder",
+          "type": "malware"
+        },
+        {
+          "id": "S0634",
+          "name": "EnvyScout",
+          "type": "malware"
+        },
+        {
+          "id": "S0635",
+          "name": "BoomBox",
+          "type": "malware"
+        },
+        {
+          "id": "S0636",
+          "name": "VaporRage",
+          "type": "malware"
+        },
+        {
+          "id": "S0637",
+          "name": "NativeZone",
+          "type": "malware"
+        },
+        {
+          "id": "S0661",
+          "name": "FoggyWeb",
+          "type": "malware"
+        },
+        {
+          "id": "S0682",
+          "name": "TrailBlazer",
+          "type": "malware"
+        },
+        {
+          "id": "S1084",
+          "name": "QUIETEXIT",
+          "type": "malware"
+        },
+        {
+          "id": "S1187",
+          "name": "reGeorg",
+          "type": "malware"
+        },
+        {
+          "id": "S0002",
+          "name": "Mimikatz",
+          "type": "tool"
+        },
+        {
+          "id": "S0029",
+          "name": "PsExec",
+          "type": "tool"
+        },
+        {
+          "id": "S0039",
+          "name": "Net",
+          "type": "tool"
+        },
+        {
+          "id": "S0057",
+          "name": "Tasklist",
+          "type": "tool"
+        },
+        {
+          "id": "S0096",
+          "name": "Systeminfo",
+          "type": "tool"
+        },
+        {
+          "id": "S0100",
+          "name": "ipconfig",
+          "type": "tool"
+        },
+        {
+          "id": "S0175",
+          "name": "meek",
+          "type": "tool"
+        },
+        {
+          "id": "S0183",
+          "name": "Tor",
+          "type": "tool"
+        },
+        {
+          "id": "S0195",
+          "name": "SDelete",
+          "type": "tool"
+        },
+        {
+          "id": "S0357",
+          "name": "Impacket",
+          "type": "tool"
+        },
+        {
+          "id": "S0521",
+          "name": "BloodHound",
+          "type": "tool"
+        },
+        {
+          "id": "S0552",
+          "name": "AdFind",
+          "type": "tool"
+        },
+        {
+          "id": "S0633",
+          "name": "Sliver",
+          "type": "tool"
+        },
+        {
+          "id": "S0677",
+          "name": "AADInternals",
+          "type": "tool"
+        },
+        {
+          "id": "S0684",
+          "name": "ROADTools",
+          "type": "tool"
+        }
+      ]
+    },
+    "APT3-342": {
+      "attackId": "G0022",
+      "attackName": "APT3",
+      "url": "https://attack.mitre.org/groups/G0022/",
+      "matchedOn": "APT3",
+      "aliases": [
+        "APT3",
+        "Gothic Panda",
+        "Pirpi",
+        "UPS Team",
+        "Buckeye",
+        "Threat Group-0110",
+        "TG-0110"
+      ],
+      "modified": "2026-07-31T18:47:36.902Z",
+      "software": [
+        {
+          "id": "S0013",
+          "name": "PlugX",
+          "type": "malware"
+        },
+        {
+          "id": "S0063",
+          "name": "SHOTPUT",
+          "type": "malware"
+        },
+        {
+          "id": "S0165",
+          "name": "OSInfo",
+          "type": "malware"
+        },
+        {
+          "id": "S0166",
+          "name": "RemoteCMD",
+          "type": "malware"
+        },
+        {
+          "id": "S0111",
+          "name": "schtasks",
+          "type": "tool"
+        },
+        {
+          "id": "S0349",
+          "name": "LaZagne",
+          "type": "tool"
+        }
+      ]
+    },
+    "APT30-547": {
+      "attackId": "G0013",
+      "attackName": "APT30",
+      "url": "https://attack.mitre.org/groups/G0013/",
+      "matchedOn": "APT30",
+      "aliases": [
+        "APT30"
+      ],
+      "modified": "2026-07-31T18:48:25.451Z",
+      "software": [
+        {
+          "id": "S0028",
+          "name": "SHIPSHAPE",
+          "type": "malware"
+        },
+        {
+          "id": "S0031",
+          "name": "BACKSPACE",
+          "type": "malware"
+        },
+        {
+          "id": "S0034",
+          "name": "NETEAGLE",
+          "type": "malware"
+        },
+        {
+          "id": "S0035",
+          "name": "SPACESHIP",
+          "type": "malware"
+        },
+        {
+          "id": "S0036",
+          "name": "FLASHFLOOD",
+          "type": "malware"
+        }
+      ]
+    },
+    "APT31-671": {
+      "attackId": "G0128",
+      "attackName": "ZIRCONIUM",
+      "url": "https://attack.mitre.org/groups/G0128/",
+      "matchedOn": "APT31",
+      "aliases": [
+        "ZIRCONIUM",
+        "APT31",
+        "Violet Typhoon"
+      ],
+      "modified": "2026-07-31T18:47:51.321Z",
+      "software": []
+    },
+    "APT32-627": {
+      "attackId": "G0050",
+      "attackName": "APT32",
+      "url": "https://attack.mitre.org/groups/G0050/",
+      "matchedOn": "APT32",
+      "aliases": [
+        "APT32",
+        "SeaLotus",
+        "OceanLotus",
+        "APT-C-00",
+        "Canvas Cyclone",
+        "BISMUTH"
+      ],
+      "modified": "2026-07-31T18:47:43.271Z",
+      "software": [
+        {
+          "id": "S0154",
+          "name": "Cobalt Strike",
+          "type": "malware"
+        },
+        {
+          "id": "S0155",
+          "name": "WINDSHIELD",
+          "type": "malware"
+        },
+        {
+          "id": "S0156",
+          "name": "KOMPROGO",
+          "type": "malware"
+        },
+        {
+          "id": "S0157",
+          "name": "SOUNDBITE",
+          "type": "malware"
+        },
+        {
+          "id": "S0158",
+          "name": "PHOREAL",
+          "type": "malware"
+        },
+        {
+          "id": "S0352",
+          "name": "OSX_OCEANLOTUS.D",
+          "type": "malware"
+        },
+        {
+          "id": "S0354",
+          "name": "Denis",
+          "type": "malware"
+        },
+        {
+          "id": "S0477",
+          "name": "Goopy",
+          "type": "malware"
+        },
+        {
+          "id": "S0585",
+          "name": "Kerrdown",
+          "type": "malware"
+        },
+        {
+          "id": "S1078",
+          "name": "RotaJakiro",
+          "type": "malware"
+        },
+        {
+          "id": "S0002",
+          "name": "Mimikatz",
+          "type": "tool"
+        },
+        {
+          "id": "S0039",
+          "name": "Net",
+          "type": "tool"
+        },
+        {
+          "id": "S0099",
+          "name": "Arp",
+          "type": "tool"
+        },
+        {
+          "id": "S0100",
+          "name": "ipconfig",
+          "type": "tool"
+        },
+        {
+          "id": "S0108",
+          "name": "netsh",
+          "type": "tool"
+        }
+      ]
+    },
+    "APT33-553": {
+      "attackId": "G0064",
+      "attackName": "APT33",
+      "url": "https://attack.mitre.org/groups/G0064/",
+      "matchedOn": "APT33",
+      "aliases": [
+        "APT33",
+        "HOLMIUM",
+        "Elfin",
+        "Peach Sandstorm"
+      ],
+      "modified": "2026-07-31T20:48:52.730Z",
+      "software": [
+        {
+          "id": "S0129",
+          "name": "AutoIt backdoor",
+          "type": "malware"
+        },
+        {
+          "id": "S0198",
+          "name": "NETWIRE",
+          "type": "malware"
+        },
+        {
+          "id": "S0199",
+          "name": "TURNEDUP",
+          "type": "malware"
+        },
+        {
+          "id": "S0336",
+          "name": "NanoCore",
+          "type": "malware"
+        },
+        {
+          "id": "S0371",
+          "name": "POWERTON",
+          "type": "malware"
+        },
+        {
+          "id": "S0380",
+          "name": "StoneDrill",
+          "type": "malware"
+        },
+        {
+          "id": "S1134",
+          "name": "DEADWOOD",
+          "type": "malware"
+        },
+        {
+          "id": "S0002",
+          "name": "Mimikatz",
+          "type": "tool"
+        },
+        {
+          "id": "S0039",
+          "name": "Net",
+          "type": "tool"
+        },
+        {
+          "id": "S0095",
+          "name": "ftp",
+          "type": "tool"
+        },
+        {
+          "id": "S0192",
+          "name": "Pupy",
+          "type": "tool"
+        },
+        {
+          "id": "S0194",
+          "name": "PowerSploit",
+          "type": "tool"
+        },
+        {
+          "id": "S0349",
+          "name": "LaZagne",
+          "type": "tool"
+        },
+        {
+          "id": "S0358",
+          "name": "Ruler",
+          "type": "tool"
+        },
+        {
+          "id": "S0363",
+          "name": "Empire",
+          "type": "tool"
+        },
+        {
+          "id": "S0378",
+          "name": "PoshC2",
+          "type": "tool"
+        }
+      ]
+    },
+    "APT34-719": {
+      "attackId": "G0049",
+      "attackName": "OilRig",
+      "url": "https://attack.mitre.org/groups/G0049/",
+      "matchedOn": "APT34",
+      "aliases": [
+        "OilRig",
+        "COBALT GYPSY",
+        "IRN2",
+        "APT34",
+        "Helix Kitten",
+        "Evasive Serpens",
+        "Hazel Sandstorm",
+        "EUROPIUM",
+        "ITG13",
+        "Earth Simnavaz",
+        "Crambus",
+        "TA452"
+      ],
+      "modified": "2026-07-31T20:48:34.886Z",
+      "software": [
+        {
+          "id": "S0170",
+          "name": "Helminth",
+          "type": "malware"
+        },
+        {
+          "id": "S0184",
+          "name": "POWRUNER",
+          "type": "malware"
+        },
+        {
+          "id": "S0185",
+          "name": "SEASHARPEE",
+          "type": "malware"
+        },
+        {
+          "id": "S0189",
+          "name": "ISMInjector",
+          "type": "malware"
+        },
+        {
+          "id": "S0258",
+          "name": "RGDoor",
+          "type": "malware"
+        },
+        {
+          "id": "S0264",
+          "name": "OopsIE",
+          "type": "malware"
+        },
+        {
+          "id": "S0269",
+          "name": "QUADAGENT",
+          "type": "malware"
+        },
+        {
+          "id": "S0360",
+          "name": "BONDUPDATER",
+          "type": "malware"
+        },
+        {
+          "id": "S0495",
+          "name": "RDAT",
+          "type": "malware"
+        },
+        {
+          "id": "S0610",
+          "name": "SideTwist",
+          "type": "malware"
+        },
+        {
+          "id": "S1151",
+          "name": "ZeroCleare",
+          "type": "malware"
+        },
+        {
+          "id": "S1166",
+          "name": "Solar",
+          "type": "malware"
+        },
+        {
+          "id": "S1168",
+          "name": "SampleCheck5000",
+          "type": "malware"
+        },
+        {
+          "id": "S1169",
+          "name": "Mango",
+          "type": "malware"
+        },
+        {
+          "id": "S1170",
+          "name": "ODAgent",
+          "type": "malware"
+        },
+        {
+          "id": "S1171",
+          "name": "OilCheck",
+          "type": "malware"
+        },
+        {
+          "id": "S1172",
+          "name": "OilBooster",
+          "type": "malware"
+        },
+        {
+          "id": "S1173",
+          "name": "PowerExchange",
+          "type": "malware"
+        },
+        {
+          "id": "S0002",
+          "name": "Mimikatz",
+          "type": "tool"
+        },
+        {
+          "id": "S0029",
+          "name": "PsExec",
+          "type": "tool"
+        },
+        {
+          "id": "S0039",
+          "name": "Net",
+          "type": "tool"
+        },
+        {
+          "id": "S0057",
+          "name": "Tasklist",
+          "type": "tool"
+        },
+        {
+          "id": "S0075",
+          "name": "Reg",
+          "type": "tool"
+        },
+        {
+          "id": "S0095",
+          "name": "ftp",
+          "type": "tool"
+        },
+        {
+          "id": "S0096",
+          "name": "Systeminfo",
+          "type": "tool"
+        },
+        {
+          "id": "S0100",
+          "name": "ipconfig",
+          "type": "tool"
+        },
+        {
+          "id": "S0104",
+          "name": "netstat",
+          "type": "tool"
+        },
+        {
+          "id": "S0160",
+          "name": "certutil",
+          "type": "tool"
+        },
+        {
+          "id": "S0349",
+          "name": "LaZagne",
+          "type": "tool"
+        },
+        {
+          "id": "S0508",
+          "name": "ngrok",
+          "type": "tool"
+        }
+      ]
+    },
+    "APT35-246": {
+      "attackId": "G0059",
+      "attackName": "Magic Hound",
+      "url": "https://attack.mitre.org/groups/G0059/",
+      "matchedOn": "APT35",
+      "aliases": [
+        "Magic Hound",
+        "TA453",
+        "COBALT ILLUSION",
+        "Charming Kitten",
+        "ITG18",
+        "Phosphorus",
+        "Newscaster",
+        "APT35",
+        "Mint Sandstorm"
+      ],
+      "modified": "2026-07-31T18:48:27.286Z",
+      "software": [
+        {
+          "id": "S0186",
+          "name": "DownPaper",
+          "type": "malware"
+        },
+        {
+          "id": "S0674",
+          "name": "CharmPower",
+          "type": "malware"
+        },
+        {
+          "id": "S1012",
+          "name": "PowerLess",
+          "type": "malware"
+        },
+        {
+          "id": "S0002",
+          "name": "Mimikatz",
+          "type": "tool"
+        },
+        {
+          "id": "S0029",
+          "name": "PsExec",
+          "type": "tool"
+        },
+        {
+          "id": "S0039",
+          "name": "Net",
+          "type": "tool"
+        },
+        {
+          "id": "S0096",
+          "name": "Systeminfo",
+          "type": "tool"
+        },
+        {
+          "id": "S0097",
+          "name": "Ping",
+          "type": "tool"
+        },
+        {
+          "id": "S0100",
+          "name": "ipconfig",
+          "type": "tool"
+        },
+        {
+          "id": "S0108",
+          "name": "netsh",
+          "type": "tool"
+        },
+        {
+          "id": "S0192",
+          "name": "Pupy",
+          "type": "tool"
+        },
+        {
+          "id": "S0357",
+          "name": "Impacket",
+          "type": "tool"
+        },
+        {
+          "id": "S1144",
+          "name": "FRP",
+          "type": "tool"
+        }
+      ]
+    },
+    "APT36-746": {
+      "attackId": "G0134",
+      "attackName": "Transparent Tribe",
+      "url": "https://attack.mitre.org/groups/G0134/",
+      "matchedOn": "APT36",
+      "aliases": [
+        "Transparent Tribe",
+        "COPPER FIELDSTONE",
+        "APT36",
+        "Mythic Leopard",
+        "ProjectM"
+      ],
+      "modified": "2026-07-31T18:48:23.430Z",
+      "software": [
+        {
+          "id": "S0115",
+          "name": "Crimson",
+          "type": "malware"
+        },
+        {
+          "id": "S0334",
+          "name": "DarkComet",
+          "type": "malware"
+        },
+        {
+          "id": "S0385",
+          "name": "njRAT",
+          "type": "malware"
+        },
+        {
+          "id": "S0643",
+          "name": "Peppy",
+          "type": "malware"
+        },
+        {
+          "id": "S0644",
+          "name": "ObliqueRAT",
+          "type": "malware"
+        }
+      ]
+    },
+    "APT37-699": {
+      "attackId": "G0067",
+      "attackName": "APT37",
+      "url": "https://attack.mitre.org/groups/G0067/",
+      "matchedOn": "APT37",
+      "aliases": [
+        "APT37",
+        "InkySquid",
+        "ScarCruft",
+        "Reaper",
+        "Group123",
+        "TEMP.Reaper",
+        "Ricochet Chollima"
+      ],
+      "modified": "2026-07-31T18:47:54.407Z",
+      "software": [
+        {
+          "id": "S0154",
+          "name": "Cobalt Strike",
+          "type": "malware"
+        },
+        {
+          "id": "S0212",
+          "name": "CORALDECK",
+          "type": "malware"
+        },
+        {
+          "id": "S0213",
+          "name": "DOGCALL",
+          "type": "malware"
+        },
+        {
+          "id": "S0214",
+          "name": "HAPPYWORK",
+          "type": "malware"
+        },
+        {
+          "id": "S0215",
+          "name": "KARAE",
+          "type": "malware"
+        },
+        {
+          "id": "S0216",
+          "name": "POORAIM",
+          "type": "malware"
+        },
+        {
+          "id": "S0217",
+          "name": "SHUTTERSPEED",
+          "type": "malware"
+        },
+        {
+          "id": "S0218",
+          "name": "SLOWDRIFT",
+          "type": "malware"
+        },
+        {
+          "id": "S0219",
+          "name": "WINERACK",
+          "type": "malware"
+        },
+        {
+          "id": "S0240",
+          "name": "ROKRAT",
+          "type": "malware"
+        },
+        {
+          "id": "S0247",
+          "name": "NavRAT",
+          "type": "malware"
+        },
+        {
+          "id": "S0355",
+          "name": "Final1stspy",
+          "type": "malware"
+        },
+        {
+          "id": "S0657",
+          "name": "BLUELIGHT",
+          "type": "malware"
+        }
+      ]
+    },
+    "APT39-248": {
+      "attackId": "G0087",
+      "attackName": "APT39",
+      "url": "https://attack.mitre.org/groups/G0087/",
+      "matchedOn": "APT39",
+      "aliases": [
+        "APT39",
+        "ITG07",
+        "Chafer",
+        "Remix Kitten"
+      ],
+      "modified": "2026-07-31T18:47:52.580Z",
+      "software": [
+        {
+          "id": "S0073",
+          "name": "ASPXSpy",
+          "type": "malware"
+        },
+        {
+          "id": "S0375",
+          "name": "Remexi",
+          "type": "malware"
+        },
+        {
+          "id": "S0454",
+          "name": "Cadelspy",
+          "type": "malware"
+        },
+        {
+          "id": "S0459",
+          "name": "MechaFlounder",
+          "type": "malware"
+        },
+        {
+          "id": "S0002",
+          "name": "Mimikatz",
+          "type": "tool"
+        },
+        {
+          "id": "S0005",
+          "name": "Windows Credential Editor",
+          "type": "tool"
+        },
+        {
+          "id": "S0006",
+          "name": "pwdump",
+          "type": "tool"
+        },
+        {
+          "id": "S0029",
+          "name": "PsExec",
+          "type": "tool"
+        },
+        {
+          "id": "S0095",
+          "name": "ftp",
+          "type": "tool"
+        },
+        {
+          "id": "S0488",
+          "name": "CrackMapExec",
+          "type": "tool"
+        },
+        {
+          "id": "S0590",
+          "name": "NBTscan",
+          "type": "tool"
+        }
+      ]
+    },
+    "APT41-67": {
+      "attackId": "G0096",
+      "attackName": "APT41",
+      "url": "https://attack.mitre.org/groups/G0096/",
+      "matchedOn": "APT41",
+      "aliases": [
+        "APT41",
+        "Wicked Panda",
+        "Brass Typhoon",
+        "BARIUM"
+      ],
+      "modified": "2026-07-31T20:48:26.542Z",
+      "software": [
+        {
+          "id": "S0013",
+          "name": "PlugX",
+          "type": "malware"
+        },
+        {
+          "id": "S0020",
+          "name": "China Chopper",
+          "type": "malware"
+        },
+        {
+          "id": "S0021",
+          "name": "Derusbi",
+          "type": "malware"
+        },
+        {
+          "id": "S0032",
+          "name": "gh0st RAT",
+          "type": "malware"
+        },
+        {
+          "id": "S0069",
+          "name": "BLACKCOFFEE",
+          "type": "malware"
+        },
+        {
+          "id": "S0073",
+          "name": "ASPXSpy",
+          "type": "malware"
+        },
+        {
+          "id": "S0112",
+          "name": "ROCKBOOT",
+          "type": "malware"
+        },
+        {
+          "id": "S0154",
+          "name": "Cobalt Strike",
+          "type": "malware"
+        },
+        {
+          "id": "S0385",
+          "name": "njRAT",
+          "type": "malware"
+        },
+        {
+          "id": "S0412",
+          "name": "ZxShell",
+          "type": "malware"
+        },
+        {
+          "id": "S0430",
+          "name": "Winnti for Linux",
+          "type": "malware"
+        },
+        {
+          "id": "S0443",
+          "name": "MESSAGETAP",
+          "type": "malware"
+        },
+        {
+          "id": "S0596",
+          "name": "ShadowPad",
+          "type": "malware"
+        },
+        {
+          "id": "S1051",
+          "name": "KEYPLUG",
+          "type": "malware"
+        },
+        {
+          "id": "S1158",
+          "name": "DUSTPAN",
+          "type": "malware"
+        },
+        {
+          "id": "S1159",
+          "name": "DUSTTRAP",
+          "type": "malware"
+        },
+        {
+          "id": "S1185",
+          "name": "LightSpy",
+          "type": "malware"
+        },
+        {
+          "id": "S1221",
+          "name": "MOPSLED",
+          "type": "malware"
+        },
+        {
+          "id": "S0002",
+          "name": "Mimikatz",
+          "type": "tool"
+        },
+        {
+          "id": "S0006",
+          "name": "pwdump",
+          "type": "tool"
+        },
+        {
+          "id": "S0039",
+          "name": "Net",
+          "type": "tool"
+        },
+        {
+          "id": "S0095",
+          "name": "ftp",
+          "type": "tool"
+        },
+        {
+          "id": "S0097",
+          "name": "Ping",
+          "type": "tool"
+        },
+        {
+          "id": "S0100",
+          "name": "ipconfig",
+          "type": "tool"
+        },
+        {
+          "id": "S0104",
+          "name": "netstat",
+          "type": "tool"
+        },
+        {
+          "id": "S0105",
+          "name": "dsquery",
+          "type": "tool"
+        },
+        {
+          "id": "S0160",
+          "name": "certutil",
+          "type": "tool"
+        },
+        {
+          "id": "S0190",
+          "name": "BITSAdmin",
+          "type": "tool"
+        },
+        {
+          "id": "S0194",
+          "name": "PowerSploit",
+          "type": "tool"
+        },
+        {
+          "id": "S0225",
+          "name": "sqlmap",
+          "type": "tool"
+        },
+        {
+          "id": "S0357",
+          "name": "Impacket",
+          "type": "tool"
+        },
+        {
+          "id": "S0363",
+          "name": "Empire",
+          "type": "tool"
+        }
+      ]
+    },
+    "APT42-70": {
+      "attackId": "G1044",
+      "attackName": "APT42",
+      "url": "https://attack.mitre.org/groups/G1044/",
+      "matchedOn": "APT42",
+      "aliases": [
+        "APT42"
+      ],
+      "modified": "2026-09-22T18:32:31.345Z",
+      "software": [
+        {
+          "id": "S1192",
+          "name": "NICECURL",
+          "type": "malware"
+        },
+        {
+          "id": "S1193",
+          "name": "TAMECAT",
+          "type": "malware"
+        }
+      ]
+    },
+    "APT5-613": {
+      "attackId": "G1023",
+      "attackName": "APT5",
+      "url": "https://attack.mitre.org/groups/G1023/",
+      "matchedOn": "APT5",
+      "aliases": [
+        "APT5",
+        "Mulberry Typhoon",
+        "MANGANESE",
+        "BRONZE FLEETWOOD",
+        "Keyhole Panda",
+        "UNC2630"
+      ],
+      "modified": "2026-07-31T18:48:16.107Z",
+      "software": [
+        {
+          "id": "S0007",
+          "name": "Skeleton Key",
+          "type": "malware"
+        },
+        {
+          "id": "S0012",
+          "name": "PoisonIvy",
+          "type": "malware"
+        },
+        {
+          "id": "S0032",
+          "name": "gh0st RAT",
+          "type": "malware"
+        },
+        {
+          "id": "S1104",
+          "name": "SLOWPULSE",
+          "type": "malware"
+        },
+        {
+          "id": "S1108",
+          "name": "PULSECHECK",
+          "type": "malware"
+        },
+        {
+          "id": "S1109",
+          "name": "PACEMAKER",
+          "type": "malware"
+        },
+        {
+          "id": "S1110",
+          "name": "SLIGHTPULSE",
+          "type": "malware"
+        },
+        {
+          "id": "S1113",
+          "name": "RAPIDPULSE",
+          "type": "malware"
+        },
+        {
+          "id": "S0002",
+          "name": "Mimikatz",
+          "type": "tool"
+        },
+        {
+          "id": "S0039",
+          "name": "Net",
+          "type": "tool"
+        },
+        {
+          "id": "S0057",
+          "name": "Tasklist",
+          "type": "tool"
+        },
+        {
+          "id": "S0104",
+          "name": "netstat",
+          "type": "tool"
+        },
+        {
+          "id": "S1050",
+          "name": "PcShare",
+          "type": "tool"
+        }
+      ]
+    },
+    "Agrius-271": {
+      "attackId": "G1030",
+      "attackName": "Agrius",
+      "url": "https://attack.mitre.org/groups/G1030/",
+      "matchedOn": "Agrius",
+      "aliases": [
+        "Agrius",
+        "Pink Sandstorm",
+        "AMERICIUM",
+        "Agonizing Serpens",
+        "BlackShadow"
+      ],
+      "modified": "2026-07-31T18:48:13.867Z",
+      "software": [
+        {
+          "id": "S0073",
+          "name": "ASPXSpy",
+          "type": "malware"
+        },
+        {
+          "id": "S1132",
+          "name": "IPsec Helper",
+          "type": "malware"
+        },
+        {
+          "id": "S1133",
+          "name": "Apostle",
+          "type": "malware"
+        },
+        {
+          "id": "S1134",
+          "name": "DEADWOOD",
+          "type": "malware"
+        },
+        {
+          "id": "S1135",
+          "name": "MultiLayer Wiper",
+          "type": "malware"
+        },
+        {
+          "id": "S1136",
+          "name": "BFG Agonizer",
+          "type": "malware"
+        },
+        {
+          "id": "S1137",
+          "name": "Moneybird",
+          "type": "malware"
+        },
+        {
+          "id": "S0002",
+          "name": "Mimikatz",
+          "type": "tool"
+        },
+        {
+          "id": "S0590",
+          "name": "NBTscan",
+          "type": "tool"
+        }
+      ]
+    },
+    "Akira-0": {
+      "attackId": "G1024",
+      "attackName": "Akira",
+      "url": "https://attack.mitre.org/groups/G1024/",
+      "matchedOn": "Akira",
+      "aliases": [
+        "Akira",
+        "GOLD SAHARA",
+        "PUNK SPIDER",
+        "Howling Scorpius"
+      ],
+      "modified": "2026-07-31T18:47:54.331Z",
+      "software": [
+        {
+          "id": "S1129",
+          "name": "Akira",
+          "type": "malware"
+        },
+        {
+          "id": "S1191",
+          "name": "Megazord",
+          "type": "malware"
+        },
+        {
+          "id": "S1194",
+          "name": "Akira _v2",
+          "type": "malware"
+        },
+        {
+          "id": "S0002",
+          "name": "Mimikatz",
+          "type": "tool"
+        },
+        {
+          "id": "S0029",
+          "name": "PsExec",
+          "type": "tool"
+        },
+        {
+          "id": "S0349",
+          "name": "LaZagne",
+          "type": "tool"
+        },
+        {
+          "id": "S0552",
+          "name": "AdFind",
+          "type": "tool"
+        },
+        {
+          "id": "S1040",
+          "name": "Rclone",
+          "type": "tool"
+        }
+      ]
+    },
+    "Andariel-720": {
+      "attackId": "G0138",
+      "attackName": "Andariel",
+      "url": "https://attack.mitre.org/groups/G0138/",
+      "matchedOn": "Andariel",
+      "aliases": [
+        "Andariel",
+        "Silent Chollima",
+        "PLUTONIUM",
+        "Onyx Sleet"
+      ],
+      "modified": "2026-07-31T18:47:50.220Z",
+      "software": [
+        {
+          "id": "S0032",
+          "name": "gh0st RAT",
+          "type": "malware"
+        },
+        {
+          "id": "S0433",
+          "name": "Rifdoor",
+          "type": "malware"
+        }
+      ]
+    },
+    "Aoqin Dragon-499": {
+      "attackId": "G1007",
+      "attackName": "Aoqin Dragon",
+      "url": "https://attack.mitre.org/groups/G1007/",
+      "matchedOn": "Aoqin Dragon",
+      "aliases": [
+        "Aoqin Dragon"
+      ],
+      "modified": "2026-07-31T18:47:58.829Z",
+      "software": [
+        {
+          "id": "S1026",
+          "name": "Mongall",
+          "type": "malware"
+        },
+        {
+          "id": "S1027",
+          "name": "Heyoka Backdoor",
+          "type": "malware"
+        }
+      ]
+    },
+    "BackdoorDiplomacy-721": {
+      "attackId": "G0135",
+      "attackName": "BackdoorDiplomacy",
+      "url": "https://attack.mitre.org/groups/G0135/",
+      "matchedOn": "BackdoorDiplomacy",
+      "aliases": [
+        "BackdoorDiplomacy"
+      ],
+      "modified": "2026-07-31T18:48:10.579Z",
+      "software": [
+        {
+          "id": "S0020",
+          "name": "China Chopper",
+          "type": "malware"
+        },
+        {
+          "id": "S0647",
+          "name": "Turian",
+          "type": "malware"
+        },
+        {
+          "id": "S0002",
+          "name": "Mimikatz",
+          "type": "tool"
+        },
+        {
+          "id": "S0262",
+          "name": "QuasarRAT",
+          "type": "tool"
+        },
+        {
+          "id": "S0590",
+          "name": "NBTscan",
+          "type": "tool"
+        }
+      ]
+    },
+    "Bahamut-596": {
+      "attackId": "G0112",
+      "attackName": "Windshift",
+      "url": "https://attack.mitre.org/groups/G0112/",
+      "matchedOn": "Bahamut",
+      "aliases": [
+        "Windshift",
+        "Bahamut"
+      ],
+      "modified": "2026-09-02T18:52:46.473Z",
+      "software": [
+        {
+          "id": "S0466",
+          "name": "WindTail",
+          "type": "malware"
+        }
+      ]
+    },
+    "Bitter-623": {
+      "attackId": "G1002",
+      "attackName": "BITTER",
+      "url": "https://attack.mitre.org/groups/G1002/",
+      "matchedOn": "Bitter",
+      "aliases": [
+        "BITTER",
+        "T-APT-17"
+      ],
+      "modified": "2026-07-31T20:48:39.235Z",
+      "software": [
+        {
+          "id": "S1013",
+          "name": "ZxxZ",
+          "type": "malware"
+        }
+      ]
+    },
+    "Black Basta-0": {
+      "attackId": "G1046",
+      "attackName": "Storm-1811",
+      "url": "https://attack.mitre.org/groups/G1046/",
+      "matchedOn": "Storm-1811",
+      "aliases": [
+        "Storm-1811"
+      ],
+      "modified": "2026-07-31T18:47:47.257Z",
+      "software": [
+        {
+          "id": "S0154",
+          "name": "Cobalt Strike",
+          "type": "malware"
+        },
+        {
+          "id": "S0650",
+          "name": "QakBot",
+          "type": "malware"
+        },
+        {
+          "id": "S1070",
+          "name": "Black Basta",
+          "type": "malware"
+        },
+        {
+          "id": "S0029",
+          "name": "PsExec",
+          "type": "tool"
+        },
+        {
+          "id": "S0190",
+          "name": "BITSAdmin",
+          "type": "tool"
+        },
+        {
+          "id": "S0357",
+          "name": "Impacket",
+          "type": "tool"
+        },
+        {
+          "id": "S1209",
+          "name": "Quick Assist",
+          "type": "tool"
+        }
+      ]
+    },
+    "BlackByte-40": {
+      "attackId": "G1043",
+      "attackName": "BlackByte",
+      "url": "https://attack.mitre.org/groups/G1043/",
+      "matchedOn": "BlackByte",
+      "aliases": [
+        "BlackByte",
+        "Hecamede"
+      ],
+      "modified": "2026-07-31T18:47:34.923Z",
+      "software": [
+        {
+          "id": "S0154",
+          "name": "Cobalt Strike",
+          "type": "malware"
+        },
+        {
+          "id": "S1179",
+          "name": "Exbyte",
+          "type": "malware"
+        },
+        {
+          "id": "S1180",
+          "name": "BlackByte Ransomware",
+          "type": "malware"
+        },
+        {
+          "id": "S1181",
+          "name": "BlackByte 2.0 Ransomware",
+          "type": "malware"
+        },
+        {
+          "id": "S0002",
+          "name": "Mimikatz",
+          "type": "tool"
+        },
+        {
+          "id": "S0029",
+          "name": "PsExec",
+          "type": "tool"
+        },
+        {
+          "id": "S0099",
+          "name": "Arp",
+          "type": "tool"
+        },
+        {
+          "id": "S0552",
+          "name": "AdFind",
+          "type": "tool"
+        }
+      ]
+    },
+    "BlackOasis-470": {
+      "attackId": "G0063",
+      "attackName": "BlackOasis",
+      "url": "https://attack.mitre.org/groups/G0063/",
+      "matchedOn": "BlackOasis",
+      "aliases": [
+        "BlackOasis"
+      ],
+      "modified": "2026-07-31T18:48:22.124Z",
+      "software": []
+    },
+    "BlackTech-339": {
+      "attackId": "G0098",
+      "attackName": "BlackTech",
+      "url": "https://attack.mitre.org/groups/G0098/",
+      "matchedOn": "BlackTech",
+      "aliases": [
+        "BlackTech",
+        "Palmerworm"
+      ],
+      "modified": "2026-07-31T18:48:01.102Z",
+      "software": [
+        {
+          "id": "S0435",
+          "name": "PLEAD",
+          "type": "malware"
+        },
+        {
+          "id": "S0436",
+          "name": "TSCookie",
+          "type": "malware"
+        },
+        {
+          "id": "S0437",
+          "name": "Kivars",
+          "type": "malware"
+        },
+        {
+          "id": "S0579",
+          "name": "Waterbear",
+          "type": "malware"
+        },
+        {
+          "id": "S0696",
+          "name": "Flagpro",
+          "type": "malware"
+        },
+        {
+          "id": "S0029",
+          "name": "PsExec",
+          "type": "tool"
+        }
+      ]
+    },
+    "Blind Eagle-238": {
+      "attackId": "G0099",
+      "attackName": "APT-C-36",
+      "url": "https://attack.mitre.org/groups/G0099/",
+      "matchedOn": "Blind Eagle",
+      "aliases": [
+        "APT-C-36",
+        "Blind Eagle",
+        "TAG-144",
+        "AguilaCiega",
+        "APT-Q-98"
+      ],
+      "modified": "2026-07-31T18:48:17.693Z",
+      "software": [
+        {
+          "id": "S0385",
+          "name": "njRAT",
+          "type": "malware"
+        },
+        {
+          "id": "S9016",
+          "name": "Caminho",
+          "type": "malware"
+        },
+        {
+          "id": "S9018",
+          "name": "HeartCrypt",
+          "type": "malware"
+        },
+        {
+          "id": "S9019",
+          "name": "PureCrypter",
+          "type": "malware"
+        },
+        {
+          "id": "S0262",
+          "name": "QuasarRAT",
+          "type": "tool"
+        },
+        {
+          "id": "S0332",
+          "name": "Remcos",
+          "type": "tool"
+        },
+        {
+          "id": "S0434",
+          "name": "Imminent Monitor",
+          "type": "tool"
+        },
+        {
+          "id": "S1087",
+          "name": "AsyncRAT",
+          "type": "tool"
+        },
+        {
+          "id": "S9017",
+          "name": "DCRAT",
+          "type": "tool"
+        }
+      ]
+    },
+    "Blue Mockingbird-140": {
+      "attackId": "G0108",
+      "attackName": "Blue Mockingbird",
+      "url": "https://attack.mitre.org/groups/G0108/",
+      "matchedOn": "Blue Mockingbird",
+      "aliases": [
+        "Blue Mockingbird"
+      ],
+      "modified": "2026-07-31T18:48:01.934Z",
+      "software": [
+        {
+          "id": "S0002",
+          "name": "Mimikatz",
+          "type": "tool"
+        },
+        {
+          "id": "S1144",
+          "name": "FRP",
+          "type": "tool"
+        }
+      ]
+    },
+    "Bohrium-453": {
+      "attackId": "G1059",
+      "attackName": "NIMBUS MANTICORE",
+      "url": "https://attack.mitre.org/groups/G1059/",
+      "matchedOn": "Nimbus Manticore",
+      "aliases": [
+        "NIMBUS MANTICORE",
+        "UNC1549",
+        "TA455",
+        "COBALT SMOKEY"
+      ],
+      "modified": "2026-10-05T14:45:56.927Z",
+      "software": [
+        {
+          "id": "S9052",
+          "name": "MiniFast",
+          "type": "malware"
+        },
+        {
+          "id": "S9053",
+          "name": "MiniJunk",
+          "type": "malware"
+        },
+        {
+          "id": "S9057",
+          "name": "CRASHPAD",
+          "type": "malware"
+        },
+        {
+          "id": "S9058",
+          "name": "SIGHTGRAB",
+          "type": "malware"
+        },
+        {
+          "id": "S9059",
+          "name": "MiniBike",
+          "type": "malware"
+        },
+        {
+          "id": "S9060",
+          "name": "MiniBus",
+          "type": "malware"
+        },
+        {
+          "id": "S9061",
+          "name": "LIGHTRAIL",
+          "type": "malware"
+        },
+        {
+          "id": "S9062",
+          "name": "MiniBrowse",
+          "type": "malware"
+        },
+        {
+          "id": "S9063",
+          "name": "DEEPROOT",
+          "type": "malware"
+        },
+        {
+          "id": "S9064",
+          "name": "TRUSTTRAP",
+          "type": "malware"
+        },
+        {
+          "id": "S9065",
+          "name": "DCSYNCER.SLICK",
+          "type": "malware"
+        },
+        {
+          "id": "S9066",
+          "name": "POLLBLEND",
+          "type": "malware"
+        },
+        {
+          "id": "S9067",
+          "name": "TWOSTROKE",
+          "type": "malware"
+        }
+      ]
+    },
+    "Bronze Butler-567": {
+      "attackId": "G0060",
+      "attackName": "BRONZE BUTLER",
+      "url": "https://attack.mitre.org/groups/G0060/",
+      "matchedOn": "Bronze Butler",
+      "aliases": [
+        "BRONZE BUTLER",
+        "REDBALDKNIGHT",
+        "Tick"
+      ],
+      "modified": "2026-07-31T18:48:09.344Z",
+      "software": [
+        {
+          "id": "S0187",
+          "name": "Daserf",
+          "type": "malware"
+        },
+        {
+          "id": "S0469",
+          "name": "ABK",
+          "type": "malware"
+        },
+        {
+          "id": "S0470",
+          "name": "BBK",
+          "type": "malware"
+        },
+        {
+          "id": "S0471",
+          "name": "build_downer",
+          "type": "malware"
+        },
+        {
+          "id": "S0472",
+          "name": "down_new",
+          "type": "malware"
+        },
+        {
+          "id": "S0473",
+          "name": "Avenger",
+          "type": "malware"
+        },
+        {
+          "id": "S0596",
+          "name": "ShadowPad",
+          "type": "malware"
+        },
+        {
+          "id": "S0002",
+          "name": "Mimikatz",
+          "type": "tool"
+        },
+        {
+          "id": "S0005",
+          "name": "Windows Credential Editor",
+          "type": "tool"
+        },
+        {
+          "id": "S0008",
+          "name": "gsecdump",
+          "type": "tool"
+        },
+        {
+          "id": "S0039",
+          "name": "Net",
+          "type": "tool"
+        },
+        {
+          "id": "S0106",
+          "name": "cmd",
+          "type": "tool"
+        },
+        {
+          "id": "S0110",
+          "name": "at",
+          "type": "tool"
+        },
+        {
+          "id": "S0111",
+          "name": "schtasks",
+          "type": "tool"
+        }
+      ]
+    },
+    "Cadet Blizzard-214": {
+      "attackId": "G1003",
+      "attackName": "Ember Bear",
+      "url": "https://attack.mitre.org/groups/G1003/",
+      "matchedOn": "Cadet Blizzard",
+      "aliases": [
+        "Ember Bear",
+        "UNC2589",
+        "Bleeding Bear",
+        "DEV-0586",
+        "Cadet Blizzard",
+        "Frozenvista",
+        "UAC-0056"
+      ],
+      "modified": "2026-07-31T18:48:12.127Z",
+      "software": [
+        {
+          "id": "S0598",
+          "name": "P.A.S. Webshell",
+          "type": "malware"
+        },
+        {
+          "id": "S0689",
+          "name": "WhisperGate",
+          "type": "malware"
+        },
+        {
+          "id": "S1018",
+          "name": "Saint Bot",
+          "type": "malware"
+        },
+        {
+          "id": "S1187",
+          "name": "reGeorg",
+          "type": "malware"
+        },
+        {
+          "id": "S0029",
+          "name": "PsExec",
+          "type": "tool"
+        },
+        {
+          "id": "S0174",
+          "name": "Responder",
+          "type": "tool"
+        },
+        {
+          "id": "S0357",
+          "name": "Impacket",
+          "type": "tool"
+        },
+        {
+          "id": "S0488",
+          "name": "CrackMapExec",
+          "type": "tool"
+        },
+        {
+          "id": "S0508",
+          "name": "ngrok",
+          "type": "tool"
+        },
+        {
+          "id": "S0521",
+          "name": "BloodHound",
+          "type": "tool"
+        },
+        {
+          "id": "S1040",
+          "name": "Rclone",
+          "type": "tool"
+        }
+      ]
+    },
+    "Callisto Group-302": {
+      "attackId": "G1033",
+      "attackName": "Star Blizzard",
+      "url": "https://attack.mitre.org/groups/G1033/",
+      "matchedOn": "Callisto Group",
+      "aliases": [
+        "Star Blizzard",
+        "SEABORGIUM",
+        "Callisto Group",
+        "TA446",
+        "COLDRIVER"
+      ],
+      "modified": "2026-07-31T20:48:42.370Z",
+      "software": [
+        {
+          "id": "S1140",
+          "name": "Spica",
+          "type": "malware"
+        }
+      ]
+    },
+    "Careto-367": {
+      "attackId": "G0010",
+      "attackName": "Turla",
+      "url": "https://attack.mitre.org/groups/G0010/",
+      "matchedOn": "Snake",
+      "aliases": [
+        "Turla",
+        "IRON HUNTER",
+        "Group 88",
+        "Waterbug",
+        "WhiteBear",
+        "Snake",
+        "Krypton",
+        "Venomous Bear",
+        "Secret Blizzard",
+        "BELUGASTURGEON"
+      ],
+      "modified": "2026-07-31T18:48:02.956Z",
+      "software": [
+        {
+          "id": "S0022",
+          "name": "Uroburos",
+          "type": "malware"
+        },
+        {
+          "id": "S0091",
+          "name": "Epic",
+          "type": "malware"
+        },
+        {
+          "id": "S0126",
+          "name": "ComRAT",
+          "type": "malware"
+        },
+        {
+          "id": "S0168",
+          "name": "Gazer",
+          "type": "malware"
+        },
+        {
+          "id": "S0256",
+          "name": "Mosquito",
+          "type": "malware"
+        },
+        {
+          "id": "S0265",
+          "name": "Kazuar",
+          "type": "malware"
+        },
+        {
+          "id": "S0335",
+          "name": "Carbon",
+          "type": "malware"
+        },
+        {
+          "id": "S0393",
+          "name": "PowerStallion",
+          "type": "malware"
+        },
+        {
+          "id": "S0395",
+          "name": "LightNeuron",
+          "type": "malware"
+        },
+        {
+          "id": "S0537",
+          "name": "HyperStack",
+          "type": "malware"
+        },
+        {
+          "id": "S0538",
+          "name": "Crutch",
+          "type": "malware"
+        },
+        {
+          "id": "S0587",
+          "name": "Penquin",
+          "type": "malware"
+        },
+        {
+          "id": "S0668",
+          "name": "TinyTurla",
+          "type": "malware"
+        },
+        {
+          "id": "S1075",
+          "name": "KOPILUWAK",
+          "type": "malware"
+        },
+        {
+          "id": "S1141",
+          "name": "LunarWeb",
+          "type": "malware"
+        },
+        {
+          "id": "S1142",
+          "name": "LunarMail",
+          "type": "malware"
+        },
+        {
+          "id": "S1143",
+          "name": "LunarLoader",
+          "type": "malware"
+        },
+        {
+          "id": "S0002",
+          "name": "Mimikatz",
+          "type": "tool"
+        },
+        {
+          "id": "S0029",
+          "name": "PsExec",
+          "type": "tool"
+        },
+        {
+          "id": "S0039",
+          "name": "Net",
+          "type": "tool"
+        },
+        {
+          "id": "S0057",
+          "name": "Tasklist",
+          "type": "tool"
+        },
+        {
+          "id": "S0075",
+          "name": "Reg",
+          "type": "tool"
+        },
+        {
+          "id": "S0096",
+          "name": "Systeminfo",
+          "type": "tool"
+        },
+        {
+          "id": "S0099",
+          "name": "Arp",
+          "type": "tool"
+        },
+        {
+          "id": "S0102",
+          "name": "nbtstat",
+          "type": "tool"
+        },
+        {
+          "id": "S0104",
+          "name": "netstat",
+          "type": "tool"
+        },
+        {
+          "id": "S0160",
+          "name": "certutil",
+          "type": "tool"
+        },
+        {
+          "id": "S0363",
+          "name": "Empire",
+          "type": "tool"
+        },
+        {
+          "id": "S0581",
+          "name": "IronNetInjector",
+          "type": "tool"
+        },
+        {
+          "id": "S0590",
+          "name": "NBTscan",
+          "type": "tool"
+        }
+      ]
+    },
+    "Chimera-382": {
+      "attackId": "G0114",
+      "attackName": "Chimera",
+      "url": "https://attack.mitre.org/groups/G0114/",
+      "matchedOn": "Chimera",
+      "aliases": [
+        "Chimera"
+      ],
+      "modified": "2026-07-31T20:48:40.932Z",
+      "software": [
+        {
+          "id": "S0154",
+          "name": "Cobalt Strike",
+          "type": "malware"
+        },
+        {
+          "id": "S0002",
+          "name": "Mimikatz",
+          "type": "tool"
+        },
+        {
+          "id": "S0029",
+          "name": "PsExec",
+          "type": "tool"
+        },
+        {
+          "id": "S0039",
+          "name": "Net",
+          "type": "tool"
+        },
+        {
+          "id": "S0404",
+          "name": "esentutl",
+          "type": "tool"
+        },
+        {
+          "id": "S0521",
+          "name": "BloodHound",
+          "type": "tool"
+        }
+      ]
+    },
+    "Cloud Atlas-331": {
+      "attackId": "G0100",
+      "attackName": "Inception",
+      "url": "https://attack.mitre.org/groups/G0100/",
+      "matchedOn": "Cloud Atlas",
+      "aliases": [
+        "Inception",
+        "Inception Framework",
+        "Cloud Atlas"
+      ],
+      "modified": "2026-07-31T18:48:24.355Z",
+      "software": [
+        {
+          "id": "S0441",
+          "name": "PowerShower",
+          "type": "malware"
+        },
+        {
+          "id": "S0442",
+          "name": "VBShower",
+          "type": "malware"
+        },
+        {
+          "id": "S0349",
+          "name": "LaZagne",
+          "type": "tool"
+        }
+      ]
+    },
+    "Cobalt Group-769": {
+      "attackId": "G0080",
+      "attackName": "Cobalt Group",
+      "url": "https://attack.mitre.org/groups/G0080/",
+      "matchedOn": "Cobalt Group",
+      "aliases": [
+        "Cobalt Group",
+        "GOLD KINGSWOOD",
+        "Cobalt Gang",
+        "Cobalt Spider"
+      ],
+      "modified": "2026-07-31T18:48:22.149Z",
+      "software": [
+        {
+          "id": "S0154",
+          "name": "Cobalt Strike",
+          "type": "malware"
+        },
+        {
+          "id": "S0284",
+          "name": "More_eggs",
+          "type": "malware"
+        },
+        {
+          "id": "S0646",
+          "name": "SpicyOmelette",
+          "type": "malware"
+        },
+        {
+          "id": "S0002",
+          "name": "Mimikatz",
+          "type": "tool"
+        },
+        {
+          "id": "S0029",
+          "name": "PsExec",
+          "type": "tool"
+        },
+        {
+          "id": "S0195",
+          "name": "SDelete",
+          "type": "tool"
+        }
+      ]
+    },
+    "Conti-0": {
+      "attackId": "G0102",
+      "attackName": "Wizard Spider",
+      "url": "https://attack.mitre.org/groups/G0102/",
+      "matchedOn": "Wizard Spider",
+      "aliases": [
+        "Wizard Spider",
+        "UNC1878",
+        "TEMP.MixMaster",
+        "Grim Spider",
+        "FIN12",
+        "GOLD BLACKBURN",
+        "ITG23",
+        "Periwinkle Tempest",
+        "DEV-0193",
+        "Pistachio Tempest",
+        "DEV-0237"
+      ],
+      "modified": "2026-07-31T20:48:49.730Z",
+      "software": [
+        {
+          "id": "S0024",
+          "name": "Dyre",
+          "type": "malware"
+        },
+        {
+          "id": "S0154",
+          "name": "Cobalt Strike",
+          "type": "malware"
+        },
+        {
+          "id": "S0266",
+          "name": "TrickBot",
+          "type": "malware"
+        },
+        {
+          "id": "S0367",
+          "name": "Emotet",
+          "type": "malware"
+        },
+        {
+          "id": "S0446",
+          "name": "Ryuk",
+          "type": "malware"
+        },
+        {
+          "id": "S0504",
+          "name": "Anchor",
+          "type": "malware"
+        },
+        {
+          "id": "S0534",
+          "name": "Bazar",
+          "type": "malware"
+        },
+        {
+          "id": "S0575",
+          "name": "Conti",
+          "type": "malware"
+        },
+        {
+          "id": "S0632",
+          "name": "GrimAgent",
+          "type": "malware"
+        },
+        {
+          "id": "S0659",
+          "name": "Diavol",
+          "type": "malware"
+        },
+        {
+          "id": "S9001",
+          "name": "SystemBC",
+          "type": "malware"
+        },
+        {
+          "id": "S0002",
+          "name": "Mimikatz",
+          "type": "tool"
+        },
+        {
+          "id": "S0029",
+          "name": "PsExec",
+          "type": "tool"
+        },
+        {
+          "id": "S0039",
+          "name": "Net",
+          "type": "tool"
+        },
+        {
+          "id": "S0097",
+          "name": "Ping",
+          "type": "tool"
+        },
+        {
+          "id": "S0190",
+          "name": "BITSAdmin",
+          "type": "tool"
+        },
+        {
+          "id": "S0349",
+          "name": "LaZagne",
+          "type": "tool"
+        },
+        {
+          "id": "S0359",
+          "name": "Nltest",
+          "type": "tool"
+        },
+        {
+          "id": "S0363",
+          "name": "Empire",
+          "type": "tool"
+        },
+        {
+          "id": "S0521",
+          "name": "BloodHound",
+          "type": "tool"
+        },
+        {
+          "id": "S0552",
+          "name": "AdFind",
+          "type": "tool"
+        },
+        {
+          "id": "S1071",
+          "name": "Rubeus",
+          "type": "tool"
+        }
+      ]
+    },
+    "CopyKittens-350": {
+      "attackId": "G0052",
+      "attackName": "CopyKittens",
+      "url": "https://attack.mitre.org/groups/G0052/",
+      "matchedOn": "CopyKittens",
+      "aliases": [
+        "CopyKittens"
+      ],
+      "modified": "2026-07-31T18:48:22.254Z",
+      "software": [
+        {
+          "id": "S0154",
+          "name": "Cobalt Strike",
+          "type": "malware"
+        },
+        {
+          "id": "S0164",
+          "name": "TDTESS",
+          "type": "malware"
+        },
+        {
+          "id": "S0167",
+          "name": "Matryoshka",
+          "type": "malware"
+        },
+        {
+          "id": "S0363",
+          "name": "Empire",
+          "type": "tool"
+        }
+      ]
+    },
+    "Cyber Av3ngers-0": {
+      "attackId": "G1027",
+      "attackName": "CyberAv3ngers",
+      "url": "https://attack.mitre.org/groups/G1027/",
+      "matchedOn": "Cyber Av3ngers",
+      "aliases": [
+        "CyberAv3ngers",
+        "Soldiers of Solomon",
+        "HYDRO KITTEN",
+        "UNC5691",
+        "Storm-0784",
+        "TGR-STA-1128"
+      ],
+      "modified": "2026-12-23T17:15:00.211Z",
+      "software": []
+    },
+    "DEV-0228-761": {
+      "attackId": "G1012",
+      "attackName": "CURIUM",
+      "url": "https://attack.mitre.org/groups/G1012/",
+      "matchedOn": "Crimson Sandstorm",
+      "aliases": [
+        "CURIUM",
+        "Crimson Sandstorm",
+        "TA456",
+        "Tortoise Shell",
+        "Yellow Liderc"
+      ],
+      "modified": "2026-07-31T18:47:50.794Z",
+      "software": [
+        {
+          "id": "S1152",
+          "name": "IMAPLoader",
+          "type": "malware"
+        }
+      ]
+    },
+    "DEV-0322-124": {
+      "attackId": "G0027",
+      "attackName": "Threat Group-3390",
+      "url": "https://attack.mitre.org/groups/G0027/",
+      "matchedOn": "EMISSARY PANDA",
+      "aliases": [
+        "Threat Group-3390",
+        "Earth Smilodon",
+        "TG-3390",
+        "Emissary Panda",
+        "BRONZE UNION",
+        "APT27",
+        "Iron Tiger",
+        "LuckyMouse",
+        "Linen Typhoon"
+      ],
+      "modified": "2026-07-31T18:48:27.731Z",
+      "software": [
+        {
+          "id": "S0013",
+          "name": "PlugX",
+          "type": "malware"
+        },
+        {
+          "id": "S0020",
+          "name": "China Chopper",
+          "type": "malware"
+        },
+        {
+          "id": "S0032",
+          "name": "gh0st RAT",
+          "type": "malware"
+        },
+        {
+          "id": "S0070",
+          "name": "HTTPBrowser",
+          "type": "malware"
+        },
+        {
+          "id": "S0073",
+          "name": "ASPXSpy",
+          "type": "malware"
+        },
+        {
+          "id": "S0154",
+          "name": "Cobalt Strike",
+          "type": "malware"
+        },
+        {
+          "id": "S0398",
+          "name": "HyperBro",
+          "type": "malware"
+        },
+        {
+          "id": "S0412",
+          "name": "ZxShell",
+          "type": "malware"
+        },
+        {
+          "id": "S0660",
+          "name": "Clambling",
+          "type": "malware"
+        },
+        {
+          "id": "S0662",
+          "name": "RCSession",
+          "type": "malware"
+        },
+        {
+          "id": "S0663",
+          "name": "SysUpdate",
+          "type": "malware"
+        },
+        {
+          "id": "S0664",
+          "name": "Pandora",
+          "type": "malware"
+        },
+        {
+          "id": "S0002",
+          "name": "Mimikatz",
+          "type": "tool"
+        },
+        {
+          "id": "S0005",
+          "name": "Windows Credential Editor",
+          "type": "tool"
+        },
+        {
+          "id": "S0006",
+          "name": "pwdump",
+          "type": "tool"
+        },
+        {
+          "id": "S0008",
+          "name": "gsecdump",
+          "type": "tool"
+        },
+        {
+          "id": "S0039",
+          "name": "Net",
+          "type": "tool"
+        },
+        {
+          "id": "S0057",
+          "name": "Tasklist",
+          "type": "tool"
+        },
+        {
+          "id": "S0096",
+          "name": "Systeminfo",
+          "type": "tool"
+        },
+        {
+          "id": "S0100",
+          "name": "ipconfig",
+          "type": "tool"
+        },
+        {
+          "id": "S0104",
+          "name": "netstat",
+          "type": "tool"
+        },
+        {
+          "id": "S0160",
+          "name": "certutil",
+          "type": "tool"
+        },
+        {
+          "id": "S0357",
+          "name": "Impacket",
+          "type": "tool"
+        },
+        {
+          "id": "S0590",
+          "name": "NBTscan",
+          "type": "tool"
+        }
+      ]
+    },
+    "DEV-0960-195": {
+      "attackId": "G0034",
+      "attackName": "Sandworm Team",
+      "url": "https://attack.mitre.org/groups/G0034/",
+      "matchedOn": "Seashell Blizzard",
+      "aliases": [
+        "Sandworm Team",
+        "ELECTRUM",
+        "Telebots",
+        "IRON VIKING",
+        "BlackEnergy (Group)",
+        "Quedagh",
+        "Voodoo Bear",
+        "IRIDIUM",
+        "Seashell Blizzard",
+        "FROZENBARENTS",
+        "APT44"
+      ],
+      "modified": "2026-07-31T20:48:32.342Z",
+      "software": [
+        {
+          "id": "S0089",
+          "name": "BlackEnergy",
+          "type": "malware"
+        },
+        {
+          "id": "S0154",
+          "name": "Cobalt Strike",
+          "type": "malware"
+        },
+        {
+          "id": "S0342",
+          "name": "GreyEnergy",
+          "type": "malware"
+        },
+        {
+          "id": "S0343",
+          "name": "Exaramel for Windows",
+          "type": "malware"
+        },
+        {
+          "id": "S0365",
+          "name": "Olympic Destroyer",
+          "type": "malware"
+        },
+        {
+          "id": "S0368",
+          "name": "NotPetya",
+          "type": "malware"
+        },
+        {
+          "id": "S0401",
+          "name": "Exaramel for Linux",
+          "type": "malware"
+        },
+        {
+          "id": "S0598",
+          "name": "P.A.S. Webshell",
+          "type": "malware"
+        },
+        {
+          "id": "S0604",
+          "name": "Industroyer",
+          "type": "malware"
+        },
+        {
+          "id": "S0606",
+          "name": "Bad Rabbit",
+          "type": "malware"
+        },
+        {
+          "id": "S0607",
+          "name": "KillDisk",
+          "type": "malware"
+        },
+        {
+          "id": "S0687",
+          "name": "Cyclops Blink",
+          "type": "malware"
+        },
+        {
+          "id": "S1010",
+          "name": "VPNFilter",
+          "type": "malware"
+        },
+        {
+          "id": "S1058",
+          "name": "Prestige",
+          "type": "malware"
+        },
+        {
+          "id": "S1072",
+          "name": "Industroyer2",
+          "type": "malware"
+        },
+        {
+          "id": "S1125",
+          "name": "AcidRain",
+          "type": "malware"
+        },
+        {
+          "id": "S1167",
+          "name": "AcidPour",
+          "type": "malware"
+        },
+        {
+          "id": "S1189",
+          "name": "Neo-reGeorg",
+          "type": "malware"
+        },
+        {
+          "id": "S1190",
+          "name": "Kapeka",
+          "type": "malware"
+        },
+        {
+          "id": "S0002",
+          "name": "Mimikatz",
+          "type": "tool"
+        },
+        {
+          "id": "S0029",
+          "name": "PsExec",
+          "type": "tool"
+        },
+        {
+          "id": "S0039",
+          "name": "Net",
+          "type": "tool"
+        },
+        {
+          "id": "S0195",
+          "name": "SDelete",
+          "type": "tool"
+        },
+        {
+          "id": "S0231",
+          "name": "Invoke-PSImage",
+          "type": "tool"
+        },
+        {
+          "id": "S0357",
+          "name": "Impacket",
+          "type": "tool"
+        },
+        {
+          "id": "S0363",
+          "name": "Empire",
+          "type": "tool"
+        },
+        {
+          "id": "S0378",
+          "name": "PoshC2",
+          "type": "tool"
+        }
+      ]
+    },
+    "Dark Caracal-283": {
+      "attackId": "G0070",
+      "attackName": "Dark Caracal",
+      "url": "https://attack.mitre.org/groups/G0070/",
+      "matchedOn": "Dark Caracal",
+      "aliases": [
+        "Dark Caracal"
+      ],
+      "modified": "2026-09-02T18:51:43.655Z",
+      "software": [
+        {
+          "id": "S0182",
+          "name": "FinFisher",
+          "type": "malware"
+        },
+        {
+          "id": "S0234",
+          "name": "Bandook",
+          "type": "malware"
+        },
+        {
+          "id": "S0235",
+          "name": "CrossRAT",
+          "type": "malware"
+        }
+      ]
+    },
+    "DarkHotel-543": {
+      "attackId": "G0012",
+      "attackName": "Darkhotel",
+      "url": "https://attack.mitre.org/groups/G0012/",
+      "matchedOn": "DarkHotel",
+      "aliases": [
+        "Darkhotel",
+        "DUBNIUM",
+        "Zigzag Hail"
+      ],
+      "modified": "2026-07-31T18:48:11.260Z",
+      "software": []
+    },
+    "DarkHydrus-722": {
+      "attackId": "G0079",
+      "attackName": "DarkHydrus",
+      "url": "https://attack.mitre.org/groups/G0079/",
+      "matchedOn": "DarkHydrus",
+      "aliases": [
+        "DarkHydrus"
+      ],
+      "modified": "2026-07-31T20:48:36.928Z",
+      "software": [
+        {
+          "id": "S0154",
+          "name": "Cobalt Strike",
+          "type": "malware"
+        },
+        {
+          "id": "S0270",
+          "name": "RogueRobin",
+          "type": "malware"
+        },
+        {
+          "id": "S0002",
+          "name": "Mimikatz",
+          "type": "tool"
+        }
+      ]
+    },
+    "DarkVishnya-264": {
+      "attackId": "G0105",
+      "attackName": "DarkVishnya",
+      "url": "https://attack.mitre.org/groups/G0105/",
+      "matchedOn": "DarkVishnya",
+      "aliases": [
+        "DarkVishnya"
+      ],
+      "modified": "2026-07-31T18:48:04.496Z",
+      "software": [
+        {
+          "id": "S0029",
+          "name": "PsExec",
+          "type": "tool"
+        },
+        {
+          "id": "S0191",
+          "name": "Winexe",
+          "type": "tool"
+        }
+      ]
+    },
+    "Desert Falcons-766": {
+      "attackId": "G1028",
+      "attackName": "APT-C-23",
+      "url": "https://attack.mitre.org/groups/G1028/",
+      "matchedOn": "Arid Viper",
+      "aliases": [
+        "APT-C-23",
+        "Mantis",
+        "Arid Viper",
+        "Desert Falcon",
+        "TAG-63",
+        "Grey Karkadann",
+        "Big Bang APT",
+        "Two-tailed Scorpion"
+      ],
+      "modified": "2026-07-31T20:48:39.666Z",
+      "software": [
+        {
+          "id": "S0339",
+          "name": "Micropsia",
+          "type": "malware"
+        }
+      ]
+    },
+    "DragonOK-571": {
+      "attackId": "G0017",
+      "attackName": "DragonOK",
+      "url": "https://attack.mitre.org/groups/G0017/",
+      "matchedOn": "DragonOK",
+      "aliases": [
+        "DragonOK"
+      ],
+      "modified": "2026-07-31T18:48:26.131Z",
+      "software": [
+        {
+          "id": "S0012",
+          "name": "PoisonIvy",
+          "type": "malware"
+        },
+        {
+          "id": "S0013",
+          "name": "PlugX",
+          "type": "malware"
+        }
+      ]
+    },
+    "El Machete-205": {
+      "attackId": "G0095",
+      "attackName": "Machete",
+      "url": "https://attack.mitre.org/groups/G0095/",
+      "matchedOn": "El Machete",
+      "aliases": [
+        "Machete",
+        "APT-C-43",
+        "El Machete"
+      ],
+      "modified": "2026-07-31T18:47:49.445Z",
+      "software": [
+        {
+          "id": "S0409",
+          "name": "Machete",
+          "type": "malware"
+        }
+      ]
+    },
+    "Energetic Bear-328": {
+      "attackId": "G0035",
+      "attackName": "Dragonfly",
+      "url": "https://attack.mitre.org/groups/G0035/",
+      "matchedOn": "Energetic Bear",
+      "aliases": [
+        "Dragonfly",
+        "TEMP.Isotope",
+        "DYMALLOY",
+        "Berserk Bear",
+        "TG-4192",
+        "Crouching Yeti",
+        "IRON LIBERTY",
+        "Energetic Bear",
+        "Ghost Blizzard",
+        "BROMINE"
+      ],
+      "modified": "2026-07-31T20:48:28.048Z",
+      "software": [
+        {
+          "id": "S0093",
+          "name": "Backdoor.Oldrea",
+          "type": "malware"
+        },
+        {
+          "id": "S0094",
+          "name": "Trojan.Karagany",
+          "type": "malware"
+        },
+        {
+          "id": "S0002",
+          "name": "Mimikatz",
+          "type": "tool"
+        },
+        {
+          "id": "S0029",
+          "name": "PsExec",
+          "type": "tool"
+        },
+        {
+          "id": "S0039",
+          "name": "Net",
+          "type": "tool"
+        },
+        {
+          "id": "S0075",
+          "name": "Reg",
+          "type": "tool"
+        },
+        {
+          "id": "S0108",
+          "name": "netsh",
+          "type": "tool"
+        },
+        {
+          "id": "S0357",
+          "name": "Impacket",
+          "type": "tool"
+        },
+        {
+          "id": "S0488",
+          "name": "CrackMapExec",
+          "type": "tool"
+        },
+        {
+          "id": "S0500",
+          "name": "MCMD",
+          "type": "tool"
+        }
+      ]
+    },
+    "Evasive Panda-103": {
+      "attackId": "G1034",
+      "attackName": "Daggerfly",
+      "url": "https://attack.mitre.org/groups/G1034/",
+      "matchedOn": "Evasive Panda",
+      "aliases": [
+        "Daggerfly",
+        "Evasive Panda",
+        "BRONZE HIGHLAND"
+      ],
+      "modified": "2026-07-31T18:48:26.166Z",
+      "software": [
+        {
+          "id": "S0013",
+          "name": "PlugX",
+          "type": "malware"
+        },
+        {
+          "id": "S1016",
+          "name": "MacMa",
+          "type": "malware"
+        },
+        {
+          "id": "S1146",
+          "name": "MgBot",
+          "type": "malware"
+        },
+        {
+          "id": "S1147",
+          "name": "Nightdoor",
+          "type": "malware"
+        },
+        {
+          "id": "S0075",
+          "name": "Reg",
+          "type": "tool"
+        },
+        {
+          "id": "S0190",
+          "name": "BITSAdmin",
+          "type": "tool"
+        }
+      ]
+    },
+    "Evil Corp-417": {
+      "attackId": "G0119",
+      "attackName": "Indrik Spider",
+      "url": "https://attack.mitre.org/groups/G0119/",
+      "matchedOn": "Evil Corp",
+      "aliases": [
+        "Indrik Spider",
+        "Evil Corp",
+        "Manatee Tempest",
+        "DEV-0243",
+        "UNC2165"
+      ],
+      "modified": "2026-07-31T18:47:34.523Z",
+      "software": [
+        {
+          "id": "S0154",
+          "name": "Cobalt Strike",
+          "type": "malware"
+        },
+        {
+          "id": "S0384",
+          "name": "Dridex",
+          "type": "malware"
+        },
+        {
+          "id": "S0570",
+          "name": "BitPaymer",
+          "type": "malware"
+        },
+        {
+          "id": "S0612",
+          "name": "WastedLocker",
+          "type": "malware"
+        },
+        {
+          "id": "S0002",
+          "name": "Mimikatz",
+          "type": "tool"
+        },
+        {
+          "id": "S0029",
+          "name": "PsExec",
+          "type": "tool"
+        },
+        {
+          "id": "S0363",
+          "name": "Empire",
+          "type": "tool"
+        },
+        {
+          "id": "S0695",
+          "name": "Donut",
+          "type": "tool"
+        }
+      ]
+    },
+    "Evilnum-481": {
+      "attackId": "G0120",
+      "attackName": "Evilnum",
+      "url": "https://attack.mitre.org/groups/G0120/",
+      "matchedOn": "Evilnum",
+      "aliases": [
+        "Evilnum"
+      ],
+      "modified": "2026-07-31T18:47:41.686Z",
+      "software": [
+        {
+          "id": "S0284",
+          "name": "More_eggs",
+          "type": "malware"
+        },
+        {
+          "id": "S0568",
+          "name": "EVILNUM",
+          "type": "malware"
+        },
+        {
+          "id": "S0349",
+          "name": "LaZagne",
+          "type": "tool"
+        }
+      ]
+    },
+    "Exotic Lily-194": {
+      "attackId": "G1011",
+      "attackName": "EXOTIC LILY",
+      "url": "https://attack.mitre.org/groups/G1011/",
+      "matchedOn": "Exotic Lily",
+      "aliases": [
+        "EXOTIC LILY"
+      ],
+      "modified": "2026-07-31T18:47:37.990Z",
+      "software": [
+        {
+          "id": "S0534",
+          "name": "Bazar",
+          "type": "malware"
+        },
+        {
+          "id": "S1039",
+          "name": "Bumblebee",
+          "type": "malware"
+        }
+      ]
+    },
+    "FIN10-192": {
+      "attackId": "G0051",
+      "attackName": "FIN10",
+      "url": "https://attack.mitre.org/groups/G0051/",
+      "matchedOn": "FIN10",
+      "aliases": [
+        "FIN10"
+      ],
+      "modified": "2026-07-31T18:48:28.130Z",
+      "software": [
+        {
+          "id": "S0363",
+          "name": "Empire",
+          "type": "tool"
+        }
+      ]
+    },
+    "FIN11-59": {
+      "attackId": "G0092",
+      "attackName": "TA505",
+      "url": "https://attack.mitre.org/groups/G0092/",
+      "matchedOn": "Chimborazo",
+      "aliases": [
+        "TA505",
+        "Hive0065",
+        "Spandex Tempest",
+        "CHIMBORAZO"
+      ],
+      "modified": "2026-07-31T18:48:04.495Z",
+      "software": [
+        {
+          "id": "S0154",
+          "name": "Cobalt Strike",
+          "type": "malware"
+        },
+        {
+          "id": "S0266",
+          "name": "TrickBot",
+          "type": "malware"
+        },
+        {
+          "id": "S0344",
+          "name": "Azorult",
+          "type": "malware"
+        },
+        {
+          "id": "S0381",
+          "name": "FlawedAmmyy",
+          "type": "malware"
+        },
+        {
+          "id": "S0382",
+          "name": "ServHelper",
+          "type": "malware"
+        },
+        {
+          "id": "S0383",
+          "name": "FlawedGrace",
+          "type": "malware"
+        },
+        {
+          "id": "S0384",
+          "name": "Dridex",
+          "type": "malware"
+        },
+        {
+          "id": "S0460",
+          "name": "Get2",
+          "type": "malware"
+        },
+        {
+          "id": "S0461",
+          "name": "SDBbot",
+          "type": "malware"
+        },
+        {
+          "id": "S0611",
+          "name": "Clop",
+          "type": "malware"
+        },
+        {
+          "id": "S1025",
+          "name": "Amadey",
+          "type": "malware"
+        },
+        {
+          "id": "S0002",
+          "name": "Mimikatz",
+          "type": "tool"
+        },
+        {
+          "id": "S0039",
+          "name": "Net",
+          "type": "tool"
+        },
+        {
+          "id": "S0194",
+          "name": "PowerSploit",
+          "type": "tool"
+        },
+        {
+          "id": "S0521",
+          "name": "BloodHound",
+          "type": "tool"
+        },
+        {
+          "id": "S0552",
+          "name": "AdFind",
+          "type": "tool"
+        }
+      ]
+    },
+    "FIN13-361": {
+      "attackId": "G1016",
+      "attackName": "FIN13",
+      "url": "https://attack.mitre.org/groups/G1016/",
+      "matchedOn": "FIN13",
+      "aliases": [
+        "FIN13",
+        "Elephant Beetle"
+      ],
+      "modified": "2026-07-31T18:48:29.757Z",
+      "software": [
+        {
+          "id": "S0002",
+          "name": "Mimikatz",
+          "type": "tool"
+        },
+        {
+          "id": "S0160",
+          "name": "certutil",
+          "type": "tool"
+        },
+        {
+          "id": "S0357",
+          "name": "Impacket",
+          "type": "tool"
+        },
+        {
+          "id": "S0363",
+          "name": "Empire",
+          "type": "tool"
+        }
+      ]
+    },
+    "FIN4-313": {
+      "attackId": "G0085",
+      "attackName": "FIN4",
+      "url": "https://attack.mitre.org/groups/G0085/",
+      "matchedOn": "FIN4",
+      "aliases": [
+        "FIN4"
+      ],
+      "modified": "2026-07-31T20:48:48.493Z",
+      "software": []
+    },
+    "FIN5-689": {
+      "attackId": "G0053",
+      "attackName": "FIN5",
+      "url": "https://attack.mitre.org/groups/G0053/",
+      "matchedOn": "FIN5",
+      "aliases": [
+        "FIN5"
+      ],
+      "modified": "2026-07-31T20:48:39.976Z",
+      "software": [
+        {
+          "id": "S0169",
+          "name": "RawPOS",
+          "type": "malware"
+        },
+        {
+          "id": "S0173",
+          "name": "FLIPSIDE",
+          "type": "malware"
+        },
+        {
+          "id": "S0005",
+          "name": "Windows Credential Editor",
+          "type": "tool"
+        },
+        {
+          "id": "S0006",
+          "name": "pwdump",
+          "type": "tool"
+        },
+        {
+          "id": "S0029",
+          "name": "PsExec",
+          "type": "tool"
+        },
+        {
+          "id": "S0195",
+          "name": "SDelete",
+          "type": "tool"
+        }
+      ]
+    },
+    "FIN6-171": {
+      "attackId": "G0037",
+      "attackName": "FIN6",
+      "url": "https://attack.mitre.org/groups/G0037/",
+      "matchedOn": "FIN6",
+      "aliases": [
+        "FIN6",
+        "Magecart Group 6",
+        "ITG08",
+        "Skeleton Spider",
+        "TAAL",
+        "Camouflage Tempest"
+      ],
+      "modified": "2026-07-31T20:48:30.435Z",
+      "software": [
+        {
+          "id": "S0154",
+          "name": "Cobalt Strike",
+          "type": "malware"
+        },
+        {
+          "id": "S0284",
+          "name": "More_eggs",
+          "type": "malware"
+        },
+        {
+          "id": "S0372",
+          "name": "LockerGoga",
+          "type": "malware"
+        },
+        {
+          "id": "S0381",
+          "name": "FlawedAmmyy",
+          "type": "malware"
+        },
+        {
+          "id": "S0446",
+          "name": "Ryuk",
+          "type": "malware"
+        },
+        {
+          "id": "S0449",
+          "name": "Maze",
+          "type": "malware"
+        },
+        {
+          "id": "S0503",
+          "name": "FrameworkPOS",
+          "type": "malware"
+        },
+        {
+          "id": "S0632",
+          "name": "GrimAgent",
+          "type": "malware"
+        },
+        {
+          "id": "S0002",
+          "name": "Mimikatz",
+          "type": "tool"
+        },
+        {
+          "id": "S0005",
+          "name": "Windows Credential Editor",
+          "type": "tool"
+        },
+        {
+          "id": "S0029",
+          "name": "PsExec",
+          "type": "tool"
+        },
+        {
+          "id": "S0552",
+          "name": "AdFind",
+          "type": "tool"
+        }
+      ]
+    },
+    "FIN7-307": {
+      "attackId": "G0046",
+      "attackName": "FIN7",
+      "url": "https://attack.mitre.org/groups/G0046/",
+      "matchedOn": "FIN7",
+      "aliases": [
+        "FIN7",
+        "GOLD NIAGARA",
+        "ITG14",
+        "Carbon Spider",
+        "ELBRUS",
+        "Sangria Tempest"
+      ],
+      "modified": "2026-07-31T20:48:31.412Z",
+      "software": [
+        {
+          "id": "S0030",
+          "name": "Carbanak",
+          "type": "malware"
+        },
+        {
+          "id": "S0145",
+          "name": "POWERSOURCE",
+          "type": "malware"
+        },
+        {
+          "id": "S0146",
+          "name": "TEXTMATE",
+          "type": "malware"
+        },
+        {
+          "id": "S0151",
+          "name": "HALFBAKED",
+          "type": "malware"
+        },
+        {
+          "id": "S0154",
+          "name": "Cobalt Strike",
+          "type": "malware"
+        },
+        {
+          "id": "S0390",
+          "name": "SQLRat",
+          "type": "malware"
+        },
+        {
+          "id": "S0415",
+          "name": "BOOSTWRITE",
+          "type": "malware"
+        },
+        {
+          "id": "S0416",
+          "name": "RDFSNIFFER",
+          "type": "malware"
+        },
+        {
+          "id": "S0417",
+          "name": "GRIFFON",
+          "type": "malware"
+        },
+        {
+          "id": "S0449",
+          "name": "Maze",
+          "type": "malware"
+        },
+        {
+          "id": "S0496",
+          "name": "REvil",
+          "type": "malware"
+        },
+        {
+          "id": "S0517",
+          "name": "Pillowmint",
+          "type": "malware"
+        },
+        {
+          "id": "S0648",
+          "name": "JSS Loader",
+          "type": "malware"
+        },
+        {
+          "id": "S0681",
+          "name": "Lizar",
+          "type": "malware"
+        },
+        {
+          "id": "S9001",
+          "name": "SystemBC",
+          "type": "malware"
+        },
+        {
+          "id": "S0002",
+          "name": "Mimikatz",
+          "type": "tool"
+        },
+        {
+          "id": "S0194",
+          "name": "PowerSploit",
+          "type": "tool"
+        },
+        {
+          "id": "S0488",
+          "name": "CrackMapExec",
+          "type": "tool"
+        },
+        {
+          "id": "S0552",
+          "name": "AdFind",
+          "type": "tool"
+        }
+      ]
+    },
+    "FIN8-669": {
+      "attackId": "G0061",
+      "attackName": "FIN8",
+      "url": "https://attack.mitre.org/groups/G0061/",
+      "matchedOn": "FIN8",
+      "aliases": [
+        "FIN8",
+        "Syssphinx"
+      ],
+      "modified": "2026-07-31T18:48:28.923Z",
+      "software": [
+        {
+          "id": "S0196",
+          "name": "PUNCHBUGGY",
+          "type": "malware"
+        },
+        {
+          "id": "S0197",
+          "name": "PUNCHTRACK",
+          "type": "malware"
+        },
+        {
+          "id": "S0481",
+          "name": "Ragnar Locker",
+          "type": "malware"
+        },
+        {
+          "id": "S1081",
+          "name": "BADHATCH",
+          "type": "malware"
+        },
+        {
+          "id": "S1085",
+          "name": "Sardonic",
+          "type": "malware"
+        },
+        {
+          "id": "S0029",
+          "name": "PsExec",
+          "type": "tool"
+        },
+        {
+          "id": "S0039",
+          "name": "Net",
+          "type": "tool"
+        },
+        {
+          "id": "S0097",
+          "name": "Ping",
+          "type": "tool"
+        },
+        {
+          "id": "S0105",
+          "name": "dsquery",
+          "type": "tool"
+        },
+        {
+          "id": "S0357",
+          "name": "Impacket",
+          "type": "tool"
+        },
+        {
+          "id": "S0359",
+          "name": "Nltest",
+          "type": "tool"
+        }
+      ]
+    },
+    "Flash Kitten-387": {
+      "attackId": "G0077",
+      "attackName": "Leafminer",
+      "url": "https://attack.mitre.org/groups/G0077/",
+      "matchedOn": "Raspite",
+      "aliases": [
+        "Leafminer",
+        "Raspite"
+      ],
+      "modified": "2026-07-31T18:47:48.258Z",
+      "software": [
+        {
+          "id": "S0002",
+          "name": "Mimikatz",
+          "type": "tool"
+        },
+        {
+          "id": "S0029",
+          "name": "PsExec",
+          "type": "tool"
+        },
+        {
+          "id": "S0349",
+          "name": "LaZagne",
+          "type": "tool"
+        },
+        {
+          "id": "S0413",
+          "name": "MailSniper",
+          "type": "tool"
+        }
+      ]
+    },
+    "Flying Kitten-566": {
+      "attackId": "G0130",
+      "attackName": "Ajax Security Team",
+      "url": "https://attack.mitre.org/groups/G0130/",
+      "matchedOn": "Flying Kitten",
+      "aliases": [
+        "Ajax Security Team",
+        "Operation Woolen-Goldfish",
+        "AjaxTM",
+        "Rocket Kitten",
+        "Flying Kitten",
+        "Operation Saffron Rose"
+      ],
+      "modified": "2026-07-31T18:48:27.351Z",
+      "software": [
+        {
+          "id": "S0224",
+          "name": "Havij",
+          "type": "tool"
+        },
+        {
+          "id": "S0225",
+          "name": "sqlmap",
+          "type": "tool"
+        }
+      ]
+    },
+    "FruityArmor-319": {
+      "attackId": "G0038",
+      "attackName": "Stealth Falcon",
+      "url": "https://attack.mitre.org/groups/G0038/",
+      "matchedOn": "Stealth Falcon",
+      "aliases": [
+        "Stealth Falcon"
+      ],
+      "modified": "2026-07-31T18:48:06.436Z",
+      "software": []
+    },
+    "Gallium-234": {
+      "attackId": "G0093",
+      "attackName": "GALLIUM",
+      "url": "https://attack.mitre.org/groups/G0093/",
+      "matchedOn": "Gallium",
+      "aliases": [
+        "GALLIUM",
+        "Granite Typhoon"
+      ],
+      "modified": "2026-07-31T18:47:36.314Z",
+      "software": [
+        {
+          "id": "S0012",
+          "name": "PoisonIvy",
+          "type": "malware"
+        },
+        {
+          "id": "S0013",
+          "name": "PlugX",
+          "type": "malware"
+        },
+        {
+          "id": "S0020",
+          "name": "China Chopper",
+          "type": "malware"
+        },
+        {
+          "id": "S0564",
+          "name": "BlackMould",
+          "type": "malware"
+        },
+        {
+          "id": "S1031",
+          "name": "PingPull",
+          "type": "malware"
+        },
+        {
+          "id": "S0002",
+          "name": "Mimikatz",
+          "type": "tool"
+        },
+        {
+          "id": "S0005",
+          "name": "Windows Credential Editor",
+          "type": "tool"
+        },
+        {
+          "id": "S0029",
+          "name": "PsExec",
+          "type": "tool"
+        },
+        {
+          "id": "S0039",
+          "name": "Net",
+          "type": "tool"
+        },
+        {
+          "id": "S0040",
+          "name": "HTRAN",
+          "type": "tool"
+        },
+        {
+          "id": "S0075",
+          "name": "Reg",
+          "type": "tool"
+        },
+        {
+          "id": "S0097",
+          "name": "Ping",
+          "type": "tool"
+        },
+        {
+          "id": "S0100",
+          "name": "ipconfig",
+          "type": "tool"
+        },
+        {
+          "id": "S0106",
+          "name": "cmd",
+          "type": "tool"
+        },
+        {
+          "id": "S0110",
+          "name": "at",
+          "type": "tool"
+        },
+        {
+          "id": "S0590",
+          "name": "NBTscan",
+          "type": "tool"
+        }
+      ]
+    },
+    "Gallmaker-254": {
+      "attackId": "G0084",
+      "attackName": "Gallmaker",
+      "url": "https://attack.mitre.org/groups/G0084/",
+      "matchedOn": "Gallmaker",
+      "aliases": [
+        "Gallmaker"
+      ],
+      "modified": "2026-07-31T18:47:47.052Z",
+      "software": []
+    },
+    "Gamaredon-0": {
+      "attackId": "G0047",
+      "attackName": "Gamaredon Group",
+      "url": "https://attack.mitre.org/groups/G0047/",
+      "matchedOn": "NastyShrew",
+      "aliases": [
+        "Gamaredon Group",
+        "IRON TILDEN",
+        "Primitive Bear",
+        "ACTINIUM",
+        "Armageddon",
+        "Shuckworm",
+        "DEV-0157",
+        "Aqua Blizzard",
+        "NastyShrew"
+      ],
+      "modified": "2026-10-01T23:37:12.271Z",
+      "software": [
+        {
+          "id": "S0147",
+          "name": "Pteranodon",
+          "type": "malware"
+        },
+        {
+          "id": "S0685",
+          "name": "PowerPunch",
+          "type": "malware"
+        },
+        {
+          "id": "S0686",
+          "name": "QuietSieve",
+          "type": "malware"
+        },
+        {
+          "id": "S0075",
+          "name": "Reg",
+          "type": "tool"
+        },
+        {
+          "id": "S0097",
+          "name": "Ping",
+          "type": "tool"
+        },
+        {
+          "id": "S0332",
+          "name": "Remcos",
+          "type": "tool"
+        }
+      ]
+    },
+    "Gcman-456": {
+      "attackId": "G0036",
+      "attackName": "GCMAN",
+      "url": "https://attack.mitre.org/groups/G0036/",
+      "matchedOn": "Gcman",
+      "aliases": [
+        "GCMAN"
+      ],
+      "modified": "2026-07-31T18:47:37.385Z",
+      "software": []
+    },
+    "Gold Lotus-415": {
+      "attackId": "G1043",
+      "attackName": "BlackByte",
+      "url": "https://attack.mitre.org/groups/G1043/",
+      "matchedOn": "Hecamede",
+      "aliases": [
+        "BlackByte",
+        "Hecamede"
+      ],
+      "modified": "2026-07-31T18:47:34.923Z",
+      "software": [
+        {
+          "id": "S0154",
+          "name": "Cobalt Strike",
+          "type": "malware"
+        },
+        {
+          "id": "S1179",
+          "name": "Exbyte",
+          "type": "malware"
+        },
+        {
+          "id": "S1180",
+          "name": "BlackByte Ransomware",
+          "type": "malware"
+        },
+        {
+          "id": "S1181",
+          "name": "BlackByte 2.0 Ransomware",
+          "type": "malware"
+        },
+        {
+          "id": "S0002",
+          "name": "Mimikatz",
+          "type": "tool"
+        },
+        {
+          "id": "S0029",
+          "name": "PsExec",
+          "type": "tool"
+        },
+        {
+          "id": "S0099",
+          "name": "Arp",
+          "type": "tool"
+        },
+        {
+          "id": "S0552",
+          "name": "AdFind",
+          "type": "tool"
+        }
+      ]
+    },
+    "Gold Riverview-159": {
+      "attackId": "G0092",
+      "attackName": "TA505",
+      "url": "https://attack.mitre.org/groups/G0092/",
+      "matchedOn": "Spandex Tempest",
+      "aliases": [
+        "TA505",
+        "Hive0065",
+        "Spandex Tempest",
+        "CHIMBORAZO"
+      ],
+      "modified": "2026-07-31T18:48:04.495Z",
+      "software": [
+        {
+          "id": "S0154",
+          "name": "Cobalt Strike",
+          "type": "malware"
+        },
+        {
+          "id": "S0266",
+          "name": "TrickBot",
+          "type": "malware"
+        },
+        {
+          "id": "S0344",
+          "name": "Azorult",
+          "type": "malware"
+        },
+        {
+          "id": "S0381",
+          "name": "FlawedAmmyy",
+          "type": "malware"
+        },
+        {
+          "id": "S0382",
+          "name": "ServHelper",
+          "type": "malware"
+        },
+        {
+          "id": "S0383",
+          "name": "FlawedGrace",
+          "type": "malware"
+        },
+        {
+          "id": "S0384",
+          "name": "Dridex",
+          "type": "malware"
+        },
+        {
+          "id": "S0460",
+          "name": "Get2",
+          "type": "malware"
+        },
+        {
+          "id": "S0461",
+          "name": "SDBbot",
+          "type": "malware"
+        },
+        {
+          "id": "S0611",
+          "name": "Clop",
+          "type": "malware"
+        },
+        {
+          "id": "S1025",
+          "name": "Amadey",
+          "type": "malware"
+        },
+        {
+          "id": "S0002",
+          "name": "Mimikatz",
+          "type": "tool"
+        },
+        {
+          "id": "S0039",
+          "name": "Net",
+          "type": "tool"
+        },
+        {
+          "id": "S0194",
+          "name": "PowerSploit",
+          "type": "tool"
+        },
+        {
+          "id": "S0521",
+          "name": "BloodHound",
+          "type": "tool"
+        },
+        {
+          "id": "S0552",
+          "name": "AdFind",
+          "type": "tool"
+        }
+      ]
+    },
+    "Golden Falcon-288": {
+      "attackId": "G0133",
+      "attackName": "Nomadic Octopus",
+      "url": "https://attack.mitre.org/groups/G0133/",
+      "matchedOn": "DustSquad",
+      "aliases": [
+        "Nomadic Octopus",
+        "DustSquad"
+      ],
+      "modified": "2026-07-31T18:48:30.218Z",
+      "software": [
+        {
+          "id": "S0340",
+          "name": "Octopus",
+          "type": "malware"
+        }
+      ]
+    },
+    "Gorgon Group-326": {
+      "attackId": "G0078",
+      "attackName": "Gorgon Group",
+      "url": "https://attack.mitre.org/groups/G0078/",
+      "matchedOn": "Gorgon Group",
+      "aliases": [
+        "Gorgon Group"
+      ],
+      "modified": "2026-07-31T18:47:42.035Z",
+      "software": [
+        {
+          "id": "S0336",
+          "name": "NanoCore",
+          "type": "malware"
+        },
+        {
+          "id": "S0385",
+          "name": "njRAT",
+          "type": "malware"
+        },
+        {
+          "id": "S0262",
+          "name": "QuasarRAT",
+          "type": "tool"
+        },
+        {
+          "id": "S0332",
+          "name": "Remcos",
+          "type": "tool"
+        }
+      ]
+    },
+    "Group5-676": {
+      "attackId": "G0043",
+      "attackName": "Group5",
+      "url": "https://attack.mitre.org/groups/G0043/",
+      "matchedOn": "Group5",
+      "aliases": [
+        "Group5"
+      ],
+      "modified": "2026-07-31T18:48:01.862Z",
+      "software": [
+        {
+          "id": "S0336",
+          "name": "NanoCore",
+          "type": "malware"
+        },
+        {
+          "id": "S0385",
+          "name": "njRAT",
+          "type": "malware"
+        }
+      ]
+    },
+    "Hafnium-521": {
+      "attackId": "G0125",
+      "attackName": "HAFNIUM",
+      "url": "https://attack.mitre.org/groups/G0125/",
+      "matchedOn": "Hafnium",
+      "aliases": [
+        "HAFNIUM",
+        "Operation Exchange Marauder",
+        "Silk Typhoon"
+      ],
+      "modified": "2026-07-31T18:47:43.478Z",
+      "software": [
+        {
+          "id": "S0020",
+          "name": "China Chopper",
+          "type": "malware"
+        },
+        {
+          "id": "S0073",
+          "name": "ASPXSpy",
+          "type": "malware"
+        },
+        {
+          "id": "S1011",
+          "name": "Tarrask",
+          "type": "malware"
+        },
+        {
+          "id": "S0029",
+          "name": "PsExec",
+          "type": "tool"
+        },
+        {
+          "id": "S0357",
+          "name": "Impacket",
+          "type": "tool"
+        },
+        {
+          "id": "S1155",
+          "name": "Covenant",
+          "type": "tool"
+        }
+      ]
+    },
+    "Hexane-569": {
+      "attackId": "G1001",
+      "attackName": "HEXANE",
+      "url": "https://attack.mitre.org/groups/G1001/",
+      "matchedOn": "Hexane",
+      "aliases": [
+        "HEXANE",
+        "Lyceum",
+        "Siamesekitten",
+        "Spirlin"
+      ],
+      "modified": "2026-07-31T20:48:51.374Z",
+      "software": [
+        {
+          "id": "S1014",
+          "name": "DanBot",
+          "type": "malware"
+        },
+        {
+          "id": "S1015",
+          "name": "Milan",
+          "type": "malware"
+        },
+        {
+          "id": "S1019",
+          "name": "Shark",
+          "type": "malware"
+        },
+        {
+          "id": "S1020",
+          "name": "Kevin",
+          "type": "malware"
+        },
+        {
+          "id": "S1021",
+          "name": "DnsSystem",
+          "type": "malware"
+        },
+        {
+          "id": "S0002",
+          "name": "Mimikatz",
+          "type": "tool"
+        },
+        {
+          "id": "S0097",
+          "name": "Ping",
+          "type": "tool"
+        },
+        {
+          "id": "S0100",
+          "name": "ipconfig",
+          "type": "tool"
+        },
+        {
+          "id": "S0104",
+          "name": "netstat",
+          "type": "tool"
+        },
+        {
+          "id": "S0190",
+          "name": "BITSAdmin",
+          "type": "tool"
+        },
+        {
+          "id": "S0363",
+          "name": "Empire",
+          "type": "tool"
+        },
+        {
+          "id": "S0378",
+          "name": "PoshC2",
+          "type": "tool"
+        }
+      ]
+    },
+    "HomeLand Justice-311": {
+      "attackId": "G1055",
+      "attackName": "VOID MANTICORE",
+      "url": "https://attack.mitre.org/groups/G1055/",
+      "matchedOn": "HomeLand Justice",
+      "aliases": [
+        "VOID MANTICORE",
+        "COBALT MYSTIQUE",
+        "Handala Hack",
+        "Homeland Justice",
+        "Karma",
+        "Karmabelow80",
+        "BANISHED KITTEN",
+        "Red Sandstorm"
+      ],
+      "modified": "2026-07-31T18:48:24.451Z",
+      "software": []
+    },
+    "Honey Spider-418": {
+      "attackId": "G1038",
+      "attackName": "TA578",
+      "url": "https://attack.mitre.org/groups/G1038/",
+      "matchedOn": "TA578",
+      "aliases": [
+        "TA578"
+      ],
+      "modified": "2026-07-31T18:48:11.583Z",
+      "software": [
+        {
+          "id": "S0483",
+          "name": "IcedID",
+          "type": "malware"
+        },
+        {
+          "id": "S1039",
+          "name": "Bumblebee",
+          "type": "malware"
+        },
+        {
+          "id": "S1160",
+          "name": "Latrodectus",
+          "type": "malware"
+        }
+      ]
+    },
+    "Inc Ransom-44": {
+      "attackId": "G1032",
+      "attackName": "INC Ransom",
+      "url": "https://attack.mitre.org/groups/G1032/",
+      "matchedOn": "Inc Ransom",
+      "aliases": [
+        "INC Ransom",
+        "GOLD IONIC"
+      ],
+      "modified": "2026-07-31T20:48:47.333Z",
+      "software": [
+        {
+          "id": "S1139",
+          "name": "INC Ransomware",
+          "type": "malware"
+        },
+        {
+          "id": "S0029",
+          "name": "PsExec",
+          "type": "tool"
+        },
+        {
+          "id": "S0039",
+          "name": "Net",
+          "type": "tool"
+        },
+        {
+          "id": "S0183",
+          "name": "Tor",
+          "type": "tool"
+        },
+        {
+          "id": "S0359",
+          "name": "Nltest",
+          "type": "tool"
+        },
+        {
+          "id": "S0404",
+          "name": "esentutl",
+          "type": "tool"
+        },
+        {
+          "id": "S0552",
+          "name": "AdFind",
+          "type": "tool"
+        },
+        {
+          "id": "S1040",
+          "name": "Rclone",
+          "type": "tool"
+        }
+      ]
+    },
+    "IndigoZebra-497": {
+      "attackId": "G0136",
+      "attackName": "IndigoZebra",
+      "url": "https://attack.mitre.org/groups/G0136/",
+      "matchedOn": "IndigoZebra",
+      "aliases": [
+        "IndigoZebra"
+      ],
+      "modified": "2026-07-31T18:48:23.936Z",
+      "software": [
+        {
+          "id": "S0012",
+          "name": "PoisonIvy",
+          "type": "malware"
+        },
+        {
+          "id": "S0651",
+          "name": "BoxCaon",
+          "type": "malware"
+        },
+        {
+          "id": "S0653",
+          "name": "xCaon",
+          "type": "malware"
+        }
+      ]
+    },
+    "Iridium-211": {
+      "attackId": "G0034",
+      "attackName": "Sandworm Team",
+      "url": "https://attack.mitre.org/groups/G0034/",
+      "matchedOn": "Iridium",
+      "aliases": [
+        "Sandworm Team",
+        "ELECTRUM",
+        "Telebots",
+        "IRON VIKING",
+        "BlackEnergy (Group)",
+        "Quedagh",
+        "Voodoo Bear",
+        "IRIDIUM",
+        "Seashell Blizzard",
+        "FROZENBARENTS",
+        "APT44"
+      ],
+      "modified": "2026-07-31T20:48:32.342Z",
+      "software": [
+        {
+          "id": "S0089",
+          "name": "BlackEnergy",
+          "type": "malware"
+        },
+        {
+          "id": "S0154",
+          "name": "Cobalt Strike",
+          "type": "malware"
+        },
+        {
+          "id": "S0342",
+          "name": "GreyEnergy",
+          "type": "malware"
+        },
+        {
+          "id": "S0343",
+          "name": "Exaramel for Windows",
+          "type": "malware"
+        },
+        {
+          "id": "S0365",
+          "name": "Olympic Destroyer",
+          "type": "malware"
+        },
+        {
+          "id": "S0368",
+          "name": "NotPetya",
+          "type": "malware"
+        },
+        {
+          "id": "S0401",
+          "name": "Exaramel for Linux",
+          "type": "malware"
+        },
+        {
+          "id": "S0598",
+          "name": "P.A.S. Webshell",
+          "type": "malware"
+        },
+        {
+          "id": "S0604",
+          "name": "Industroyer",
+          "type": "malware"
+        },
+        {
+          "id": "S0606",
+          "name": "Bad Rabbit",
+          "type": "malware"
+        },
+        {
+          "id": "S0607",
+          "name": "KillDisk",
+          "type": "malware"
+        },
+        {
+          "id": "S0687",
+          "name": "Cyclops Blink",
+          "type": "malware"
+        },
+        {
+          "id": "S1010",
+          "name": "VPNFilter",
+          "type": "malware"
+        },
+        {
+          "id": "S1058",
+          "name": "Prestige",
+          "type": "malware"
+        },
+        {
+          "id": "S1072",
+          "name": "Industroyer2",
+          "type": "malware"
+        },
+        {
+          "id": "S1125",
+          "name": "AcidRain",
+          "type": "malware"
+        },
+        {
+          "id": "S1167",
+          "name": "AcidPour",
+          "type": "malware"
+        },
+        {
+          "id": "S1189",
+          "name": "Neo-reGeorg",
+          "type": "malware"
+        },
+        {
+          "id": "S1190",
+          "name": "Kapeka",
+          "type": "malware"
+        },
+        {
+          "id": "S0002",
+          "name": "Mimikatz",
+          "type": "tool"
+        },
+        {
+          "id": "S0029",
+          "name": "PsExec",
+          "type": "tool"
+        },
+        {
+          "id": "S0039",
+          "name": "Net",
+          "type": "tool"
+        },
+        {
+          "id": "S0195",
+          "name": "SDelete",
+          "type": "tool"
+        },
+        {
+          "id": "S0231",
+          "name": "Invoke-PSImage",
+          "type": "tool"
+        },
+        {
+          "id": "S0357",
+          "name": "Impacket",
+          "type": "tool"
+        },
+        {
+          "id": "S0363",
+          "name": "Empire",
+          "type": "tool"
+        },
+        {
+          "id": "S0378",
+          "name": "PoshC2",
+          "type": "tool"
+        }
+      ]
+    },
+    "Iron Group-755": {
+      "attackId": "G0106",
+      "attackName": "Rocke",
+      "url": "https://attack.mitre.org/groups/G0106/",
+      "matchedOn": "Rocke",
+      "aliases": [
+        "Rocke"
+      ],
+      "modified": "2026-07-31T18:47:51.614Z",
+      "software": []
+    },
+    "LAPSUS$-30": {
+      "attackId": "G1004",
+      "attackName": "LAPSUS$",
+      "url": "https://attack.mitre.org/groups/G1004/",
+      "matchedOn": "LAPSUS$",
+      "aliases": [
+        "LAPSUS$",
+        "DEV-0537",
+        "Strawberry Tempest"
+      ],
+      "modified": "2026-07-31T20:48:49.009Z",
+      "software": [
+        {
+          "id": "S0002",
+          "name": "Mimikatz",
+          "type": "tool"
+        }
+      ]
+    },
+    "Lazarus Group-775": {
+      "attackId": "G0032",
+      "attackName": "Lazarus Group",
+      "url": "https://attack.mitre.org/groups/G0032/",
+      "matchedOn": "Lazarus Group",
+      "aliases": [
+        "Lazarus Group",
+        "Labyrinth Chollima",
+        "HIDDEN COBRA",
+        "Guardians of Peace",
+        "ZINC",
+        "NICKEL ACADEMY",
+        "Diamond Sleet"
+      ],
+      "modified": "2026-07-31T20:48:46.106Z",
+      "software": [
+        {
+          "id": "S0180",
+          "name": "Volgmer",
+          "type": "malware"
+        },
+        {
+          "id": "S0181",
+          "name": "FALLCHILL",
+          "type": "malware"
+        },
+        {
+          "id": "S0238",
+          "name": "Proxysvc",
+          "type": "malware"
+        },
+        {
+          "id": "S0239",
+          "name": "Bankshot",
+          "type": "malware"
+        },
+        {
+          "id": "S0241",
+          "name": "RATANKBA",
+          "type": "malware"
+        },
+        {
+          "id": "S0245",
+          "name": "BADCALL",
+          "type": "malware"
+        },
+        {
+          "id": "S0246",
+          "name": "HARDRAIN",
+          "type": "malware"
+        },
+        {
+          "id": "S0263",
+          "name": "TYPEFRAME",
+          "type": "malware"
+        },
+        {
+          "id": "S0271",
+          "name": "KEYMARBLE",
+          "type": "malware"
+        },
+        {
+          "id": "S0347",
+          "name": "AuditCred",
+          "type": "malware"
+        },
+        {
+          "id": "S0366",
+          "name": "WannaCry",
+          "type": "malware"
+        },
+        {
+          "id": "S0376",
+          "name": "HOPLIGHT",
+          "type": "malware"
+        },
+        {
+          "id": "S0431",
+          "name": "HotCroissant",
+          "type": "malware"
+        },
+        {
+          "id": "S0497",
+          "name": "Dacls",
+          "type": "malware"
+        },
+        {
+          "id": "S0498",
+          "name": "Cryptoistic",
+          "type": "malware"
+        },
+        {
+          "id": "S0520",
+          "name": "BLINDINGCAN",
+          "type": "malware"
+        },
+        {
+          "id": "S0567",
+          "name": "Dtrack",
+          "type": "malware"
+        },
+        {
+          "id": "S0584",
+          "name": "AppleJeus",
+          "type": "malware"
+        },
+        {
+          "id": "S0586",
+          "name": "TAINTEDSCRIBE",
+          "type": "malware"
+        },
+        {
+          "id": "S0593",
+          "name": "ECCENTRICBANDWAGON",
+          "type": "malware"
+        },
+        {
+          "id": "S0665",
+          "name": "ThreatNeedle",
+          "type": "malware"
+        },
+        {
+          "id": "S1182",
+          "name": "MagicRAT",
+          "type": "malware"
+        },
+        {
+          "id": "S0103",
+          "name": "route",
+          "type": "tool"
+        },
+        {
+          "id": "S0108",
+          "name": "netsh",
+          "type": "tool"
+        },
+        {
+          "id": "S0174",
+          "name": "Responder",
+          "type": "tool"
+        },
+        {
+          "id": "S0364",
+          "name": "RawDisk",
+          "type": "tool"
+        }
+      ]
+    },
+    "LazyScripter-633": {
+      "attackId": "G0140",
+      "attackName": "LazyScripter",
+      "url": "https://attack.mitre.org/groups/G0140/",
+      "matchedOn": "LazyScripter",
+      "aliases": [
+        "LazyScripter"
+      ],
+      "modified": "2026-07-31T18:48:12.417Z",
+      "software": [
+        {
+          "id": "S0385",
+          "name": "njRAT",
+          "type": "malware"
+        },
+        {
+          "id": "S0669",
+          "name": "KOCTOPUS",
+          "type": "malware"
+        },
+        {
+          "id": "S0250",
+          "name": "Koadic",
+          "type": "tool"
+        },
+        {
+          "id": "S0262",
+          "name": "QuasarRAT",
+          "type": "tool"
+        },
+        {
+          "id": "S0332",
+          "name": "Remcos",
+          "type": "tool"
+        },
+        {
+          "id": "S0363",
+          "name": "Empire",
+          "type": "tool"
+        },
+        {
+          "id": "S0508",
+          "name": "ngrok",
+          "type": "tool"
+        }
+      ]
+    },
+    "Leviathan-191": {
+      "attackId": "G0065",
+      "attackName": "Leviathan",
+      "url": "https://attack.mitre.org/groups/G0065/",
+      "matchedOn": "Leviathan",
+      "aliases": [
+        "Leviathan",
+        "MUDCARP",
+        "Kryptonite Panda",
+        "Gadolinium",
+        "BRONZE MOHAWK",
+        "TEMP.Jumper",
+        "APT40",
+        "TEMP.Periscope",
+        "Gingham Typhoon"
+      ],
+      "modified": "2026-07-31T20:48:37.749Z",
+      "software": [
+        {
+          "id": "S0020",
+          "name": "China Chopper",
+          "type": "malware"
+        },
+        {
+          "id": "S0021",
+          "name": "Derusbi",
+          "type": "malware"
+        },
+        {
+          "id": "S0032",
+          "name": "gh0st RAT",
+          "type": "malware"
+        },
+        {
+          "id": "S0069",
+          "name": "BLACKCOFFEE",
+          "type": "malware"
+        },
+        {
+          "id": "S0154",
+          "name": "Cobalt Strike",
+          "type": "malware"
+        },
+        {
+          "id": "S0228",
+          "name": "NanHaiShu",
+          "type": "malware"
+        },
+        {
+          "id": "S0229",
+          "name": "Orz",
+          "type": "malware"
+        },
+        {
+          "id": "S0232",
+          "name": "HOMEFRY",
+          "type": "malware"
+        },
+        {
+          "id": "S0233",
+          "name": "MURKYTOP",
+          "type": "malware"
+        },
+        {
+          "id": "S0642",
+          "name": "BADFLICK",
+          "type": "malware"
+        },
+        {
+          "id": "S0005",
+          "name": "Windows Credential Editor",
+          "type": "tool"
+        },
+        {
+          "id": "S0039",
+          "name": "Net",
+          "type": "tool"
+        },
+        {
+          "id": "S0110",
+          "name": "at",
+          "type": "tool"
+        },
+        {
+          "id": "S0183",
+          "name": "Tor",
+          "type": "tool"
+        },
+        {
+          "id": "S0190",
+          "name": "BITSAdmin",
+          "type": "tool"
+        },
+        {
+          "id": "S0194",
+          "name": "PowerSploit",
+          "type": "tool"
+        },
+        {
+          "id": "S0363",
+          "name": "Empire",
+          "type": "tool"
+        }
+      ]
+    },
+    "Lockean-542": {
+      "attackId": "G1037",
+      "attackName": "TA577",
+      "url": "https://attack.mitre.org/groups/G1037/",
+      "matchedOn": "TA577",
+      "aliases": [
+        "TA577"
+      ],
+      "modified": "2026-07-31T18:47:37.994Z",
+      "software": [
+        {
+          "id": "S0650",
+          "name": "QakBot",
+          "type": "malware"
+        },
+        {
+          "id": "S1145",
+          "name": "Pikabot",
+          "type": "malware"
+        },
+        {
+          "id": "S1160",
+          "name": "Latrodectus",
+          "type": "malware"
+        }
+      ]
+    },
+    "Lorec53-423": {
+      "attackId": "G1031",
+      "attackName": "Saint Bear",
+      "url": "https://attack.mitre.org/groups/G1031/",
+      "matchedOn": "Lorec53",
+      "aliases": [
+        "Saint Bear",
+        "Storm-0587",
+        "TA471",
+        "UAC-0056",
+        "Lorec53"
+      ],
+      "modified": "2026-07-31T18:47:59.664Z",
+      "software": [
+        {
+          "id": "S1017",
+          "name": "OutSteel",
+          "type": "malware"
+        },
+        {
+          "id": "S1018",
+          "name": "Saint Bot",
+          "type": "malware"
+        }
+      ]
+    },
+    "Mabna Institute-715": {
+      "attackId": "G0122",
+      "attackName": "Silent Librarian",
+      "url": "https://attack.mitre.org/groups/G0122/",
+      "matchedOn": "TA407",
+      "aliases": [
+        "Silent Librarian",
+        "TA407",
+        "COBALT DICKENS"
+      ],
+      "modified": "2026-07-31T18:48:08.693Z",
+      "software": []
+    },
+    "Malteiro-770": {
+      "attackId": "G1026",
+      "attackName": "Malteiro",
+      "url": "https://attack.mitre.org/groups/G1026/",
+      "matchedOn": "Malteiro",
+      "aliases": [
+        "Malteiro"
+      ],
+      "modified": "2026-07-31T18:48:14.986Z",
+      "software": [
+        {
+          "id": "S1122",
+          "name": "Mispadu",
+          "type": "malware"
+        }
+      ]
+    },
+    "Metador-111": {
+      "attackId": "G1013",
+      "attackName": "Metador",
+      "url": "https://attack.mitre.org/groups/G1013/",
+      "matchedOn": "Metador",
+      "aliases": [
+        "Metador"
+      ],
+      "modified": "2026-07-31T18:48:15.057Z",
+      "software": [
+        {
+          "id": "S1059",
+          "name": "metaMain",
+          "type": "malware"
+        },
+        {
+          "id": "S1060",
+          "name": "Mafalda",
+          "type": "malware"
+        }
+      ]
+    },
+    "Molerats-745": {
+      "attackId": "G0021",
+      "attackName": "Molerats",
+      "url": "https://attack.mitre.org/groups/G0021/",
+      "matchedOn": "Molerats",
+      "aliases": [
+        "Molerats",
+        "Operation Molerats",
+        "Gaza Cybergang"
+      ],
+      "modified": "2026-07-31T18:48:22.843Z",
+      "software": [
+        {
+          "id": "S0012",
+          "name": "PoisonIvy",
+          "type": "malware"
+        },
+        {
+          "id": "S0062",
+          "name": "DustySky",
+          "type": "malware"
+        },
+        {
+          "id": "S0543",
+          "name": "Spark",
+          "type": "malware"
+        },
+        {
+          "id": "S0546",
+          "name": "SharpStage",
+          "type": "malware"
+        },
+        {
+          "id": "S0547",
+          "name": "DropBook",
+          "type": "malware"
+        },
+        {
+          "id": "S0553",
+          "name": "MoleNet",
+          "type": "malware"
+        }
+      ]
+    },
+    "Moonstone Sleet-369": {
+      "attackId": "G1036",
+      "attackName": "Moonstone Sleet",
+      "url": "https://attack.mitre.org/groups/G1036/",
+      "matchedOn": "Moonstone Sleet",
+      "aliases": [
+        "Moonstone Sleet",
+        "Storm-1789"
+      ],
+      "modified": "2026-07-31T18:48:24.240Z",
+      "software": [
+        {
+          "id": "S1242",
+          "name": "Qilin",
+          "type": "malware"
+        }
+      ]
+    },
+    "Moses Staff-249": {
+      "attackId": "G1009",
+      "attackName": "Moses Staff",
+      "url": "https://attack.mitre.org/groups/G1009/",
+      "matchedOn": "Moses Staff",
+      "aliases": [
+        "Moses Staff",
+        "DEV-0500",
+        "Marigold Sandstorm"
+      ],
+      "modified": "2026-07-31T18:47:55.061Z",
+      "software": [
+        {
+          "id": "S1032",
+          "name": "PyDCrypt",
+          "type": "malware"
+        },
+        {
+          "id": "S1033",
+          "name": "DCSrv",
+          "type": "malware"
+        },
+        {
+          "id": "S1034",
+          "name": "StrifeWater",
+          "type": "malware"
+        },
+        {
+          "id": "S0029",
+          "name": "PsExec",
+          "type": "tool"
+        }
+      ]
+    },
+    "MoustachedBouncer-305": {
+      "attackId": "G1019",
+      "attackName": "MoustachedBouncer",
+      "url": "https://attack.mitre.org/groups/G1019/",
+      "matchedOn": "MoustachedBouncer",
+      "aliases": [
+        "MoustachedBouncer"
+      ],
+      "modified": "2026-07-31T20:48:38.550Z",
+      "software": [
+        {
+          "id": "S1088",
+          "name": "Disco",
+          "type": "malware"
+        },
+        {
+          "id": "S1089",
+          "name": "SharpDisco",
+          "type": "malware"
+        },
+        {
+          "id": "S1090",
+          "name": "NightClub",
+          "type": "malware"
+        }
+      ]
+    },
+    "MuddyWater-546": {
+      "attackId": "G0069",
+      "attackName": "MuddyWater",
+      "url": "https://attack.mitre.org/groups/G0069/",
+      "matchedOn": "MuddyWater",
+      "aliases": [
+        "MuddyWater",
+        "Earth Vetala",
+        "MERCURY",
+        "Static Kitten",
+        "Seedworm",
+        "TEMP.Zagros",
+        "Mango Sandstorm",
+        "TA450",
+        "MuddyKrill"
+      ],
+      "modified": "2026-07-31T20:48:29.347Z",
+      "software": [
+        {
+          "id": "S0223",
+          "name": "POWERSTATS",
+          "type": "malware"
+        },
+        {
+          "id": "S0450",
+          "name": "SHARPSTATS",
+          "type": "malware"
+        },
+        {
+          "id": "S1035",
+          "name": "Small Sieve",
+          "type": "malware"
+        },
+        {
+          "id": "S1037",
+          "name": "STARWHALE",
+          "type": "malware"
+        },
+        {
+          "id": "S1046",
+          "name": "PowGoop",
+          "type": "malware"
+        },
+        {
+          "id": "S1047",
+          "name": "Mori",
+          "type": "malware"
+        },
+        {
+          "id": "S9032",
+          "name": "MuddyViper",
+          "type": "malware"
+        },
+        {
+          "id": "S9033",
+          "name": "Fooder",
+          "type": "malware"
+        },
+        {
+          "id": "S9034",
+          "name": "Tsundere Botnet",
+          "type": "malware"
+        },
+        {
+          "id": "S9036",
+          "name": "LP-Notes",
+          "type": "malware"
+        },
+        {
+          "id": "S9037",
+          "name": "RustyWater",
+          "type": "malware"
+        },
+        {
+          "id": "S0002",
+          "name": "Mimikatz",
+          "type": "tool"
+        },
+        {
+          "id": "S0194",
+          "name": "PowerSploit",
+          "type": "tool"
+        },
+        {
+          "id": "S0250",
+          "name": "Koadic",
+          "type": "tool"
+        },
+        {
+          "id": "S0349",
+          "name": "LaZagne",
+          "type": "tool"
+        },
+        {
+          "id": "S0363",
+          "name": "Empire",
+          "type": "tool"
+        },
+        {
+          "id": "S0488",
+          "name": "CrackMapExec",
+          "type": "tool"
+        },
+        {
+          "id": "S0591",
+          "name": "ConnectWise",
+          "type": "tool"
+        },
+        {
+          "id": "S0592",
+          "name": "RemoteUtilities",
+          "type": "tool"
+        },
+        {
+          "id": "S0594",
+          "name": "Out1",
+          "type": "tool"
+        },
+        {
+          "id": "S1040",
+          "name": "Rclone",
+          "type": "tool"
+        }
+      ]
+    },
+    "Mustang Panda-321": {
+      "attackId": "G0129",
+      "attackName": "Mustang Panda",
+      "url": "https://attack.mitre.org/groups/G0129/",
+      "matchedOn": "Mustang Panda",
+      "aliases": [
+        "Mustang Panda",
+        "TA416",
+        "RedDelta",
+        "BRONZE PRESIDENT",
+        "STATELY TAURUS",
+        "FIREANT",
+        "CAMARO DRAGON",
+        "EARTH PRETA",
+        "HIVE0154",
+        "TWILL TYPHOON",
+        "TANTALUM",
+        "LUMINOUS MOTH",
+        "UNC6384",
+        "TEMP.Hex",
+        "Red Lich",
+        "ClumsyToad"
+      ],
+      "modified": "2026-07-31T18:47:51.001Z",
+      "software": [
+        {
+          "id": "S0012",
+          "name": "PoisonIvy",
+          "type": "malware"
+        },
+        {
+          "id": "S0013",
+          "name": "PlugX",
+          "type": "malware"
+        },
+        {
+          "id": "S0020",
+          "name": "China Chopper",
+          "type": "malware"
+        },
+        {
+          "id": "S0154",
+          "name": "Cobalt Strike",
+          "type": "malware"
+        },
+        {
+          "id": "S0596",
+          "name": "ShadowPad",
+          "type": "malware"
+        },
+        {
+          "id": "S0662",
+          "name": "RCSession",
+          "type": "malware"
+        },
+        {
+          "id": "S1226",
+          "name": "BOOKWORM",
+          "type": "malware"
+        },
+        {
+          "id": "S1227",
+          "name": "StarProxy",
+          "type": "malware"
+        },
+        {
+          "id": "S1228",
+          "name": "PUBLOAD",
+          "type": "malware"
+        },
+        {
+          "id": "S1230",
+          "name": "HIUPAN",
+          "type": "malware"
+        },
+        {
+          "id": "S1232",
+          "name": "SplatDropper",
+          "type": "malware"
+        },
+        {
+          "id": "S1233",
+          "name": "PAKLOG",
+          "type": "malware"
+        },
+        {
+          "id": "S1234",
+          "name": "SplatCloak",
+          "type": "malware"
+        },
+        {
+          "id": "S1235",
+          "name": "CorKLOG",
+          "type": "malware"
+        },
+        {
+          "id": "S1236",
+          "name": "CLAIMLOADER",
+          "type": "malware"
+        },
+        {
+          "id": "S1237",
+          "name": "CANONSTAGER",
+          "type": "malware"
+        },
+        {
+          "id": "S1238",
+          "name": "STATICPLUGIN",
+          "type": "malware"
+        },
+        {
+          "id": "S1239",
+          "name": "TONESHELL",
+          "type": "malware"
+        },
+        {
+          "id": "S0002",
+          "name": "Mimikatz",
+          "type": "tool"
+        },
+        {
+          "id": "S0357",
+          "name": "Impacket",
+          "type": "tool"
+        },
+        {
+          "id": "S0552",
+          "name": "AdFind",
+          "type": "tool"
+        },
+        {
+          "id": "S0590",
+          "name": "NBTscan",
+          "type": "tool"
+        },
+        {
+          "id": "S0645",
+          "name": "Wevtutil",
+          "type": "tool"
+        }
+      ]
+    },
+    "Neodymium-225": {
+      "attackId": "G0055",
+      "attackName": "NEODYMIUM",
+      "url": "https://attack.mitre.org/groups/G0055/",
+      "matchedOn": "Neodymium",
+      "aliases": [
+        "NEODYMIUM"
+      ],
+      "modified": "2026-07-31T18:47:34.711Z",
+      "software": [
+        {
+          "id": "S0176",
+          "name": "Wingbird",
+          "type": "malware"
+        }
+      ]
+    },
+    "Orangeworm-219": {
+      "attackId": "G0071",
+      "attackName": "Orangeworm",
+      "url": "https://attack.mitre.org/groups/G0071/",
+      "matchedOn": "Orangeworm",
+      "aliases": [
+        "Orangeworm"
+      ],
+      "modified": "2026-11-02T16:24:07.517Z",
+      "software": [
+        {
+          "id": "S0236",
+          "name": "Kwampirs",
+          "type": "malware"
+        },
+        {
+          "id": "S0039",
+          "name": "Net",
+          "type": "tool"
+        },
+        {
+          "id": "S0096",
+          "name": "Systeminfo",
+          "type": "tool"
+        },
+        {
+          "id": "S0099",
+          "name": "Arp",
+          "type": "tool"
+        },
+        {
+          "id": "S0100",
+          "name": "ipconfig",
+          "type": "tool"
+        },
+        {
+          "id": "S0103",
+          "name": "route",
+          "type": "tool"
+        },
+        {
+          "id": "S0104",
+          "name": "netstat",
+          "type": "tool"
+        },
+        {
+          "id": "S0106",
+          "name": "cmd",
+          "type": "tool"
+        }
+      ]
+    },
+    "Patchwork-704": {
+      "attackId": "G0040",
+      "attackName": "Patchwork",
+      "url": "https://attack.mitre.org/groups/G0040/",
+      "matchedOn": "Patchwork",
+      "aliases": [
+        "Patchwork",
+        "Hangover Group",
+        "Dropping Elephant",
+        "Chinastrats",
+        "MONSOON",
+        "Operation Hangover"
+      ],
+      "modified": "2026-07-31T20:48:25.895Z",
+      "software": [
+        {
+          "id": "S0128",
+          "name": "BADNEWS",
+          "type": "malware"
+        },
+        {
+          "id": "S0129",
+          "name": "AutoIt backdoor",
+          "type": "malware"
+        },
+        {
+          "id": "S0130",
+          "name": "Unknown Logger",
+          "type": "malware"
+        },
+        {
+          "id": "S0131",
+          "name": "TINYTYPHON",
+          "type": "malware"
+        },
+        {
+          "id": "S0272",
+          "name": "NDiskMonitor",
+          "type": "malware"
+        },
+        {
+          "id": "S0475",
+          "name": "BackConfig",
+          "type": "malware"
+        },
+        {
+          "id": "S0194",
+          "name": "PowerSploit",
+          "type": "tool"
+        },
+        {
+          "id": "S0262",
+          "name": "QuasarRAT",
+          "type": "tool"
+        }
+      ]
+    },
+    "Pay2Key-560": {
+      "attackId": "G0117",
+      "attackName": "Fox Kitten",
+      "url": "https://attack.mitre.org/groups/G0117/",
+      "matchedOn": "UNC757",
+      "aliases": [
+        "Fox Kitten",
+        "UNC757",
+        "Parisite",
+        "Pioneer Kitten",
+        "RUBIDIUM",
+        "Lemon Sandstorm"
+      ],
+      "modified": "2026-07-31T18:48:16.208Z",
+      "software": [
+        {
+          "id": "S0020",
+          "name": "China Chopper",
+          "type": "malware"
+        },
+        {
+          "id": "S0556",
+          "name": "Pay2Key",
+          "type": "malware"
+        },
+        {
+          "id": "S9001",
+          "name": "SystemBC",
+          "type": "malware"
+        },
+        {
+          "id": "S0029",
+          "name": "PsExec",
+          "type": "tool"
+        },
+        {
+          "id": "S0508",
+          "name": "ngrok",
+          "type": "tool"
+        }
+      ]
+    },
+    "Pinchy Spider-564": {
+      "attackId": "G0115",
+      "attackName": "GOLD SOUTHFIELD",
+      "url": "https://attack.mitre.org/groups/G0115/",
+      "matchedOn": "Pinchy Spider",
+      "aliases": [
+        "GOLD SOUTHFIELD",
+        "Pinchy Spider"
+      ],
+      "modified": "2026-07-31T20:48:45.767Z",
+      "software": [
+        {
+          "id": "S0496",
+          "name": "REvil",
+          "type": "malware"
+        },
+        {
+          "id": "S0591",
+          "name": "ConnectWise",
+          "type": "tool"
+        }
+      ]
+    },
+    "Platinum-589": {
+      "attackId": "G0068",
+      "attackName": "PLATINUM",
+      "url": "https://attack.mitre.org/groups/G0068/",
+      "matchedOn": "Platinum",
+      "aliases": [
+        "PLATINUM"
+      ],
+      "modified": "2026-07-31T18:48:27.175Z",
+      "software": [
+        {
+          "id": "S0200",
+          "name": "Dipsind",
+          "type": "malware"
+        },
+        {
+          "id": "S0201",
+          "name": "JPIN",
+          "type": "malware"
+        },
+        {
+          "id": "S0202",
+          "name": "adbupd",
+          "type": "malware"
+        }
+      ]
+    },
+    "Play-0": {
+      "attackId": "G1040",
+      "attackName": "Play",
+      "url": "https://attack.mitre.org/groups/G1040/",
+      "matchedOn": "Play",
+      "aliases": [
+        "Play"
+      ],
+      "modified": "2026-07-31T18:48:24.924Z",
+      "software": [
+        {
+          "id": "S0154",
+          "name": "Cobalt Strike",
+          "type": "malware"
+        },
+        {
+          "id": "S1162",
+          "name": "Playcrypt",
+          "type": "malware"
+        },
+        {
+          "id": "S0002",
+          "name": "Mimikatz",
+          "type": "tool"
+        },
+        {
+          "id": "S0029",
+          "name": "PsExec",
+          "type": "tool"
+        },
+        {
+          "id": "S0359",
+          "name": "Nltest",
+          "type": "tool"
+        },
+        {
+          "id": "S0363",
+          "name": "Empire",
+          "type": "tool"
+        },
+        {
+          "id": "S0521",
+          "name": "BloodHound",
+          "type": "tool"
+        },
+        {
+          "id": "S0552",
+          "name": "AdFind",
+          "type": "tool"
+        },
+        {
+          "id": "S0645",
+          "name": "Wevtutil",
+          "type": "tool"
+        }
+      ]
+    },
+    "Polonium-638": {
+      "attackId": "G1005",
+      "attackName": "POLONIUM",
+      "url": "https://attack.mitre.org/groups/G1005/",
+      "matchedOn": "Polonium",
+      "aliases": [
+        "POLONIUM",
+        "Plaid Rain"
+      ],
+      "modified": "2026-07-31T18:47:57.978Z",
+      "software": [
+        {
+          "id": "S1023",
+          "name": "CreepyDrive",
+          "type": "malware"
+        },
+        {
+          "id": "S1024",
+          "name": "CreepySnail",
+          "type": "malware"
+        }
+      ]
+    },
+    "Poseidon Group-279": {
+      "attackId": "G0033",
+      "attackName": "Poseidon Group",
+      "url": "https://attack.mitre.org/groups/G0033/",
+      "matchedOn": "Poseidon Group",
+      "aliases": [
+        "Poseidon Group"
+      ],
+      "modified": "2026-07-31T18:48:04.495Z",
+      "software": []
+    },
+    "Prince of Persia-403": {
+      "attackId": "G0137",
+      "attackName": "Ferocious Kitten",
+      "url": "https://attack.mitre.org/groups/G0137/",
+      "matchedOn": "Ferocious Kitten",
+      "aliases": [
+        "Ferocious Kitten"
+      ],
+      "modified": "2026-07-31T18:47:58.927Z",
+      "software": [
+        {
+          "id": "S0652",
+          "name": "MarkiRAT",
+          "type": "malware"
+        },
+        {
+          "id": "S0190",
+          "name": "BITSAdmin",
+          "type": "tool"
+        }
+      ]
+    },
+    "RTM-184": {
+      "attackId": "G0048",
+      "attackName": "RTM",
+      "url": "https://attack.mitre.org/groups/G0048/",
+      "matchedOn": "RTM",
+      "aliases": [
+        "RTM"
+      ],
+      "modified": "2026-07-31T18:48:16.598Z",
+      "software": [
+        {
+          "id": "S0148",
+          "name": "RTM",
+          "type": "malware"
+        }
+      ]
+    },
+    "RedCurl-599": {
+      "attackId": "G1039",
+      "attackName": "RedCurl",
+      "url": "https://attack.mitre.org/groups/G1039/",
+      "matchedOn": "RedCurl",
+      "aliases": [
+        "RedCurl"
+      ],
+      "modified": "2026-07-31T18:48:05.317Z",
+      "software": []
+    },
+    "RedEcho-457": {
+      "attackId": "G1042",
+      "attackName": "RedEcho",
+      "url": "https://attack.mitre.org/groups/G1042/",
+      "matchedOn": "RedEcho",
+      "aliases": [
+        "RedEcho"
+      ],
+      "modified": "2026-07-31T18:47:46.134Z",
+      "software": [
+        {
+          "id": "S0596",
+          "name": "ShadowPad",
+          "type": "malware"
+        }
+      ]
+    },
+    "Salt Typhoon-18": {
+      "attackId": "G1045",
+      "attackName": "Salt Typhoon",
+      "url": "https://attack.mitre.org/groups/G1045/",
+      "matchedOn": "Salt Typhoon",
+      "aliases": [
+        "Salt Typhoon"
+      ],
+      "modified": "2026-09-23T16:05:01.158Z",
+      "software": [
+        {
+          "id": "S1206",
+          "name": "JumbledPath",
+          "type": "malware"
+        }
+      ]
+    },
+    "Sandworm-776": {
+      "attackId": "G0034",
+      "attackName": "Sandworm Team",
+      "url": "https://attack.mitre.org/groups/G0034/",
+      "matchedOn": "APT44",
+      "aliases": [
+        "Sandworm Team",
+        "ELECTRUM",
+        "Telebots",
+        "IRON VIKING",
+        "BlackEnergy (Group)",
+        "Quedagh",
+        "Voodoo Bear",
+        "IRIDIUM",
+        "Seashell Blizzard",
+        "FROZENBARENTS",
+        "APT44"
+      ],
+      "modified": "2026-07-31T20:48:32.342Z",
+      "software": [
+        {
+          "id": "S0089",
+          "name": "BlackEnergy",
+          "type": "malware"
+        },
+        {
+          "id": "S0154",
+          "name": "Cobalt Strike",
+          "type": "malware"
+        },
+        {
+          "id": "S0342",
+          "name": "GreyEnergy",
+          "type": "malware"
+        },
+        {
+          "id": "S0343",
+          "name": "Exaramel for Windows",
+          "type": "malware"
+        },
+        {
+          "id": "S0365",
+          "name": "Olympic Destroyer",
+          "type": "malware"
+        },
+        {
+          "id": "S0368",
+          "name": "NotPetya",
+          "type": "malware"
+        },
+        {
+          "id": "S0401",
+          "name": "Exaramel for Linux",
+          "type": "malware"
+        },
+        {
+          "id": "S0598",
+          "name": "P.A.S. Webshell",
+          "type": "malware"
+        },
+        {
+          "id": "S0604",
+          "name": "Industroyer",
+          "type": "malware"
+        },
+        {
+          "id": "S0606",
+          "name": "Bad Rabbit",
+          "type": "malware"
+        },
+        {
+          "id": "S0607",
+          "name": "KillDisk",
+          "type": "malware"
+        },
+        {
+          "id": "S0687",
+          "name": "Cyclops Blink",
+          "type": "malware"
+        },
+        {
+          "id": "S1010",
+          "name": "VPNFilter",
+          "type": "malware"
+        },
+        {
+          "id": "S1058",
+          "name": "Prestige",
+          "type": "malware"
+        },
+        {
+          "id": "S1072",
+          "name": "Industroyer2",
+          "type": "malware"
+        },
+        {
+          "id": "S1125",
+          "name": "AcidRain",
+          "type": "malware"
+        },
+        {
+          "id": "S1167",
+          "name": "AcidPour",
+          "type": "malware"
+        },
+        {
+          "id": "S1189",
+          "name": "Neo-reGeorg",
+          "type": "malware"
+        },
+        {
+          "id": "S1190",
+          "name": "Kapeka",
+          "type": "malware"
+        },
+        {
+          "id": "S0002",
+          "name": "Mimikatz",
+          "type": "tool"
+        },
+        {
+          "id": "S0029",
+          "name": "PsExec",
+          "type": "tool"
+        },
+        {
+          "id": "S0039",
+          "name": "Net",
+          "type": "tool"
+        },
+        {
+          "id": "S0195",
+          "name": "SDelete",
+          "type": "tool"
+        },
+        {
+          "id": "S0231",
+          "name": "Invoke-PSImage",
+          "type": "tool"
+        },
+        {
+          "id": "S0357",
+          "name": "Impacket",
+          "type": "tool"
+        },
+        {
+          "id": "S0363",
+          "name": "Empire",
+          "type": "tool"
+        },
+        {
+          "id": "S0378",
+          "name": "PoshC2",
+          "type": "tool"
+        }
+      ]
+    },
+    "Scarlet Mimic-409": {
+      "attackId": "G0029",
+      "attackName": "Scarlet Mimic",
+      "url": "https://attack.mitre.org/groups/G0029/",
+      "matchedOn": "Scarlet Mimic",
+      "aliases": [
+        "Scarlet Mimic"
+      ],
+      "modified": "2026-07-31T18:48:17.922Z",
+      "software": [
+        {
+          "id": "S0076",
+          "name": "FakeM",
+          "type": "malware"
+        },
+        {
+          "id": "S0077",
+          "name": "CallMe",
+          "type": "malware"
+        },
+        {
+          "id": "S0078",
+          "name": "Psylo",
+          "type": "malware"
+        },
+        {
+          "id": "S0079",
+          "name": "MobileOrder",
+          "type": "malware"
+        }
+      ]
+    },
+    "Scattered Spider-20": {
+      "attackId": "G1015",
+      "attackName": "Scattered Spider",
+      "url": "https://attack.mitre.org/groups/G1015/",
+      "matchedOn": "Scattered Spider",
+      "aliases": [
+        "Scattered Spider",
+        "Roasted 0ktapus",
+        "Octo Tempest",
+        "Storm-0875",
+        "UNC3944"
+      ],
+      "modified": "2026-09-11T19:37:15.760Z",
+      "software": [
+        {
+          "id": "S0670",
+          "name": "WarzoneRAT",
+          "type": "malware"
+        },
+        {
+          "id": "S1068",
+          "name": "BlackCat",
+          "type": "malware"
+        },
+        {
+          "id": "S1148",
+          "name": "Raccoon Stealer",
+          "type": "malware"
+        },
+        {
+          "id": "S9050",
+          "name": "Vidar",
+          "type": "malware"
+        },
+        {
+          "id": "S0002",
+          "name": "Mimikatz",
+          "type": "tool"
+        },
+        {
+          "id": "S0183",
+          "name": "Tor",
+          "type": "tool"
+        },
+        {
+          "id": "S0349",
+          "name": "LaZagne",
+          "type": "tool"
+        },
+        {
+          "id": "S0508",
+          "name": "ngrok",
+          "type": "tool"
+        },
+        {
+          "id": "S0591",
+          "name": "ConnectWise",
+          "type": "tool"
+        },
+        {
+          "id": "S1040",
+          "name": "Rclone",
+          "type": "tool"
+        }
+      ]
+    },
+    "Sea Turtle-667": {
+      "attackId": "G1041",
+      "attackName": "Sea Turtle",
+      "url": "https://attack.mitre.org/groups/G1041/",
+      "matchedOn": "Sea Turtle",
+      "aliases": [
+        "Sea Turtle",
+        "Teal Kurma",
+        "Marbled Dust",
+        "Cosmic Wolf",
+        "SILICON"
+      ],
+      "modified": "2026-07-31T18:47:56.961Z",
+      "software": [
+        {
+          "id": "S1163",
+          "name": "SnappyTCP",
+          "type": "malware"
+        }
+      ]
+    },
+    "ShinyHunters-35": {
+      "attackId": "G1057",
+      "attackName": "ShinyHunters",
+      "url": "https://attack.mitre.org/groups/G1057/",
+      "matchedOn": "ShinyHunters",
+      "aliases": [
+        "ShinyHunters",
+        "UNC6240",
+        "Bling Libra"
+      ],
+      "modified": "2026-07-31T18:47:57.967Z",
+      "software": [
+        {
+          "id": "S0183",
+          "name": "Tor",
+          "type": "tool"
+        }
+      ]
+    },
+    "SideCopy-446": {
+      "attackId": "G1008",
+      "attackName": "SideCopy",
+      "url": "https://attack.mitre.org/groups/G1008/",
+      "matchedOn": "SideCopy",
+      "aliases": [
+        "SideCopy"
+      ],
+      "modified": "2026-07-31T18:47:36.181Z",
+      "software": [
+        {
+          "id": "S1028",
+          "name": "Action RAT",
+          "type": "malware"
+        },
+        {
+          "id": "S1029",
+          "name": "AuTo Stealer",
+          "type": "malware"
+        }
+      ]
+    },
+    "SideWinder-495": {
+      "attackId": "G0121",
+      "attackName": "Sidewinder",
+      "url": "https://attack.mitre.org/groups/G0121/",
+      "matchedOn": "SideWinder",
+      "aliases": [
+        "Sidewinder",
+        "T-APT-04",
+        "Rattlesnake"
+      ],
+      "modified": "2026-07-31T18:47:50.955Z",
+      "software": [
+        {
+          "id": "S0250",
+          "name": "Koadic",
+          "type": "tool"
+        }
+      ]
+    },
+    "Silence-119": {
+      "attackId": "G0091",
+      "attackName": "Silence",
+      "url": "https://attack.mitre.org/groups/G0091/",
+      "matchedOn": "Silence",
+      "aliases": [
+        "Silence",
+        "Whisper Spider"
+      ],
+      "modified": "2026-07-31T18:48:20.506Z",
+      "software": [
+        {
+          "id": "S0191",
+          "name": "Winexe",
+          "type": "tool"
+        },
+        {
+          "id": "S0195",
+          "name": "SDelete",
+          "type": "tool"
+        },
+        {
+          "id": "S0363",
+          "name": "Empire",
+          "type": "tool"
+        }
+      ]
+    },
+    "SilverTerrier-360": {
+      "attackId": "G0083",
+      "attackName": "SilverTerrier",
+      "url": "https://attack.mitre.org/groups/G0083/",
+      "matchedOn": "SilverTerrier",
+      "aliases": [
+        "SilverTerrier"
+      ],
+      "modified": "2026-07-31T18:48:02.596Z",
+      "software": [
+        {
+          "id": "S0198",
+          "name": "NETWIRE",
+          "type": "malware"
+        },
+        {
+          "id": "S0331",
+          "name": "Agent Tesla",
+          "type": "malware"
+        },
+        {
+          "id": "S0334",
+          "name": "DarkComet",
+          "type": "malware"
+        },
+        {
+          "id": "S0336",
+          "name": "NanoCore",
+          "type": "malware"
+        },
+        {
+          "id": "S0447",
+          "name": "Lokibot",
+          "type": "malware"
+        }
+      ]
+    },
+    "Skipper Turla-359": {
+      "attackId": "G0010",
+      "attackName": "Turla",
+      "url": "https://attack.mitre.org/groups/G0010/",
+      "matchedOn": "White Bear",
+      "aliases": [
+        "Turla",
+        "IRON HUNTER",
+        "Group 88",
+        "Waterbug",
+        "WhiteBear",
+        "Snake",
+        "Krypton",
+        "Venomous Bear",
+        "Secret Blizzard",
+        "BELUGASTURGEON"
+      ],
+      "modified": "2026-07-31T18:48:02.956Z",
+      "software": [
+        {
+          "id": "S0022",
+          "name": "Uroburos",
+          "type": "malware"
+        },
+        {
+          "id": "S0091",
+          "name": "Epic",
+          "type": "malware"
+        },
+        {
+          "id": "S0126",
+          "name": "ComRAT",
+          "type": "malware"
+        },
+        {
+          "id": "S0168",
+          "name": "Gazer",
+          "type": "malware"
+        },
+        {
+          "id": "S0256",
+          "name": "Mosquito",
+          "type": "malware"
+        },
+        {
+          "id": "S0265",
+          "name": "Kazuar",
+          "type": "malware"
+        },
+        {
+          "id": "S0335",
+          "name": "Carbon",
+          "type": "malware"
+        },
+        {
+          "id": "S0393",
+          "name": "PowerStallion",
+          "type": "malware"
+        },
+        {
+          "id": "S0395",
+          "name": "LightNeuron",
+          "type": "malware"
+        },
+        {
+          "id": "S0537",
+          "name": "HyperStack",
+          "type": "malware"
+        },
+        {
+          "id": "S0538",
+          "name": "Crutch",
+          "type": "malware"
+        },
+        {
+          "id": "S0587",
+          "name": "Penquin",
+          "type": "malware"
+        },
+        {
+          "id": "S0668",
+          "name": "TinyTurla",
+          "type": "malware"
+        },
+        {
+          "id": "S1075",
+          "name": "KOPILUWAK",
+          "type": "malware"
+        },
+        {
+          "id": "S1141",
+          "name": "LunarWeb",
+          "type": "malware"
+        },
+        {
+          "id": "S1142",
+          "name": "LunarMail",
+          "type": "malware"
+        },
+        {
+          "id": "S1143",
+          "name": "LunarLoader",
+          "type": "malware"
+        },
+        {
+          "id": "S0002",
+          "name": "Mimikatz",
+          "type": "tool"
+        },
+        {
+          "id": "S0029",
+          "name": "PsExec",
+          "type": "tool"
+        },
+        {
+          "id": "S0039",
+          "name": "Net",
+          "type": "tool"
+        },
+        {
+          "id": "S0057",
+          "name": "Tasklist",
+          "type": "tool"
+        },
+        {
+          "id": "S0075",
+          "name": "Reg",
+          "type": "tool"
+        },
+        {
+          "id": "S0096",
+          "name": "Systeminfo",
+          "type": "tool"
+        },
+        {
+          "id": "S0099",
+          "name": "Arp",
+          "type": "tool"
+        },
+        {
+          "id": "S0102",
+          "name": "nbtstat",
+          "type": "tool"
+        },
+        {
+          "id": "S0104",
+          "name": "netstat",
+          "type": "tool"
+        },
+        {
+          "id": "S0160",
+          "name": "certutil",
+          "type": "tool"
+        },
+        {
+          "id": "S0363",
+          "name": "Empire",
+          "type": "tool"
+        },
+        {
+          "id": "S0581",
+          "name": "IronNetInjector",
+          "type": "tool"
+        },
+        {
+          "id": "S0590",
+          "name": "NBTscan",
+          "type": "tool"
+        }
+      ]
+    },
+    "Slime34-410": {
+      "attackId": "G1021",
+      "attackName": "Cinnamon Tempest",
+      "url": "https://attack.mitre.org/groups/G1021/",
+      "matchedOn": "Emperor Dragonfly",
+      "aliases": [
+        "Cinnamon Tempest",
+        "DEV-0401",
+        "Emperor Dragonfly",
+        "BRONZE STARLIGHT"
+      ],
+      "modified": "2026-07-31T18:48:07.234Z",
+      "software": [
+        {
+          "id": "S0013",
+          "name": "PlugX",
+          "type": "malware"
+        },
+        {
+          "id": "S0154",
+          "name": "Cobalt Strike",
+          "type": "malware"
+        },
+        {
+          "id": "S0664",
+          "name": "Pandora",
+          "type": "malware"
+        },
+        {
+          "id": "S1096",
+          "name": "Cheerscrypt",
+          "type": "malware"
+        },
+        {
+          "id": "S1097",
+          "name": "HUI Loader",
+          "type": "malware"
+        },
+        {
+          "id": "S0357",
+          "name": "Impacket",
+          "type": "tool"
+        },
+        {
+          "id": "S0633",
+          "name": "Sliver",
+          "type": "tool"
+        },
+        {
+          "id": "S1040",
+          "name": "Rclone",
+          "type": "tool"
+        }
+      ]
+    },
+    "Sowbug-517": {
+      "attackId": "G0054",
+      "attackName": "Sowbug",
+      "url": "https://attack.mitre.org/groups/G0054/",
+      "matchedOn": "Sowbug",
+      "aliases": [
+        "Sowbug"
+      ],
+      "modified": "2026-07-31T18:48:20.561Z",
+      "software": [
+        {
+          "id": "S0171",
+          "name": "Felismus",
+          "type": "malware"
+        },
+        {
+          "id": "S0188",
+          "name": "Starloader",
+          "type": "malware"
+        }
+      ]
+    },
+    "Strider-128": {
+      "attackId": "G0041",
+      "attackName": "Strider",
+      "url": "https://attack.mitre.org/groups/G0041/",
+      "matchedOn": "Strider",
+      "aliases": [
+        "Strider",
+        "ProjectSauron"
+      ],
+      "modified": "2026-07-31T18:47:44.949Z",
+      "software": [
+        {
+          "id": "S0125",
+          "name": "Remsec",
+          "type": "malware"
+        }
+      ]
+    },
+    "StrongPity-121": {
+      "attackId": "G0056",
+      "attackName": "PROMETHIUM",
+      "url": "https://attack.mitre.org/groups/G0056/",
+      "matchedOn": "StrongPity",
+      "aliases": [
+        "PROMETHIUM",
+        "StrongPity"
+      ],
+      "modified": "2026-07-31T20:48:51.011Z",
+      "software": [
+        {
+          "id": "S0178",
+          "name": "Truvasys",
+          "type": "malware"
+        },
+        {
+          "id": "S0491",
+          "name": "StrongPity",
+          "type": "malware"
+        }
+      ]
+    },
+    "TA2541-612": {
+      "attackId": "G1018",
+      "attackName": "TA2541",
+      "url": "https://attack.mitre.org/groups/G1018/",
+      "matchedOn": "TA2541",
+      "aliases": [
+        "TA2541"
+      ],
+      "modified": "2026-07-31T18:47:54.288Z",
+      "software": [
+        {
+          "id": "S0198",
+          "name": "NETWIRE",
+          "type": "malware"
+        },
+        {
+          "id": "S0283",
+          "name": "jRAT",
+          "type": "malware"
+        },
+        {
+          "id": "S0331",
+          "name": "Agent Tesla",
+          "type": "malware"
+        },
+        {
+          "id": "S0379",
+          "name": "Revenge RAT",
+          "type": "malware"
+        },
+        {
+          "id": "S0385",
+          "name": "njRAT",
+          "type": "malware"
+        },
+        {
+          "id": "S0670",
+          "name": "WarzoneRAT",
+          "type": "malware"
+        },
+        {
+          "id": "S1086",
+          "name": "Snip3",
+          "type": "malware"
+        },
+        {
+          "id": "S0434",
+          "name": "Imminent Monitor",
+          "type": "tool"
+        },
+        {
+          "id": "S1087",
+          "name": "AsyncRAT",
+          "type": "tool"
+        }
+      ]
+    },
+    "TA459-659": {
+      "attackId": "G0062",
+      "attackName": "TA459",
+      "url": "https://attack.mitre.org/groups/G0062/",
+      "matchedOn": "TA459",
+      "aliases": [
+        "TA459"
+      ],
+      "modified": "2026-07-31T18:47:58.066Z",
+      "software": [
+        {
+          "id": "S0013",
+          "name": "PlugX",
+          "type": "malware"
+        },
+        {
+          "id": "S0032",
+          "name": "gh0st RAT",
+          "type": "malware"
+        },
+        {
+          "id": "S0033",
+          "name": "NetTraveler",
+          "type": "malware"
+        },
+        {
+          "id": "S0230",
+          "name": "ZeroT",
+          "type": "malware"
+        }
+      ]
+    },
+    "TA551-634": {
+      "attackId": "G0127",
+      "attackName": "TA551",
+      "url": "https://attack.mitre.org/groups/G0127/",
+      "matchedOn": "TA551",
+      "aliases": [
+        "TA551",
+        "GOLD CABIN",
+        "Shathak"
+      ],
+      "modified": "2026-07-31T18:48:09.361Z",
+      "software": [
+        {
+          "id": "S0386",
+          "name": "Ursnif",
+          "type": "malware"
+        },
+        {
+          "id": "S0476",
+          "name": "Valak",
+          "type": "malware"
+        },
+        {
+          "id": "S0483",
+          "name": "IcedID",
+          "type": "malware"
+        },
+        {
+          "id": "S0650",
+          "name": "QakBot",
+          "type": "malware"
+        },
+        {
+          "id": "S0633",
+          "name": "Sliver",
+          "type": "tool"
+        }
+      ]
+    },
+    "TA569-606": {
+      "attackId": "G1020",
+      "attackName": "Mustard Tempest",
+      "url": "https://attack.mitre.org/groups/G1020/",
+      "matchedOn": "TA569",
+      "aliases": [
+        "Mustard Tempest",
+        "DEV-0206",
+        "TA569",
+        "GOLD PRELUDE",
+        "UNC1543"
+      ],
+      "modified": "2026-07-31T18:47:37.053Z",
+      "software": [
+        {
+          "id": "S0154",
+          "name": "Cobalt Strike",
+          "type": "malware"
+        },
+        {
+          "id": "S1124",
+          "name": "SocGholish",
+          "type": "malware"
+        }
+      ]
+    },
+    "TG-1314-466": {
+      "attackId": "G0028",
+      "attackName": "Threat Group-1314",
+      "url": "https://attack.mitre.org/groups/G0028/",
+      "matchedOn": "TG-1314",
+      "aliases": [
+        "Threat Group-1314",
+        "TG-1314"
+      ],
+      "modified": "2026-07-31T18:48:20.978Z",
+      "software": [
+        {
+          "id": "S0029",
+          "name": "PsExec",
+          "type": "tool"
+        },
+        {
+          "id": "S0039",
+          "name": "Net",
+          "type": "tool"
+        }
+      ]
+    },
+    "TRITON Group-375": {
+      "attackId": "G0088",
+      "attackName": "TEMP.Veles",
+      "url": "https://attack.mitre.org/groups/G0088/",
+      "matchedOn": "TEMP.Veles",
+      "aliases": [
+        "TEMP.Veles",
+        "XENOTIME"
+      ],
+      "modified": "2026-07-31T20:48:41.930Z",
+      "software": [
+        {
+          "id": "S0002",
+          "name": "Mimikatz",
+          "type": "tool"
+        },
+        {
+          "id": "S0029",
+          "name": "PsExec",
+          "type": "tool"
+        }
+      ]
+    },
+    "TeamTNT-679": {
+      "attackId": "G0139",
+      "attackName": "TeamTNT",
+      "url": "https://attack.mitre.org/groups/G0139/",
+      "matchedOn": "TeamTNT",
+      "aliases": [
+        "TeamTNT"
+      ],
+      "modified": "2026-07-31T18:47:48.259Z",
+      "software": [
+        {
+          "id": "S0601",
+          "name": "Hildegard",
+          "type": "malware"
+        },
+        {
+          "id": "S0179",
+          "name": "MimiPenguin",
+          "type": "tool"
+        },
+        {
+          "id": "S0349",
+          "name": "LaZagne",
+          "type": "tool"
+        },
+        {
+          "id": "S0683",
+          "name": "Peirates",
+          "type": "tool"
+        }
+      ]
+    },
+    "The Gentlemen-774": {
+      "attackId": "G1058",
+      "attackName": "The Gentlemen",
+      "url": "https://attack.mitre.org/groups/G1058/",
+      "matchedOn": "The Gentlemen",
+      "aliases": [
+        "The Gentlemen",
+        "Storm-2697",
+        "GOLD SHERWOOD"
+      ],
+      "modified": "2026-09-30T17:41:50.958Z",
+      "software": [
+        {
+          "id": "S9051",
+          "name": "The Gentlemen Ransomware",
+          "type": "malware"
+        },
+        {
+          "id": "S0029",
+          "name": "PsExec",
+          "type": "tool"
+        },
+        {
+          "id": "S0645",
+          "name": "Wevtutil",
+          "type": "tool"
+        }
+      ]
+    },
+    "ToddyCat-632": {
+      "attackId": "G1022",
+      "attackName": "ToddyCat",
+      "url": "https://attack.mitre.org/groups/G1022/",
+      "matchedOn": "ToddyCat",
+      "aliases": [
+        "ToddyCat"
+      ],
+      "modified": "2026-07-31T18:48:13.519Z",
+      "software": [
+        {
+          "id": "S0020",
+          "name": "China Chopper",
+          "type": "malware"
+        },
+        {
+          "id": "S0154",
+          "name": "Cobalt Strike",
+          "type": "malware"
+        },
+        {
+          "id": "S1099",
+          "name": "Samurai",
+          "type": "malware"
+        },
+        {
+          "id": "S1100",
+          "name": "Ninja",
+          "type": "malware"
+        },
+        {
+          "id": "S1101",
+          "name": "LoFiSe",
+          "type": "malware"
+        },
+        {
+          "id": "S1102",
+          "name": "Pcexter",
+          "type": "malware"
+        },
+        {
+          "id": "S0039",
+          "name": "Net",
+          "type": "tool"
+        },
+        {
+          "id": "S0097",
+          "name": "Ping",
+          "type": "tool"
+        },
+        {
+          "id": "S0104",
+          "name": "netstat",
+          "type": "tool"
+        }
+      ]
+    },
+    "Tonto Team-372": {
+      "attackId": "G0131",
+      "attackName": "Tonto Team",
+      "url": "https://attack.mitre.org/groups/G0131/",
+      "matchedOn": "Tonto Team",
+      "aliases": [
+        "Tonto Team",
+        "Earth Akhlut",
+        "BRONZE HUNTLEY",
+        "CactusPete",
+        "Karma Panda"
+      ],
+      "modified": "2026-07-31T18:48:18.168Z",
+      "software": [
+        {
+          "id": "S0268",
+          "name": "Bisonal",
+          "type": "malware"
+        },
+        {
+          "id": "S0596",
+          "name": "ShadowPad",
+          "type": "malware"
+        },
+        {
+          "id": "S0002",
+          "name": "Mimikatz",
+          "type": "tool"
+        },
+        {
+          "id": "S0008",
+          "name": "gsecdump",
+          "type": "tool"
+        },
+        {
+          "id": "S0349",
+          "name": "LaZagne",
+          "type": "tool"
+        },
+        {
+          "id": "S0590",
+          "name": "NBTscan",
+          "type": "tool"
+        }
+      ]
+    },
+    "Turla-344": {
+      "attackId": "G0010",
+      "attackName": "Turla",
+      "url": "https://attack.mitre.org/groups/G0010/",
+      "matchedOn": "Turla",
+      "aliases": [
+        "Turla",
+        "IRON HUNTER",
+        "Group 88",
+        "Waterbug",
+        "WhiteBear",
+        "Snake",
+        "Krypton",
+        "Venomous Bear",
+        "Secret Blizzard",
+        "BELUGASTURGEON"
+      ],
+      "modified": "2026-07-31T18:48:02.956Z",
+      "software": [
+        {
+          "id": "S0022",
+          "name": "Uroburos",
+          "type": "malware"
+        },
+        {
+          "id": "S0091",
+          "name": "Epic",
+          "type": "malware"
+        },
+        {
+          "id": "S0126",
+          "name": "ComRAT",
+          "type": "malware"
+        },
+        {
+          "id": "S0168",
+          "name": "Gazer",
+          "type": "malware"
+        },
+        {
+          "id": "S0256",
+          "name": "Mosquito",
+          "type": "malware"
+        },
+        {
+          "id": "S0265",
+          "name": "Kazuar",
+          "type": "malware"
+        },
+        {
+          "id": "S0335",
+          "name": "Carbon",
+          "type": "malware"
+        },
+        {
+          "id": "S0393",
+          "name": "PowerStallion",
+          "type": "malware"
+        },
+        {
+          "id": "S0395",
+          "name": "LightNeuron",
+          "type": "malware"
+        },
+        {
+          "id": "S0537",
+          "name": "HyperStack",
+          "type": "malware"
+        },
+        {
+          "id": "S0538",
+          "name": "Crutch",
+          "type": "malware"
+        },
+        {
+          "id": "S0587",
+          "name": "Penquin",
+          "type": "malware"
+        },
+        {
+          "id": "S0668",
+          "name": "TinyTurla",
+          "type": "malware"
+        },
+        {
+          "id": "S1075",
+          "name": "KOPILUWAK",
+          "type": "malware"
+        },
+        {
+          "id": "S1141",
+          "name": "LunarWeb",
+          "type": "malware"
+        },
+        {
+          "id": "S1142",
+          "name": "LunarMail",
+          "type": "malware"
+        },
+        {
+          "id": "S1143",
+          "name": "LunarLoader",
+          "type": "malware"
+        },
+        {
+          "id": "S0002",
+          "name": "Mimikatz",
+          "type": "tool"
+        },
+        {
+          "id": "S0029",
+          "name": "PsExec",
+          "type": "tool"
+        },
+        {
+          "id": "S0039",
+          "name": "Net",
+          "type": "tool"
+        },
+        {
+          "id": "S0057",
+          "name": "Tasklist",
+          "type": "tool"
+        },
+        {
+          "id": "S0075",
+          "name": "Reg",
+          "type": "tool"
+        },
+        {
+          "id": "S0096",
+          "name": "Systeminfo",
+          "type": "tool"
+        },
+        {
+          "id": "S0099",
+          "name": "Arp",
+          "type": "tool"
+        },
+        {
+          "id": "S0102",
+          "name": "nbtstat",
+          "type": "tool"
+        },
+        {
+          "id": "S0104",
+          "name": "netstat",
+          "type": "tool"
+        },
+        {
+          "id": "S0160",
+          "name": "certutil",
+          "type": "tool"
+        },
+        {
+          "id": "S0363",
+          "name": "Empire",
+          "type": "tool"
+        },
+        {
+          "id": "S0581",
+          "name": "IronNetInjector",
+          "type": "tool"
+        },
+        {
+          "id": "S0590",
+          "name": "NBTscan",
+          "type": "tool"
+        }
+      ]
+    },
+    "UNC3886-644": {
+      "attackId": "G1048",
+      "attackName": "UNC3886",
+      "url": "https://attack.mitre.org/groups/G1048/",
+      "matchedOn": "UNC3886",
+      "aliases": [
+        "UNC3886"
+      ],
+      "modified": "2026-07-31T18:47:52.855Z",
+      "software": [
+        {
+          "id": "S1217",
+          "name": "VIRTUALPITA",
+          "type": "malware"
+        },
+        {
+          "id": "S1218",
+          "name": "VIRTUALPIE",
+          "type": "malware"
+        },
+        {
+          "id": "S1219",
+          "name": "REPTILE",
+          "type": "malware"
+        },
+        {
+          "id": "S1220",
+          "name": "MEDUSA",
+          "type": "malware"
+        },
+        {
+          "id": "S1221",
+          "name": "MOPSLED",
+          "type": "malware"
+        },
+        {
+          "id": "S1222",
+          "name": "RIFLESPINE",
+          "type": "malware"
+        },
+        {
+          "id": "S1223",
+          "name": "THINCRUST",
+          "type": "malware"
+        },
+        {
+          "id": "S1224",
+          "name": "CASTLETAP",
+          "type": "malware"
+        }
+      ]
+    },
+    "Vapor Panda-584": {
+      "attackId": "G1060",
+      "attackName": "VAPOR PANDA",
+      "url": "https://attack.mitre.org/groups/G1060/",
+      "matchedOn": "Vapor Panda",
+      "aliases": [
+        "VAPOR PANDA"
+      ],
+      "modified": "2026-12-22T03:07:10.280Z",
+      "software": [
+        {
+          "id": "S0154",
+          "name": "Cobalt Strike",
+          "type": "malware"
+        },
+        {
+          "id": "S0057",
+          "name": "Tasklist",
+          "type": "tool"
+        }
+      ]
+    },
+    "Velvet Ant-62": {
+      "attackId": "G1047",
+      "attackName": "Velvet Ant",
+      "url": "https://attack.mitre.org/groups/G1047/",
+      "matchedOn": "Velvet Ant",
+      "aliases": [
+        "Velvet Ant"
+      ],
+      "modified": "2026-07-31T18:48:23.128Z",
+      "software": [
+        {
+          "id": "S0013",
+          "name": "PlugX",
+          "type": "malware"
+        },
+        {
+          "id": "S0357",
+          "name": "Impacket",
+          "type": "tool"
+        }
+      ]
+    },
+    "Volatile Cedar-146": {
+      "attackId": "G0123",
+      "attackName": "Volatile Cedar",
+      "url": "https://attack.mitre.org/groups/G0123/",
+      "matchedOn": "Volatile Cedar",
+      "aliases": [
+        "Volatile Cedar",
+        "Lebanese Cedar"
+      ],
+      "modified": "2026-07-31T18:48:12.835Z",
+      "software": [
+        {
+          "id": "S0569",
+          "name": "Explosive",
+          "type": "malware"
+        },
+        {
+          "id": "S0572",
+          "name": "Caterpillar WebShell",
+          "type": "malware"
+        }
+      ]
+    },
+    "Volt Typhoon-4": {
+      "attackId": "G1017",
+      "attackName": "Volt Typhoon",
+      "url": "https://attack.mitre.org/groups/G1017/",
+      "matchedOn": "Volt Typhoon",
+      "aliases": [
+        "Volt Typhoon",
+        "BRONZE SILHOUETTE",
+        "Vanguard Panda",
+        "DEV-0391",
+        "UNC3236",
+        "Voltzite",
+        "Insidious Taurus",
+        "DazedToad"
+      ],
+      "modified": "2026-07-31T18:47:38.941Z",
+      "software": [
+        {
+          "id": "S1154",
+          "name": "VersaMem",
+          "type": "malware"
+        },
+        {
+          "id": "S0002",
+          "name": "Mimikatz",
+          "type": "tool"
+        },
+        {
+          "id": "S0029",
+          "name": "PsExec",
+          "type": "tool"
+        },
+        {
+          "id": "S0039",
+          "name": "Net",
+          "type": "tool"
+        },
+        {
+          "id": "S0057",
+          "name": "Tasklist",
+          "type": "tool"
+        },
+        {
+          "id": "S0075",
+          "name": "Reg",
+          "type": "tool"
+        },
+        {
+          "id": "S0096",
+          "name": "Systeminfo",
+          "type": "tool"
+        },
+        {
+          "id": "S0097",
+          "name": "Ping",
+          "type": "tool"
+        },
+        {
+          "id": "S0100",
+          "name": "ipconfig",
+          "type": "tool"
+        },
+        {
+          "id": "S0104",
+          "name": "netstat",
+          "type": "tool"
+        },
+        {
+          "id": "S0106",
+          "name": "cmd",
+          "type": "tool"
+        },
+        {
+          "id": "S0108",
+          "name": "netsh",
+          "type": "tool"
+        },
+        {
+          "id": "S0160",
+          "name": "certutil",
+          "type": "tool"
+        },
+        {
+          "id": "S0357",
+          "name": "Impacket",
+          "type": "tool"
+        },
+        {
+          "id": "S0359",
+          "name": "Nltest",
+          "type": "tool"
+        },
+        {
+          "id": "S0645",
+          "name": "Wevtutil",
+          "type": "tool"
+        },
+        {
+          "id": "S1144",
+          "name": "FRP",
+          "type": "tool"
+        }
+      ]
+    },
+    "Whitefly-764": {
+      "attackId": "G0107",
+      "attackName": "Whitefly",
+      "url": "https://attack.mitre.org/groups/G0107/",
+      "matchedOn": "Whitefly",
+      "aliases": [
+        "Whitefly"
+      ],
+      "modified": "2026-07-31T18:48:13.766Z",
+      "software": [
+        {
+          "id": "S0002",
+          "name": "Mimikatz",
+          "type": "tool"
+        }
+      ]
+    },
+    "Windigo-508": {
+      "attackId": "G0124",
+      "attackName": "Windigo",
+      "url": "https://attack.mitre.org/groups/G0124/",
+      "matchedOn": "Windigo",
+      "aliases": [
+        "Windigo"
+      ],
+      "modified": "2026-07-31T18:47:55.695Z",
+      "software": [
+        {
+          "id": "S0377",
+          "name": "Ebury",
+          "type": "malware"
+        }
+      ]
+    },
+    "Winter Vivern-268": {
+      "attackId": "G1035",
+      "attackName": "Winter Vivern",
+      "url": "https://attack.mitre.org/groups/G1035/",
+      "matchedOn": "Winter Vivern",
+      "aliases": [
+        "Winter Vivern",
+        "TA473",
+        "UAC-0114"
+      ],
+      "modified": "2026-07-31T18:48:02.493Z",
+      "software": []
+    }
+  }
+}
