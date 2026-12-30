@@ -66,7 +66,7 @@ log.append('status pill (undated)')
 
 # ---------- 2. what's-new badge: keep the box, drop the date ----------
 WHATS = ("✨ <strong>What's new:</strong> " + str(NEW_OPS) +
-         " new operations added — including 2027 Dataleaks, MedusaLocker, PayoutsKing, Pear, WhiteArmor, The Cabal and Emperador — "
+         " new operations added, including 2027 Dataleaks, MedusaLocker, PayoutsKing, Pear, WhiteArmor, The Cabal and Emperador, with "
          "all ransomware counts rebuilt from the public breach tracker, and this month's takedowns and sanctions folded into the "
          "Akira, Chaos, Qilin, The Gentlemen, StormBamboo and Shahid Kaveh profiles. "
          "<strong>" + fmt(WITH_SRC) + " profiles now link their research sources directly.</strong>")
@@ -95,10 +95,10 @@ log.append('hero badges')
 
 # ---------- 5. meta descriptions ----------
 META = ('A curated, continuously-updated intelligence platform tracking ' + fmt(N) +
-        ' global cyber threat actors — ransomware gangs, nation-state APTs and e-crime groups — '
+        ' global cyber threat actors, including ransomware gangs, nation-state APTs and e-crime groups, '
         'with severity, origin, target sectors, notable campaigns and cited research sources. By Joe Shenouda.')
 html = block(html, '<meta name="description" content="', '"/>', META, 'meta description')
-OG = ('Track ' + fmt(N) + ' global cyber threat actors — ransomware, nation-state APTs and e-crime — '
+OG = ('Track ' + fmt(N) + ' global cyber threat actors including ransomware, nation-state APTs and e-crime, '
       'with live severity, targets, notable campaigns and cited sources. By Joe Shenouda.')
 html = block(html, '<meta property="og:description" content="', '"/>', OG, 'og description')
 TW = ('Track ' + fmt(N) + ' global cyber threat actors with live severity, targets and notable campaigns. By Joe Shenouda.')
