@@ -287,6 +287,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--month", default=None, help="month folder name like 2026-12 (default: tools/current_month.json)")
     ap.add_argument("--once", action="store_true", help="run one pass (default runs twice for idempotence)")
+    ap.add_argument("--allow-draft", action="store_true", help="allow a month folder marked draft (dry runs only)")
     args = ap.parse_args()
     month = args.month
     if not month:
@@ -295,6 +296,8 @@ def main():
     if not os.path.exists(cpath):
         sys.exit("FATAL: missing month config: %s" % cpath)
     config = json.load(open(cpath, encoding="utf-8"))
+    if config.get("draft") and not args.allow_draft:
+        sys.exit("FATAL: month %s is marked draft; complete the inputs and remove draft, or pass --allow-draft for a dry run" % month)
     config["month"] = month
     print("THREAT ACTOR MONTHLY REFRESH: %s" % month)
     print("=" * 64)
