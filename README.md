@@ -1,6 +1,6 @@
 # Threat Actor Intelligence Platform
 
-Track 766 global cyber threat actors — ransomware gangs, nation-state APTs, hacktivists and e-crime groups — with severity, origins, targets, campaigns and cited sources in a fast, dependency-free static web app.
+Track 766 global cyber threat actors including ransomware gangs, nation-state APTs, hacktivists and e-crime groups, with severity, origins, targets, campaigns and cited sources in a fast, dependency-free static web app.
 
 **Project page:** [www.shenouda.nl/threat-actor-intelligence](https://www.shenouda.nl/threat-actor-intelligence/)  
 **Live demo:** [www.shenouda.nl/threat-actor](https://www.shenouda.nl/threat-actor/)
