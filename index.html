@@ -181,40 +181,48 @@ a { color: var(--teal-3); }
   max-width: 1400px; margin: 0 auto;
   display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
 }
-.search-box { flex: 1 1 200px; min-width: 0; }
+.search-box { flex: 1 1 190px; min-width: 0; }
 .filter-item { flex: 0 0 auto; min-width: 0; }
 @media (min-width: 1341px) {
-  .filters .container { flex-wrap: nowrap; }
-  .filters .filter-item:nth-child(2) { flex: 0 0 118px; }
-  .filters .filter-item:nth-child(3) { flex: 0 0 110px; }
-  .filters .filter-item:nth-child(4) { flex: 0 0 162px; }
-  .filters .filter-item:nth-child(5) { flex: 0 0 112px; }
-  .filters .filter-item:nth-child(6) { flex: 0 0 106px; }
-  .filters .filter-item:nth-child(7) { flex: 0 0 140px; }
-  .filters .filter-item:nth-child(8) { flex: 0 0 160px; }
-  .filters .filter-item:nth-child(9) { flex: 0 0 160px; }
+  .filters .container { flex-wrap: nowrap; gap: 6px; }
+  .filters .filter-item:nth-child(2) { flex: 0 0 102px; }
+  .filters .filter-item:nth-child(3) { flex: 0 0 98px; }
+  .filters .filter-item:nth-child(4) { flex: 0 0 150px; }
+  .filters .filter-item:nth-child(5) { flex: 0 0 102px; }
+  .filters .filter-item:nth-child(6) { flex: 0 0 94px; }
+  .filters .filter-item:nth-child(7) { flex: 0 0 180px; }
+  .filters .filter-item:nth-child(8) { flex: 0 0 176px; }
+  .filters .filter-item:nth-child(9) { flex: 0 0 236px; }
 }
 @media (max-width: 1340px) {
   .filters .container { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
   .search-box { grid-column: span 2; }
   .filters .filter-item:nth-child(9) { grid-column: span 3; }
 }
+@media (max-width: 900px) {
+  .filters .container { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .search-box { grid-column: 1 / -1; }
+  .filters .filter-item:nth-child(6),
+  .filters .filter-item:nth-child(7),
+  .filters .filter-item:nth-child(8),
+  .filters .filter-item:nth-child(9) { grid-column: 1 / -1; }
+}
 input[type="text"], select {
-  width: 100%; height: 42px; color: var(--text); font-size: 13.5px; font-weight: 500;
+  width: 100%; height: 42px; color: var(--text); font-size: 13px; font-weight: 500;
   background-color: #0b1a2b; border: 1px solid var(--line-2); border-radius: 12px;
-  padding: 0 12px; transition: border-color .15s, box-shadow .15s, background-color .15s;
+  padding: 0 26px 0 10px; transition: border-color .15s, box-shadow .15s, background-color .15s;
   appearance: none; -webkit-appearance: none;
 }
 input[type="text"] {
-  padding: 0 14px 0 38px;
+  padding: 0 12px 0 34px;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238199b1' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.6-3.6'/%3E%3C/svg%3E");
-  background-repeat: no-repeat; background-position: 13px center; background-size: 16px;
+  background-repeat: no-repeat; background-position: 11px center; background-size: 16px;
 }
 input[type="text"]::placeholder { color: #7d96ae; }
 select {
-  padding-right: 32px; cursor: pointer; text-overflow: ellipsis;
+  padding-right: 26px; cursor: pointer; text-overflow: ellipsis;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5 6 6.5l5-5' fill='none' stroke='%238199b1' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
-  background-repeat: no-repeat; background-position: right 12px center; background-size: 11px;
+  background-repeat: no-repeat; background-position: right 9px center; background-size: 11px;
 }
 select option { background: #0b1a2b; color: #e6f1fa; }
 select:hover, input[type="text"]:hover { border-color: rgba(148, 180, 210, .38); }
@@ -663,11 +671,8 @@ input[type="text"]:focus, select:focus {
 }
 @media (max-width: 760px) {
   .filters { position: static; padding: 10px 12px; }
-  .filters .container { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-  .search-box { grid-column: 1 / -1; min-width: 0; }
+  .search-box { min-width: 0; }
   .filters .filter-item { min-width: 0; }
-  .filters .filter-item:nth-child(8) { grid-column: 1 / -1; }
-  .filters .filter-item:nth-child(9) { grid-column: 1 / -1; }
   .header { padding: 22px 16px 20px; }
   .header-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .header-stats .stat-value { font-size: 24px; }
@@ -776,26 +781,26 @@ input[type="text"]:focus, select:focus {
 
 <div class="filter-item">
 <select id="precisionSelect">
-<option value="">Any precision</option>
-<option value="verified">Verified</option>
-<option value="estimated">Estimated</option>
+<option value="">Any Last-Seen Source</option>
+<option value="verified">Verified Last Seen</option>
+<option value="estimated">Estimated Last Seen</option>
 </select>
 </div>
 <div class="filter-item">
 <select id="attackSelect">
-<option value="">ATT&amp;CK mapping</option>
-<option value="mapped">Mapped</option>
-<option value="unmapped">Not mapped</option>
+<option value="">Any ATT&amp;CK Mapping</option>
+<option value="mapped">Mapped to MITRE ATT&amp;CK</option>
+<option value="unmapped">Not mapped to ATT&amp;CK</option>
 </select>
 </div>
 <div class="filter-item">
 <select id="sortSelect">
-<option value="incidents_desc">Most incidents</option>
-<option value="incidents_asc">Fewest incidents</option>
-<option value="name_asc">Name A to Z</option>
-<option value="name_desc">Name Z to A</option>
-<option value="soph_desc">Highest severity</option>
-<option value="lastseen_desc">Latest last seen</option>
+<option value="incidents_desc">Sort by Incidents (High to Low)</option>
+<option value="incidents_asc">Sort by Incidents (Low to High)</option>
+<option value="name_asc">Sort by Name (A-Z)</option>
+<option value="name_desc">Sort by Name (Z-A)</option>
+<option value="soph_desc">Sort by Severity (High to Low)</option>
+<option value="lastseen_desc">Sort by Last Seen (Most Recent)</option>
 </select>
 </div>
 </div>
