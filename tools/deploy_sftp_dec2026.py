@@ -51,7 +51,12 @@ def sha_remote(cli, path):
 
 host, port, user, pw = creds()
 cli = paramiko.SSHClient()
-cli.set_missing_host_key_policy(paramiko.AutoAddPolicy())
+cli.load_system_host_keys()
+try:
+    cli.load_host_keys(os.path.expanduser("~/.ssh/known_hosts"))
+except OSError:
+    pass
+cli.set_missing_host_key_policy(paramiko.RejectPolicy())
 cli.connect(host, port=port, username=user, password=pw, timeout=30,
             look_for_keys=False, allow_agent=False)
 sftp = cli.open_sftp()
