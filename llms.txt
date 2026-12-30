@@ -1,13 +1,13 @@
 # Threat Actor Intelligence Platform · By Joseph Shenouda
 
-> A curated, continuously-updated intelligence platform tracking 766 global cyber threat actors — ransomware gangs, nation-state APTs and e-crime groups — with severity, origin, target sectors, notable campaigns and cited research sources. By
+> Track 766 global cyber threat actors including ransomware gangs, nation-state APTs and e-crime groups, with severity, targets, campaigns and cited sources.
 
 Part of the shenouda.nl collection by Joseph Shenouda - cyber incident response, OSINT investigation
 and a library of free security research and public tools. No account, no install, no paywall.
 
 ## This page
 
-- [Threat Actor Intelligence Platform · By Joseph Shenouda](https://www.shenouda.nl/threat-actor/): A curated, continuously-updated intelligence platform tracking 766 global cyber threat actors — ransomware gangs, nation-state APTs and e-crime groups — with severity, origin, target sectors, notable 
+- [Threat Actor Intelligence Platform · By Joseph Shenouda](https://www.shenouda.nl/threat-actor/): Track 766 global cyber threat actors including ransomware gangs, nation-state APTs and e-crime groups, with severity, targets, campaigns and cited sources.
 
 ## Machine-checkable fields
 
