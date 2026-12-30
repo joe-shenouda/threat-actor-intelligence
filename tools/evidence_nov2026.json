@@ -1,0 +1,3610 @@
+{
+ "APT29": [
+  "https://www.microsoft.com/en-us/security/blog/2026/07/31/captivecrunch-midnight-blizzard-targets-travelers-worldwide-for-malware-delivery-and-credential-theft/",
+  "https://attack.mitre.org/groups/G0016/",
+  "https://www.eset.com/blog/en/research/eset-apt-activity-report-q2-2026-q3-2026/",
+  "https://www.bleepingcomputer.com/tag/midnight-blizzard/"
+ ],
+ "APT28": [
+  "https://www.ic3.gov/CSA/2025/250521.pdf",
+  "https://attack.mitre.org/groups/G0007/",
+  "https://www.bleepingcomputer.com/tag/apt28/",
+  "https://www.securityweek.com/us-allies-warn-of-russian-cyberattacks-targeting-critical-infrastructure-routers/",
+  "https://www.qianxin.com/news/detail?news_id=2511",
+  "https://ti.qianxin.com/blog/articles/the-electronic-party-of-borderless-hackers/"
+ ],
+ "Sandworm": [
+  "https://attack.mitre.org/groups/G0034/",
+  "https://deepstrike.io/blog/sandworm-apt44",
+  "https://www.bleepingcomputer.com/tag/sandworm/",
+  "https://www.eset.com/blog/en/research/eset-apt-activity-report-q2-2026-q3-2026/"
+ ],
+ "APT41": [
+  "https://attack.mitre.org/groups/G0096/",
+  "https://www.fortiguard.fortinet.com/threat-actor/5566/apt41",
+  "https://research.checkpoint.com/2026/silver-dragon-targets-",
+  "https://www.bleepingcomputer.com/tag/apt41/"
+ ],
+ "APT42": [
+  "https://attack.mitre.org/groups/G1044/",
+  "https://hunt.io/threat-actors/apt42",
+  "https://blog.marcfredericgomez.com/intelligence-report-apt42/",
+  "https://abnormal.ai/blog/iran-aligned-cyber-operations-email-threats"
+ ],
+ "APT39": [
+  "https://attack.mitre.org/groups/G0087/",
+  "https://radar.certfa.com/en/insights/cluster/7eb6fc7e/",
+  "https://atlas.brandefense.io/threat-actors-database/apt39",
+  "https://blog.marcfredericgomez.com/intelligence-report-apt39/",
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=Cadelle",
+  "https://secureresearch.com/threat-actors/cadelle.html",
+  "https://attack.mitre.org/groups/G0020/",
+  "https://secureresearch.com/threat-actors/equation-group.html",
+  "https://arstechnica.com/information-technology/2015/02/how-omnipotent-hackers-tied-to-the-nsa-hid-for-14-years-and-were-found-at-last/",
+  "https://blog.360totalsecurity.com/en/the-cia-hacking-group-apt-c-39-conducts-cyber-espionage-operation-on-chinas-critical-industries-for-11-years/",
+  "https://www.bleepingcomputer.com/news/security/chinese-security-firm-says-cia-hackers-attacked-china-since-2008/",
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=Subgroup:%20Longhorn,%20The%20Lamberts"
+ ],
+ "APT10": [
+  "https://attack.mitre.org/groups/G0045/",
+  "https://krypt3ia.wordpress.com/2026/06/11/threat-intelligence-report-apt10-funky-flagpole-menupass-stone-panda/",
+  "https://atlas.brandefense.io/threat-actors-database/apt10",
+  "https://www.crowdstrike.com/en-us/blog/two-birds-one-stone-panda/"
+ ],
+ "APT30": [
+  "https://attack.mitre.org/groups/G0013/",
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/apt30",
+  "https://atlas.brandefense.io/threat-actors-database/apt30",
+  "https://www.eset.com/blog/en/research/eset-apt-activity-report-q2-2026-q3-2026/",
+  "https://blog.talosintelligence.com/lotus-blossom-espionage-group/",
+  "https://secureresearch.com/threat-actors/lotus-blossom.html",
+  "https://atlas.brandefense.io/threat-actors-database/lotus-blossom",
+  "https://securite360.net/the-intriguing-lotus-a-deep-dive-into-sagerunex"
+ ],
+ "APT32": [
+  "https://www.welivesecurity.com/en/eset-research/oceanlotus-external-espionage-domestic-targeting/",
+  "https://attack.mitre.org/groups/G0050/",
+  "https://hivepro.com/threat-advisory/oceanlotus-pivots-to-domestic-espionage-with-spectralviper",
+  "https://techjacksolutions.com/wp-content/uploads/2026/06/scc-cam-2026-0442.pdf"
+ ],
+ "APT33": [
+  "https://attack.mitre.org/groups/G0064/",
+  "https://adversarywire.com/threat-actors/apt33/",
+  "https://atlas.brandefense.io/threat-actors-database/apt33",
+  "https://www.bleepingcomputer.com/tag/apt33/",
+  "https://misp-galaxy.org/360net/",
+  "https://www.misp-project.org/galaxy.html"
+ ],
+ "Lazarus Group": [
+  "https://en.wikipedia.org/wiki/2026_Binance_hack",
+  "https://attack.mitre.org/groups/G0032/",
+  "https://www.eset.com/blog/en/research/eset-apt-activity-report-q2-2026-q3-2026/",
+  "https://www.sanctions.io/blog/the-lazarus-group-and-dprk-crypto-theft-in-2026",
+  "https://www.crowdstrike.com/en-us/adversaries/genie-spider/",
+  "https://www.clearskysec.com/cryptocore-group/",
+  "https://mallory.ai/actors/019d020f-cc40-7f8a-8534-bb3073655103",
+  "https://mallory.ai/actors/019d53be-68b6-7d4f-a623-bd4cb09ac079"
+ ],
+ "APT37": [
+  "https://attack.mitre.org/groups/G0067/",
+  "https://mallory.ai/stories/01a0012f-d6a0-7c67-8f66-faad249ffc04",
+  "https://aviatrix.ai/threat-research-center/cyber-op-targets-south-korean-media-automotive-sectors-2026/",
+  "https://www.eset.com/blog/en/research/eset-apt-activity-report-q2-2026-q3-2026/",
+  "https://www.proofpoint.com/us/blog/threat-insight/social-engineering-dmarc-abuse-ta427s-art-information-gathering",
+  "https://attack.mitre.org/groups/G0094/",
+  "https://www.infosecurity-magazine.com/news/kimsuky-exploits-dmarc-web-beacons/"
+ ],
+ "Mustang Panda": [
+  "https://attack.mitre.org/groups/G0129/",
+  "https://dreamgroup.com/blog/plugx-diplomacy-mustang-panda-campaign",
+  "https://www.bleepingcomputer.com/tag/mustang-panda/",
+  "https://www.eset.com/blog/en/research/eset-apt-activity-report-q2-2026-q3-2026/",
+  "https://attack.mitre.org/groups/G0118/",
+  "https://attack.mitre.org/groups/G0095/",
+  "https://attack.mitre.org/groups/G1014/",
+  "https://securelist.com/apt-luminousmoth/103332/",
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/luminousmoth",
+  "https://support.trellix.com/s/article/KB94922"
+ ],
+ "Salt Typhoon": [
+  "https://attack.mitre.org/groups/G1045/",
+  "https://deepstrike.io/blog/salt-typhoon",
+  "https://www.eset.com/blog/en/research/eset-apt-activity-report-q2-2026-q3-2026/",
+  "https://www.bleepingcomputer.com/tag/salt-typhoon/",
+  "https://research.checkpoint.com/2026/not-all-that-glitters-is-gold-tracking-copperdragons-sparrow-framework-around-the-globe/",
+  "https://hunt.io/threat-actors/salt-typhoon",
+  "https://www.fortiguard.com/threat-actor/5557/salt-typhoon"
+ ],
+ "Volt Typhoon": [
+  "https://attack.mitre.org/groups/G1017/",
+  "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-113a",
+  "https://deepstrike.io/blog/volt-typhoon",
+  "https://www.bleepingcomputer.com/tag/volt-typhoon/"
+ ],
+ "APT18": [
+  "https://attack.mitre.org/groups/G0026/",
+  "https://atlas.brandefense.io/threat-actors-database/apt18",
+  "https://mallory.ai/actors/019abb75-d1c9-7db5-827c-22d0505f6e2c",
+  "https://secureresearch.com/threat-actors/apt18.html"
+ ],
+ "APT12": [
+  "https://attack.mitre.org/groups/G0005/",
+  "https://atlas.brandefense.io/threat-actors-database/apt12",
+  "https://www.cfr.org/cyber-operations/apt-12"
+ ],
+ "MuddyWater": [
+  "https://attack.mitre.org/groups/G0069/",
+  "https://www.eset.com/blog/en/research/eset-apt-activity-report-q2-2026-q3-2026/",
+  "https://www.infosecurity-magazine.com/news/iran-muddywater-hackers-us-firms/",
+  "https://deepstrike.io/blog/oilrig-apt34"
+ ],
+ "APT34": [
+  "https://attack.mitre.org/groups/G0049/",
+  "https://www.eset.com/blog/en/research/eset-apt-activity-report-q2-2026-q3-2026/",
+  "https://deepstrike.io/blog/oilrig-apt34",
+  "https://www.bleepingcomputer.com/tag/apt34/"
+ ],
+ "APT35": [
+  "https://attack.mitre.org/groups/G0059/",
+  "https://atlas.brandefense.io/threat-actors-database/apt35",
+  "https://hunt.io/threat-actors/apt35",
+  "https://abnormal.ai/blog/iran-aligned-cyber-operations-email-threats",
+  "https://attack.mitre.org/groups/G0003/",
+  "https://www.crowdstrike.com/en-us/adversaries/cutting-kitten/",
+  "https://darkatlas.io/blog/inside-apt35-irans-state-sponsored-cyber-espionage",
+  "https://brandefense.io/knowledge-hub/apt-groups/apt35-charming-kitten/",
+  "https://misp-galaxy.org/threat-actor/"
+ ],
+ "APT17": [
+  "https://attack.mitre.org/groups/G0025/",
+  "https://atlas.brandefense.io/threat-actors-database/apt17",
+  "https://secureresearch.com/threat-actors/apt17.html"
+ ],
+ "APT27": [
+  "https://attack.mitre.org/groups/G0027/",
+  "https://atlas.brandefense.io/threat-actors-database/apt27",
+  "https://www.sekoia.com/glossary/apt27-luckymouse-emissarypanda"
+ ],
+ "Turla": [
+  "https://www.eset.com/us/about/newsroom/research/eset-research-russia-aligned-turla-group-uses-novel-exchange-tool-to-spy-on-eu-nato-emails.html",
+  "https://attack.mitre.org/groups/G0010/",
+  "https://deepstrike.io/blog/turla-secret-blizzard",
+  "https://www.bleepingcomputer.com/tag/turla/"
+ ],
+ "Energetic Bear": [
+  "https://www.securityweek.com/us-allies-warn-of-russian-cyberattacks-targeting-critical-infrastructure-routers/",
+  "https://attack.mitre.org/groups/G0035/",
+  "https://www.ncsc.gov.uk/sites/default/files/2026-07/UK-and-Allies-urge-critical-sectors-to-improve-defences-against-Russian-intelligence-targeting.pdf",
+  "https://www.picussecurity.com/resource/blog/fsb-center-16-how-russian-hackers-exploit-routers-via-snmp-and-cisco-smart-install"
+ ],
+ "Nobelium": [
+  "https://www.microsoft.com/en-us/security/blog/2026/07/31/captivecrunch-midnight-blizzard-targets-travelers-worldwide-for-malware-delivery-and-credential-theft/",
+  "https://attack.mitre.org/groups/G0016/",
+  "https://www.eset.com/blog/en/research/eset-apt-activity-report-q2-2026-q3-2026/",
+  "https://www.bleepingcomputer.com/tag/midnight-blizzard/"
+ ],
+ "Storm-0558": [
+  "https://www.microsoft.com/en-us/security/blog/2023/07/14/analysis-of-storm-0558-techniques-for-unauthorized-email-access/",
+  "https://morningstarsecurity.com/wiki/storm-0558-microsoft-key-theft",
+  "https://atlas.brandefense.io/threat-actors-database/storm-0558",
+  "https://grokipedia.com/page/Storm-0558"
+ ],
+ "Evil Corp": [
+  "https://www.bleepingcomputer.com/news/security/law-enforcement-nukes-socgholish-malware-from-nearly-15-000-sites/",
+  "https://attack.mitre.org/groups/G0119/",
+  "https://krebsonsecurity.com/2019/12/inside-evil-corp-a-100m-cybercrime-menace/",
+  "https://www.sophos.com/en-us/threat-profiles/gold-drake",
+  "https://www.techtimes.com/articles/318692/20260619/socgholish",
+  "https://www.isss.org.uk/news/lockbit-ransomware-and-evil-corp-members-arrested-and-sanctioned-in-joint-global-effort/"
+ ],
+ "Gamaredon": [
+  "https://attack.mitre.org/groups/G0047/",
+  "https://www.eset.com/blog/en/research/eset-apt-activity-report-q2-2026-q3-2026/",
+  "https://hunt.io/threat-actors/gamaredon-group",
+  "https://www.bleepingcomputer.com/tag/gamaredon/"
+ ],
+ "Andariel": [
+  "https://attack.mitre.org/groups/G0138/",
+  "https://mallory.ai/actors/019ab986-dc4e-702b-9d32-8d334de0f706",
+  "https://cybersixt.com/threat-actors/onyx-sleet",
+  "https://www.microsoft.com/en-us/security/blog/tag/typhoon/"
+ ],
+ "Killnet": [
+  "https://www.scworld.com/brief/new-identity-expected-to-be-embraced-by-reemergent-killnet-group",
+  "https://atlas.brandefense.io/threat-actors-database/killnet",
+  "https://www.seqred.pl/en/blog/killnet/"
+ ],
+ "Anonymous": [
+  "https://atlas.brandefense.io/threat-actors-database/anonymous",
+  "https://www.wired.com/story/hacktivism-sudan-ddos-protest/",
+  "https://www.crowdstrike.com/en-us/blog/anonymous-sudan-hacktivist-group-ddos-indictment/",
+  "https://cyberxtron.com/resources/blogs/hacktivism-watch-june-2026-top-10-threat-actors-global-targeting-trends-7986"
+ ],
+ "Cyber Army of Russia": [
+  "https://www.justice.gov/opa/pr/justice-department-announces-actions-combat-two-russian-state-sponsored-cyber-criminal",
+  "https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-343a",
+  "https://www.techtimes.com/articles/329668/20261029/gru-backed-hackers-burst-water-mains-sparked-factory-fires-denmark-california.htm",
+  "https://atlas.brandefense.io/threat-actors-database/cyber-army-of-russia-reborn"
+ ],
+ "CyberArmyOfRussia": [
+  "https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-343a",
+  "https://www.justice.gov/opa/pr/justice-department-announces-actions-combat-two-russian-state-sponsored-cyber-criminal"
+ ],
+ "IntelBroker": [
+  "https://www.justice.gov/usao-sdny/pr/serial-hacker-intelbroker-charged-causing-25-million-damages-victims",
+  "https://atlas.brandefense.io/threat-actors-database/intelbroker"
+ ],
+ "Cadet Blizzard": [
+  "https://www.microsoft.com/en-us/security/security-insider/threat-landscape/cadet-blizzard-emerges-as-a-novel-and-distinct-russian-threat-actor/",
+  "https://www.safebreach.com/blog/safebreach-coverage-for-us-cert-alert-aa24-249a-gru-unit-29155/",
+  "https://www.gov.uk/government/publications/profile-gru-cyber-and-hybrid-threat-operations/profile-gru-cyber-and-hybrid-threat-operations",
+  "https://atlas.brandefense.io/threat-actors-database/cadet-blizzard"
+ ],
+ "SilverTerrier": [
+  "https://unit42.paloaltonetworks.com/silveterrier-covid-19-themed-business-email-compromise/",
+  "https://krebsonsecurity.com/2025/07/phishers-target-aviation-execs-to-scam-customers/"
+ ],
+ "GhostSec": [
+  "https://www.cybersecuritynews.com/hacktivist-group-claimed-attacks-across-20-critical-sectors/",
+  "https://atlas.brandefense.io/threat-actors-database/ghostsec"
+ ],
+ "Yahoo Boys": [
+  "https://apnews.com/article/d2b84856ace21f185cf14cecbcb765f3",
+  "https://www.cp24.com/news/world/2026/11/17/a-canadian-teen-was-blackmailed-after-sending-nude-images-apfrontline-found-his-scammer-in-nigeria/"
+ ],
+ "Void Balaur": [
+  "https://www.volexity.com/wp-content/uploads/2026/11/Volexity-Cyber-Session-October-2026-TargetingEurope.pdf",
+  "https://www.trendaisecurity.com/en-us/resources-insights/deep-research/modern-bank-heists-2026-the-machine-speed-war-for-financial-control",
+  "https://freedomforeurasia.org/slapp-against-a-widow-freedom-for-eurasia-condemns-defamation-lawsuit-against-exiled-kazakh-journalist-natalia-sadykova/",
+  "https://atlas.brandefense.io/threat-actors-database/void-balaur"
+ ],
+ "World Leaks": [
+  "https://atlas.brandefense.io/ransomware-intelligence/groups/world-leaks",
+  "https://hunt.io/threat-actors/world-leaks",
+  "https://www.galaxywarden.com/blog/threat/worldleaks",
+  "https://www.securityweek.com/hunters-international-shuts-down-offers-free-decryptors-as-it-morphs-into-world-leaks/",
+  "https://www.dragos.com/blog/dragos-industrial-ransomware-analysis-q2-2026"
+ ],
+ "TurkHackTeam": [
+  "https://secureresearch.com/threat-actors/turkhackteam.html",
+  "https://www.turkhackteam.org/"
+ ],
+ "Xaknet": [
+  "https://secureresearch.com/threat-actors/xaknet.html",
+  "https://atlas.brandefense.io/threat-actors-database/xaknet"
+ ],
+ "Bahamut": [
+  "https://atlas.brandefense.io/threat-actors-database/bahamut",
+  "https://mallory.ai/actors/019abb75-d1cf-7c08-8cd4-c324f4cce478"
+ ],
+ "Evilnum": [
+  "https://www.bleepingcomputer.com/news/security/evilnum-hackers-return-in-new-operation-targeting-migration-orgs/",
+  "https://www.bleepingcomputer.com/news/security/evilnum-hackers-use-the-same-malware-supplier-as-fin6-cobalt/",
+  "https://atlas.brandefense.io/threat-actors-database/evilnum"
+ ],
+ "Vovan and Lexus": [
+  "https://thefire.lol/profiles/vovan-and-lexus/",
+  "https://secureresearch.com/threat-actors/ta499.html",
+  "https://www.indiatoday.in/technology/news/story/openai-officials-fooled-by-russian-pranksters-into-thinking-they-were-speaking-to-ukrainian-official-3037150-2026-11-12"
+ ],
+ "Molerats": [
+  "https://mallory.ai/actors/019ab986-dc54-7603-89a0-f0ea0feff1ca",
+  "https://atlas.brandefense.io/threat-actors-database/molerats"
+ ],
+ "Cosmic Lynx": [
+  "https://secureresearch.com/threat-actors/cosmic-lynx.html",
+  "https://static.fortra.com/agari/pdfs/guide/ag-acid-cosmic-lynx-gd.pdf",
+  "https://atlas.brandefense.io/threat-actors-database/cosmic-lynx"
+ ],
+ "DumpForums": [
+  "https://www.infosecurity-magazine.com/news/malware-pypi-threat-open-source/"
+ ],
+ "Sweed": [
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/sweed",
+  "https://atlas.brandefense.io/threat-actors-database/sweed"
+ ],
+ "Newsec Group": [
+  "https://breach-hq.com/threat-actors",
+  "https://skylancesecurity.com/briefings/br-2026-11-20-alagoas-government-website-defacement-offline",
+  "https://whatwashacked.com/hacks?country=BR&sectors=government"
+ ],
+ "Anon Italia": [
+  "https://www.bismark.it/7128/anonymous-italia-e-hacktivismo-chi-sono-cosa-fanno-e-le-ultime-operazioni-hacker/",
+  "https://startupitalia.eu/tech/cybersecurity/account-miur-violati-il-ministero-smentisce-gli-scenari-a-due-mesi-dallentrata-in-vigore-del-gdpr/",
+  "https://ilmanifesto.it/la-minaccia-cibernetica-secondo-i-servizi"
+ ],
+ "Ghost Squad Hackers": [
+  "https://en.wikipedia.org/wiki/Ghost_Squad_Hackers",
+  "https://securityaffairs.com/tag/defacement",
+  "https://www.wired.com/story/hacktivism-sudan-ddos-protest/"
+ ],
+ "CostaRico": [
+  "https://www.securitystudies.info/cyber/actors/costaricto/",
+  "https://www.secnews.gr/en/293313/costa-rica-blackberry",
+  "https://attack.mitre.org/campaigns/C0004/",
+  "https://attack.mitre.org/groups/G0132/",
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/costaricto"
+ ],
+ "BellTroX": [
+  "https://citizenlab.ca/research/dark-basin-uncovering-a-massive-hack-for-hire-operation/"
+ ],
+ "Pinoy LulzSec": [
+  "https://www.rappler.com/technology/199461-pinoy-lulzsec-website-attacks/",
+  "https://newsbytes.ph/2025/02/23/local-hacking-group-claims-to-have-breached-ph-army-navy-mail-systems/"
+ ],
+ "Pryzraky Group": [
+  "https://www.wired.com/story/hacktivism-sudan-ddos-protest/",
+  "https://breach-hq.com/threat-actors"
+ ],
+ "CyberGhost404": [
+  "https://breach-hq.com/threat-actors"
+ ],
+ "Desert Falcons": [
+  "https://mallory.ai/actors/019ab986-dc4a-79bc-8d5f-fb0cd611db4a",
+  "https://atlas.brandefense.io/threat-actors-database/desert-falcons"
+ ],
+ "LulzSec Italia": [
+  "https://startupitalia.eu/tech/cybersecurity/account-miur-violati-il-ministero-smentisce-gli-scenari-a-due-mesi-dallentrata-in-vigore-del-gdpr/",
+  "https://ilmanifesto.it/la-minaccia-cibernetica-secondo-i-servizi"
+ ],
+ "Zarya": [
+  "https://atlas.brandefense.io/threat-actors-database/zarya",
+  "https://www.securitystudies.info/cyber/actors/zarya/"
+ ],
+ "Candiru": [
+  "https://brandefense.io/knowledge-hub/malware/candiru/",
+  "https://atlas.brandefense.io/threat-actors-database/candiru"
+ ],
+ "Cyber Berkut": [
+  "https://atlas.brandefense.io/threat-actors-database/cyber-berkut",
+  "https://hwt.lv/signals/1af3d54a-2489-4f63-8f80-2939a9ec100d"
+ ],
+ "Ghost Jackal": [
+  "https://www.crowdstrike.com/en-us/adversaries/ghost-jackal/",
+  "https://www.securitystudies.info/cyber/actors/ghost-jackal/"
+ ],
+ "Aslan Neferler Tim": [
+  "https://secureresearch.com/threat-actors/aslan-neferler-tim.html"
+ ],
+ "Habil Moonz": [
+  "https://www.scribd.com/document/442014015/thales-whoswho-cyberattack-pap-pdf",
+  "https://breach-hq.com/threat-actors"
+ ],
+ "Atlas Group": [
+  "https://breach-hq.com/threat-actors"
+ ],
+ "Jtsec": [
+  "https://www.radware.com/security/ddos-experts-insider/hackers-corner/opicarus-2019/",
+  "https://breach-hq.com/threat-actors"
+ ],
+ "Ayyıldız Tim": [
+  "https://en.yenisafak.com/technology/ayyildiz-tim-hacks-russian-websites-2381053",
+  "https://www.crowdstrike.com/en-us/adversaries/thunderbolt-jackal/"
+ ],
+ "Knotweed": [
+  "https://www.microsoft.com/security/blog/2022/07/27/untangling-knotweed-european-private-sector-offensive-actor-using-0-day-exploits",
+  "https://atlas.brandefense.io/threat-actors-database/knotweed"
+ ],
+ "Fraternal Jackal": [
+  "https://www.crowdstrike.com/en-us/adversaries/fraternal-jackal/"
+ ],
+ "Tengyun-snake/Teng Snake/Genesis Day": [
+  "https://www.securitystudies.info/cyber/actors/xiaoqiying/",
+  "https://www.duocircle.com/blog/data-privacy/are-mortalkombat-ransomware-and-tengyun-snake-attacks-emerging-email-threats/"
+ ],
+ "Regal Jackal": [
+  "https://www.crowdstrike.com/en-us/adversaries/regal-jackal/"
+ ],
+ "QuaDream": [
+  "https://www.securitystudies.info/cyber/actors/carmine-tsunami/",
+  "https://atlas.brandefense.io/threat-actors-database/quadream"
+ ],
+ "Insomnia": [
+  "https://ransomware.live/group/insomnia",
+  "https://atlas.brandefense.io/ransomware-intelligence/groups/insomnia",
+  "https://www.hivepro.com/threat-advisory/insomnia--data-theft-extortion-operation-targeting-us-healthcare",
+  "https://ransomnews.com/ransomtracker/group/insomnia/",
+  "https://www.galaxywarden.com/blog/threat/insomnia"
+ ],
+ "Settra": [
+  "https://mallory.ai/actors/019f1335-3b12-73cb-b675-1ba645a1c8db",
+  "https://ransomware.live/group/settra",
+  "https://www.galaxywarden.com/blog/threat/settra",
+  "https://atlas.brandefense.io/ransomware-intelligence/groups/settra",
+  "https://www.dragos.com/blog/dragos-industrial-ransomware-analysis-q2-2026",
+  "https://ransomnews.com/ransomtracker/group/settra/"
+ ],
+ "DarkGate": [
+  "https://github.com/frknaykc/Dragon-ThreatResearchHQ/tree/main/Malware/Loaders/DarkGate",
+  "https://socprime.com/active-threats/darkgate-under-the-hood/",
+  "https://mallory.ai/actors/019d0233-4048-7cfb-8897-6b7cb776fbc0"
+ ],
+ "Kinsing": [
+  "https://attack.mitre.org/software/S0599/",
+  "https://www.csoonline.com/article/2099039/kinsing-crypto-mining-campaign-targets-75-cloud-native-applications.html",
+  "https://cybersecurefox.com/en/kinsing-cryptojacking-russian-enterprises-attack-campaign/"
+ ],
+ "TA542": [
+  "https://www.threatdown.com/blog/emotet-is-back-botnet-springs-back-to-life-with-new-spam-campaign/",
+  "https://www.spamhaus.org/resource-hub/malware/operation-endgame-botnets-disrupted-after-international-action/",
+  "https://misp-galaxy.org/threat-actor/"
+ ],
+ "ESXiArgs": [
+  "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-039a",
+  "https://www.vmware.com/docs/esxiargs-questions-answers",
+  "https://mallory.ai/stories/019e6015-cb34-7a15-a6ce-568626a18e33"
+ ],
+ "FIN7": [
+  "https://attack.mitre.org/groups/G0046/",
+  "https://insom.ai/en/blog/apt-fin7-20260921",
+  "https://hunt.io/threat-actors/fin7",
+  "https://secureresearch.com/threat-actors/gold-waterfall.html",
+  "https://atlas.brandefense.io/threat-actors-database/gold-waterfall",
+  "https://ransomwareedp.github.io/Mapping/groups/darkside.html",
+  "https://any.run/malware-trends/darkside/"
+ ],
+ "TeamTNT": [
+  "https://attack.mitre.org/groups/G0139/",
+  "https://unit42.paloaltonetworks.com/teamtnt-operations-cloud-environments/",
+  "https://mallory.ai/stories/01a0013c-d974-7159-bfd5-835b4f448189"
+ ],
+ "TA577": [
+  "https://attack.mitre.org/groups/G1037/",
+  "https://www.proofpoint.com/us/blog/identity-threat-defense/ta577-attack-ntlm",
+  "https://www.proofpoint.com/us/blog/threat-insight/first-step-initial-access-leads-ransomware"
+ ],
+ "Meow Ransomware": [
+  "https://www.ransomware.live/group/meow",
+  "https://atlas.brandefense.io/ransomware-intelligence/groups/meow",
+  "https://ransom.privtools.eu/group/meow/"
+ ],
+ "Moses Staff": [
+  "https://research.checkpoint.com/2021/mosesstaff-targeting-israeli-companies/",
+  "https://radar.certfa.com/en/insights/cluster/a1b60de2/",
+  "https://outpost24.com/blog/hacktivist-cyber-operations-iran-israel/",
+  "https://www.galaxywarden.com/blog/threat/mosesstaff"
+ ],
+ "Karakurt Team": [
+  "https://www.cisa.gov/news-events/cybersecurity-advisories/aa22-152a",
+  "https://www.advintel.io/post/enter-karakurt-data-extortion-arm-of-prolific-ransomware-group",
+  "https://www.ransomware.live/group/karakurt"
+ ],
+ "PrivateLoader": [
+  "https://any.run/malware-trends/privateloader/",
+  "https://mallory.ai/stories/01a0016b-bf79-7fbf-a451-775a2e995a2c",
+  "https://www.darktrace.com/fr/blog/privateloader-network-based-indicators-of-compromise"
+ ],
+ "Scattered Spider": [
+  "https://www.group-ib.com/masked-actors/scatteredspider/",
+  "https://www.secureinseconds.com/blog/2026-07-05-scattered-spider-helpdesk-vishing",
+  "https://www.picussecurity.com/resource/blog/scattered-lapsus-hunters-2025s-most-dangerous-cybercrime-supergroup"
+ ],
+ "RTM": [
+  "https://attack.mitre.org/groups/G0048/",
+  "https://www.kaspersky.com/blog/rtm-quoter-campaign/38931/",
+  "https://threatpost.com/rtm-banking-trojan-quoter-ransomware/164447/"
+ ],
+ "Roaming Mantis": [
+  "https://misp-galaxy.org/threat-actor/",
+  "https://secureresearch.com/threat-actors/roaming-mantis.html",
+  "https://mallory.ai/actors/019ab986-dc42-7099-9f5e-8436d17970d9"
+ ],
+ "8220 Mining Group": [
+  "https://www.trendmicro.com/en_us/research/24/f/water-sigbin-xmrig.html",
+  "https://www.fortinet.com/de/resources/articles/8220-gangs-miner-botnet",
+  "https://unit42.paloaltonetworks.com/atoms/returnedlibra/"
+ ],
+ "TA575": [
+  "https://www.proofpoint.com/us/blog/threat-insight/ta575-uses-squid-game-lures-distribute-dridex-malware",
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/ta575",
+  "https://secureresearch.com/threat-actors/ta575.html"
+ ],
+ "TA551": [
+  "https://attack.mitre.org/groups/G0127/",
+  "https://outpost24.com/blog/threat-actor-profile-shathak/",
+  "https://www.securityscientist.net/blog/12-questions-and-answers-about-ta551-shathak/",
+  "https://cloud.google.com/blog/topics/threat-intelligence/melting-unc2198-icedid-to-ransomware-operations/",
+  "https://mallory.ai/actors/019d020f-cc67-7a32-8603-b8b10bfbeafc",
+  "https://mallory.ai/stories/01a001a3-5494-7ef2-bcc4-e4f1f091df20"
+ ],
+ "DEV-0324": [
+  "https://www.microsoft.com/en-us/security/blog/2023/09/12/malware-distributor-storm-0324-facilitates-ransomware-access/",
+  "https://secureresearch.com/threat-actors/storm-0324.html",
+  "https://learn.microsoft.com/en-us/windows/security/threat-protection/intelligence/exploits-malware"
+ ],
+ "Gold Melody": [
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/gold_melody",
+  "https://www.sophos.com/en-us/research/gold-melody-profile-of-an-initial-access-broker",
+  "https://secureresearch.com/threat-actors/prophet-spider.html"
+ ],
+ "Gold Lagoon": [
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/gold_lagoon",
+  "https://www.crowdstrike.com/en-us/adversaries/mallard-spider/",
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/mallard_spider"
+ ],
+ "OldGremlin": [
+  "https://www.group-ib.com/blog/oldgremlin-comeback/",
+  "https://misp-galaxy.org/threat-actor/",
+  "https://www.rewterz.com/rewterz-news/rewterz-threat-alert-new-ransomware-actor-oldgremlin-hits-multiple-organizations"
+ ],
+ "Gold Mystic": [
+  "https://www.sophos.com/en-us/threat-profiles/gold-mystic",
+  "https://ransomnews.com/lockbit-5-comeback-profile-2026/",
+  "https://www.mrplanb.com/blog/lockbit-5-europe-ransomware-resurgence"
+ ],
+ "Dungeon Spider": [
+  "https://www.crowdstrike.com/blog/meet-crowdstrikes-adversary-of-the-month-for-october-dungeon-spider/",
+  "https://misp-galaxy.org/threat-actor/"
+ ],
+ "Slime34": [
+  "https://attack.mitre.org/groups/G1021/",
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/bronze_starlight",
+  "https://atlas.brandefense.io/threat-actors-database/cinnamon-tempest"
+ ],
+ "TA530": [
+  "https://www.proofpoint.com/us/threat-insight/post/phish-scales-malicious-actor-target-execs",
+  "https://www.proofpoint.com/us/threat-insight/post/abaddonpos-now-targeting-specific-pos-software",
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=TA530&n=1"
+ ],
+ "Andromeda Spider": [
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=Andromeda%20Spider&n=1",
+  "https://www.microsoft.com/en-us/corporate-responsibility/topics/cybersecurity/disrupting-cyberthreats-since-2008/",
+  "https://mallory.ai/malware/019aba99-65e3-7f1a-8a3a-ee685bcb3565"
+ ],
+ "Gold Flamingo": [
+  "https://www.sophos.com/en-us/threat-profiles/gold-flamingo",
+  "https://view.secureworks.com/top-5-scariest-extortion-groups-of-2022"
+ ],
+ "Gold Mansard": [
+  "https://www.sophos.com/en-us/threat-profiles/gold-mansard",
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/gold_mansard",
+  "https://misp-galaxy.org/threat-actor/"
+ ],
+ "Pinchy Spider": [
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/pinchy_spider",
+  "https://misp-galaxy.org/threat-actor/"
+ ],
+ "TA544": [
+  "https://www.proofpoint.com/us/threat-insight/post/threat-actor-profile-ta544-targets-geographies-italy-japan-range-malware",
+  "https://www.proofpoint.com/us/blog/threat-insight/out-sandbox-wikiloader-digs-sophisticated-evasion",
+  "https://www.proofpoint.com/us/blog/security-briefs/ta544-targets-italian-organizations-ursnif-malware"
+ ],
+ "TA569": [
+  "https://www.proofpoint.com/us/blog/threat-insight/sayonara-socgholish-operation-endgame-disrupts-major-cybercrime-operation",
+  "https://malpedia.caad.fkie.fraunhofer.de/details/js.fakeupdates",
+  "https://www.bleepingcomputer.com/news/security/law-enforcement-nukes-socgholish-malware-from-nearly-15-000-sites/"
+ ],
+ "HelloKitty Gang": [
+  "https://www.ransomware.live/group/hellokitty",
+  "https://theravenfile.com/2025/04/10/hellokitty-resurfaced/",
+  "https://rewterz.com/threat-advisory/hellokitty-ransomware-reemerges-with-multiple-platform-attacks-active-iocs"
+ ],
+ "FIN8": [
+  "https://www.quorumcyber.com/threat-actors/fin8-threat-actor-profile/",
+  "https://www.dc3.mil/Portals/100/Documents/DC3/Missions/DCISE/DCISE%20Cyber%20Threat%20Roundup/2025/march/20250310%20DCISE%20Cyber%20Threat%20Roundup.pdf",
+  "https://www.threatintelreport.com/articles/fin8-cybercrime-group/"
+ ],
+ "Cobalt Group": [
+  "https://cybertree.co.uk/",
+  "https://malpedia.caad.fkie.fraunhofer.de/details/js.magecart",
+  "https://misp-galaxy.org/threat-actor/"
+ ],
+ "Gold Matador": [
+  "https://www.sophos.com/en-us/threat-profiles/gold-matador",
+  "https://view.secureworks.com/top-5-scariest-extortion-groups-of-2022"
+ ],
+ "Gold Espresso": [
+  "https://www.sophos.com/en-us/threat-profiles/gold-espresso"
+ ],
+ "Gold Lounge": [
+  "https://www.sophos.com/en-us/threat-profiles/gold-lounge"
+ ],
+ "FIN6": [
+  "https://www.bleepingcomputer.com/news/security/fin6-hackers-pose-as-job-seekers-to-backdoor-recruiters-devices/",
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/fin6",
+  "https://www.enisa.europa.eu/sites/default/files/2026-01/ENISA%20Threat%20Landscape%202025_v1.2.pdf"
+ ],
+ "Venom Spider": [
+  "https://assets.recordedfuture.com/insikt-report-pdfs/2026/cta-2026-0723.pdf",
+  "https://mallory.ai/actors/019f8f60-6bd9-7687-b40e-def6e70b69e7",
+  "https://misp-galaxy.org/threat-actor/"
+ ],
+ "Skipper Turla": [
+  "https://misp-galaxy.org/threat-actor/",
+  "https://apt.etda.or.th/cgi-bin/listgroups.cgi"
+ ],
+ "ReconHellcat": [
+  "https://www.breach-hq.com/threat-actors",
+  "https://storage.ghost.io/c/ea/a0/eaa014ba-c39c-4d9a-a133-41045822028c/content/files/gx/en/issues/cybersecurity/cyber-threat-intelligence/cyber-year-in-retrospect/yir-cyber-threats-report-download.pdf"
+ ],
+ "TA482": [
+  "https://www.proofpoint.com/us/blog/threat-insight/above-fold-and-your-inbox-tracing-state-aligned-activity-targeting-journalists",
+  "https://secureresearch.com/threat-actors/ta482.html"
+ ],
+ "Jackpot Panda": [
+  "https://www.crowdstrike.com/en-us/adversaries/jackpot-panda/",
+  "https://www.securitystudies.info/cyber/actors/jackpot-panda/?news=apac",
+  "https://blog.bushidotoken.net/2024/02/lessons-from-isoon-leaks.html"
+ ],
+ "UNC3973": [
+  "https://secureresearch.com/threat-actors/unc3973.html",
+  "https://www.securitystudies.info/cyber/actors/unc3973/"
+ ],
+ "Lurk": [
+  "https://www.kaspersky.com/about/press-releases/lurk-story",
+  "https://www.theregister.com/security/2016/07/11/lurk-trojan-takedown-also-took-out-angler-exploit-kit/1335021"
+ ],
+ "Union Spider": [
+  "https://misp-galaxy.org/threat-actor/",
+  "https://secureresearch.com/threat-actors/union-spider.html",
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/union_spider"
+ ],
+ "Prince of Persia": [
+  "https://www.kelacyber.com/blog/irans-apts-and-the-us-enterprise-in-2026-prince-of-persia-infy/",
+  "https://intel.threadlinqs.com/threat/TL-2026-4199",
+  "https://mallory.ai/actors/019b31b1-43f6-7668-871c-3f11b43514f1"
+ ],
+ "DEV-0504": [
+  "https://www.microsoft.com/en-us/security/blog/2022/06/13/the-many-lives-of-blackcat-ransomware/",
+  "https://secureresearch.com/threat-actors/velvet-tempest.html",
+  "https://mallory.ai/actors/019ab986-dc59-7b74-a92c-52dcb4b8a364"
+ ],
+ "Greenspot": [
+  "https://mallory.ai/actors/019d02a2-6450-74de-8328-e0f24b5715cb",
+  "https://mallory.ai/actors/019aba62-879a-7515-bb99-b295c3afbd4b",
+  "https://www.cfr.org/articles/taiwans-offensive-cyber-capabilities-and-ramifications-taiwan-china-conflict"
+ ],
+ "Infraud Organization": [
+  "https://www.justice.gov/usao-nv/pr/thirty-six-defendants-indicted-alleged-roles-transnational-criminal-organization",
+  "https://www.bleepingcomputer.com/news/security/admin-of-carding-portal-behind-568m-in-losses-pleads-guilty/"
+ ],
+ "GreyEnergy": [
+  "https://web-assets.esetstatic.com/wls/2018/10/ESET_GreyEnergy.pdf",
+  "https://www.eset.com/us/about/newsroom/press-releases/greyenergy-group-targeting-critical-infrastructure-possibly-in-preparation-for-damaging-attacks-1/",
+  "https://www.welivesecurity.com/2022/03/21/sandworm-tale-disruption-told-anew/"
+ ],
+ "Safe": [
+  "https://documents.trendmicro.com/assets/wp/wp-safe-a-targeted-threat.pdf",
+  "https://www.trendmicro.com/vinfo/us/security/news/cyber-attacks/safe-campaign-compromises-over-12-000-unique-ips"
+ ],
+ "APT-K-47": [
+  "https://www.kaspersky.co.in/about/press-releases/mysterious-elephant",
+  "https://www.sentinelone.com/labs/one-target-china-india-espionage-converge-on-pakistani-law-enforcement/",
+  "https://mallory.ai/actors/019abad0-6827-7f23-b106-4f976bf2f561"
+ ],
+ "UNC3016": [
+  "https://services.google.com/fh/files/misc/m-trends-report-2022-en.pdf",
+  "https://www.exclusive-networks.com/it/wp-content/uploads/sites/20/2022/03/IT_Mandiant_MTrends_2022.pdf"
+ ],
+ "TeamSpy Crew": [
+  "https://nki.gov.hu/wp-content/uploads/2013/03/teamspy.pdf",
+  "https://www.securityweek.com/teamspy-decade-long-cyber-espionage-operation-targeting-eastern-europe/",
+  "https://secureresearch.com/threat-actors/teamspy-crew.html"
+ ],
+ "UNC2891": [
+  "https://cloud.google.com/blog/topics/threat-intelligence/unc2891-overview",
+  "https://www.malwarebytes.com/blog/news/2022/03/a-new-rootkit-comes-to-an-atm-near-you"
+ ],
+ "UNC2414": [
+  "https://cloud.google.com/blog/topics/threat-intelligence/melting-unc2198-icedid-to-ransomware-operations",
+  "https://mallory.ai/actors/019d0246-be73-71e8-86c6-9ca213454a40"
+ ],
+ "UNC3890": [
+  "https://cloud.google.com/blog/topics/threat-intelligence/suspected-iranian-actor-targeting-israeli-shipping",
+  "https://www.securityweek.com/iranian-group-targeting-israeli-shipping-and-other-key-sectors"
+ ],
+ "Pulsar Kitten": [
+  "https://www.crowdstrike.com/en-us/adversaries/pulsar-kitten/",
+  "https://mallory.ai/actors/019b310c-ca0e-7e1d-a8c0-463b50252ba9"
+ ],
+ "Sleepy Lynx": [
+  "https://www.crowdstrike.com/en-us/adversaries/sleepy-lynx/"
+ ],
+ "The Dark Overlord": [
+  "https://www.vice.com/en/article/fbi-investigating-security-researcher-for-links-to-dark-overlord-hacking-gang/",
+  "https://www.crowdstrike.com/en-us/blog/double-trouble-ransomware-data-leak-extortion-part-1/"
+ ],
+ "MosaicRegressor": [
+  "https://securelist.com/mosaicregressor/98849/",
+  "https://apt.securelist.com/apt/mosaicregressor"
+ ],
+ "APT21": [
+  "https://www.securitystudies.info/cyber/actors/apt21/",
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/apt21",
+  "https://atlas.brandefense.io/threat-actors-database/apt21",
+  "https://misp-galaxy.org/threat-actor/#apt21",
+  "https://apt.etda.or.th/cgi-bin/listgroups.cgi"
+ ],
+ "Sowbug": [
+  "https://attack.mitre.org/groups/G0054/",
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/sowbug"
+ ],
+ "Lucky Cat": [
+  "https://darkatlas.io/blog/inside-apt35-irans-state-sponsored-cyber-espionage",
+  "https://brandefense.io/knowledge-hub/apt-groups/apt35-charming-kitten/",
+  "https://misp-galaxy.org/threat-actor/"
+ ],
+ "Holiday Spider": [
+  "https://www.crowdstrike.com/en-us/adversaries/holiday-spider/",
+  "https://www.ckers.co.za/"
+ ],
+ "Boulder Bear": [
+  "https://www.securitystudies.info/cyber/actors/boulder-bear/",
+  "https://huggingface.co/datasets/TomTheAnalyst/ETDA-Threat-Actors"
+ ],
+ "Nitro": [
+  "https://unit42.paloaltonetworks.com/new-indicators-compromise-apt-group-nitro-uncovered/",
+  "https://secureresearch.com/threat-actors/nitro.html",
+  "https://atlas.brandefense.io/threat-actors-database/nitro-covert-grove"
+ ],
+ "HenBox": [
+  "https://www.cfr.org/cyber-operations/henbox",
+  "https://unit42.paloaltonetworks.com/unit42-henbox-chickens-come-home-to-roost/",
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/henbox"
+ ],
+ "Shadow Network": [
+  "https://secureresearch.com/threat-actors/shadow-network.html",
+  "https://www.cfr.org/cyber-operations/shadow-network",
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=Shadow%20Network"
+ ],
+ "Groundbait": [
+  "https://secureresearch.com/threat-actors/groundbait.html",
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/groundbait"
+ ],
+ "DragonOK": [
+  "https://attack.mitre.org/groups/G0017/",
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/dragonok"
+ ],
+ "Icefog": [
+  "https://securelist.com/the-icefog-apt-hits-us-targets-with-java-backdoor/58209/",
+  "https://securityaffairs.com/86826/apt/icefog-apt-group-return.html",
+  "https://speakerdeck.com/ashley920/into-the-fog-the-return-of-icefog-apt"
+ ],
+ "Hurricaine Panda": [
+  "https://www.crowdstrike.com/en-us/adversaries/hurricane-panda/",
+  "https://apps.dtic.mil/sti/pdfs/AD1090355.pdf",
+  "https://www.crowdstrike.com/blog/cyber-deterrence-in-action-a-story-of-one-long-hurricane-panda-campaign/",
+  "https://www.crowdstrike.com/blog/crowdstrike-discovers-use-64-bit-zero-day-privilege-escalation-exploit-cve-2014-4113-hurricane-panda/",
+  "https://apt.etda.or.th/cgi-bin/listgroups.cgi"
+ ],
+ "Red Dev 32": [
+  "https://www.pwc.at/de/dienstleistungen/Cyber/2022-year-in-retrospect-report.pdf",
+  "https://www.pwc.com/jp/ja/knowledge/thoughtleadership/2023/assets/pdf/cyber-year-in-retrospect.pdf"
+ ],
+ "EvilPost": [
+  "https://ict.org.il/ict-cyber-desk-report-chinese-hacker-groups/",
+  "https://ict.org.il/UserFiles/Chinese%20Hacker%20Groups.pdf"
+ ],
+ "Bronze Spiral": [
+  "https://secureresearch.com/threat-actors/bronze-spiral.html",
+  "https://www.securitystudies.info/cyber/actors/bronze-spiral/"
+ ],
+ "UAC-0168": [
+  "https://csirt.csi.cip.gov.ua/en/posts/cert-ua-6940",
+  "https://socprime.com/blog/magicspell-malware-detection-uac-0168-hackers-launch-a-targeted-attack-using-the-subject-of-ukraines-nato-membership-as-a-phishing-lure/"
+ ],
+ "Gangnam Industrial Style": [
+  "https://www.bleepingcomputer.com/news/security/industrial-cyber-espionage-campaign-targets-hundreds-of-companies/",
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=Gangnam+Industrial+Style"
+ ],
+ "TA408": [
+  "https://www.proofpoint.com/us/blog/threat-insight/triple-threat-north-korea-aligned-ta406-scams-spies-and-steals",
+  "https://cyllex.io/encyclopedia/apt/kimsuky/"
+ ],
+ "Honeybee": [
+  "https://attack.mitre.org/groups/G0072/",
+  "https://attack.mitre.org/campaigns/C0006/",
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/honeybee"
+ ],
+ "Sima": [
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/sima",
+  "https://foreignpolicy.com/2016/08/09/spear-phishing-in-tehran/",
+  "https://secureresearch.com/threat-actors/sima.html"
+ ],
+ "Morpho": [
+  "https://securelist.com/wild-neutron-economic-espionage-threat-actor-returns-with-new-tricks/71275/",
+  "https://www.kaspersky.com/about/press-releases/wild-neutron-mysterious-cyber-espionage-actor-returns-with-new-tricks-and-victims"
+ ],
+ "Jiin": [
+  "https://pdfcoffee.com/thales-whoswho-cyberattack-pappdf-pdf-free.html",
+  "https://www.breach-hq.com/threat-actors"
+ ],
+ "Copy-Paste": [
+  "https://www.cyber.gov.au/alert/copy-paste-compromises",
+  "https://secureresearch.com/threat-actors/copy-paste.html"
+ ],
+ "Chernovite": [
+  "https://secureresearch.com/threat-actors/chernovite.html",
+  "https://mallory.ai/actors/019ab986-dc45-7ecf-bc49-ac5d0e9f6035"
+ ],
+ "Group5": [
+  "https://attack.mitre.org/groups/G0043/",
+  "https://misp-galaxy.org/mitre-intrusion-set/relations/7331c66a-5601-4d3f-acf6-ad9e3035eb40/"
+ ],
+ "GozNym": [
+  "https://www.justice.gov/archives/opa/pr/goznym-cyber-criminal-network-operating-out-europe-targeting-american-entities-dismantled",
+  "https://www.securityweek.com/authorities-takedown-goznym-cybercrime-group-stole-estimated-100-million/"
+ ],
+ "Sapphire Mushroom/Blue Mushroom": [
+  "https://www.cfr.org/articles/taiwans-offensive-cyber-capabilities-and-ramifications-taiwan-china-conflict",
+  "https://secureresearch.com/threat-actors/apt-c-12.html"
+ ],
+ "Electric Panda": [
+  "https://www.politico.com/news/2020/04/16/china-electric-panda-hackers-seek-us-targets-191220",
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/electric_panda",
+  "https://www.crowdstrike.com/en-us/adversaries/"
+ ],
+ "IAmTheKing": [
+  "https://www.bleepingcomputer.com/news/security/windows-task-scheduler-zero-day-exploited-by-malware/",
+  "https://secureresearch.com/threat-actors/powerpool.html",
+  "https://misp-galaxy.org/threat-actor/#powerpool"
+ ],
+ "DEV-0858": [
+  "https://www.microsoft.com/en-us/security/blog/2022/11/17/dev-0569-finds-new-ways-to-deliver-royal-ransomware-various-payloads/",
+  "https://breach-hq.com/threat-actors",
+  "https://misp-galaxy.org/threat-actor/"
+ ],
+ "DarKrypt": [
+  "https://threatactor.info/threat-actors",
+  "https://breach-hq.com/threat-actors",
+  "https://malpedia.caad.fkie.fraunhofer.de/actors"
+ ],
+ "UAC-0094": [
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/uac-0094",
+  "https://securityaffairs.com/129900/hacking/cert-ua-attacks-telegram-acc",
+  "https://misp-galaxy.org/threat-actor/#uac-0094"
+ ],
+ "Sabre Panda": [
+  "https://www.crowdstrike.com/en-us/adversaries/sabre-panda/",
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/sabre_panda",
+  "https://misp-galaxy.org/threat-actor/#sabre-panda"
+ ],
+ "Operation Parliament": [
+  "https://securelist.com/operation-parliament-who-is-doing-what/85237/",
+  "https://blog.talosintelligence.com/2018/02/targeted-attacks-in-middle-east.html",
+  "https://www.cfr.org/interactive/cyber-operations/operation-parliament"
+ ],
+ "Night Dragon": [
+  "https://attack.mitre.org/groups/G0014/",
+  "https://securingtomorrow.mcafee.com/wp-content/uploads/2011/02/McAfee_NightDragon_wp_draft_to_customersv1-1.pdf",
+  "https://apt.etda.or.th/cgi-bin/listgroups.cgi"
+ ],
+ "Gold Andrew": [
+  "https://www.sophos.com/en-us/threat-profiles/gold-andrew",
+  "https://newsletter.radensa.ru/wp-content/uploads/2024/10/secureworks-state-of-the-threat-report-2024.pdf"
+ ],
+ "Flyfox": [
+  "https://securelist.com/apt-review-of-the-year/89117/",
+  "https://apt.etda.or.th/cgi-bin/listgroups.cgi",
+  "https://misp-galaxy.org/threat-actor/"
+ ],
+ "Terbium": [
+  "https://misp-galaxy.org/threat-actor/#terbium",
+  "https://blogs.technet.microsoft.com/mmpc/2016/12/09/windows-10-protection-detection-and-response-against-recent-attacks/",
+  "https://apt.etda.or.th/cgi-bin/listgroups.cgi"
+ ],
+ "Avalanche": [
+  "https://www.europol.europa.eu/media-press/newsroom/news/%E2%80%98avalanche%E2%80%99-network-dismantled-in-international-cyber-operation",
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=Avalanche",
+  "https://www.us-cert.gov/ncas/alerts/TA16-336A"
+ ],
+ "Bad magic": [
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/redstinger",
+  "https://www.malwarebytes.com/blog/threat-intelligence/2023/05/redstinger",
+  "https://apt.etda.or.th/cgi-bin/listgroups.cgi"
+ ],
+ "UNC3711": [
+  "https://misp-galaxy.org/threat-actor/",
+  "https://breach-hq.com/threat-actors",
+  "https://attack.mitre.org/groups/"
+ ],
+ "Merchant Spider": [
+  "https://www.crowdstrike.com/en-us/adversaries/merchant-spider/",
+  "https://www.ckers.co.za/",
+  "https://www.crowdstrike.com/en-us/adversaries/"
+ ],
+ "Ghoul": [
+  "https://securelist.com/operation-ghoul-targeted-attacks-on-industrial-and-engineering-organizations/75718/",
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/operation_ghoul",
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=Operation%20Ghoul"
+ ],
+ "Pat Bear": [
+  "https://apt.etda.or.th/cgi-bin/listgroups.cgi",
+  "https://mallory.ai/actors/019dc240-3df9-76b3-9af7-e978eaac992e",
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/deadeye_jackal"
+ ],
+ "Poisonous Panda": [
+  "https://issala.org/wp-content/uploads/2019/11/CrowdStrike-ISSA-LA-20150318.pdf",
+  "https://www.crowdstrike.com/en-us/adversaries/poisonous-panda/",
+  "https://www.crowdstrike.com/en-us/adversaries/"
+ ],
+ "RevengeHotels": [
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/revengehotels",
+  "https://securelist.com/revengehotels/95229/",
+  "https://misp-galaxy.org/threat-actor/#revengehotels"
+ ],
+ "HolyWater": [
+  "https://securelist.com/holy-water-ongoing-targeted-water-holing-attack-in-asia/96311/",
+  "https://www.kaspersky.com/about/press-releases/holy-water-a-creative-water-holing-attack-discovered-in-the-wild",
+  "https://apt.etda.or.th/cgi-bin/listgroups.cgi"
+ ],
+ "Neodymium": [
+  "https://attack.mitre.org/groups/G0055/",
+  "https://blogs.technet.microsoft.com/mmpc/2016/12/14/twin-zero-day-attacks-promethium-and-neodymium-target-individuals-in-europe/",
+  "https://misp-galaxy.org/threat-actor/#neodymium"
+ ],
+ "Rose Matsil": [
+  "https://storage.ghost.io/c/ea/a0/eaa014ba-c39c-4d9a-a133-41045822028c/content/files/gx/en/issues/cybersecurity/cyber-threat-intelligence/cyber-year-in-retrospect/yir-cyber-threats-report-download.pdf",
+  "https://apt.etda.or.th/cgi-bin/listgroups.cgi",
+  "https://breach-hq.com/threat-actors"
+ ],
+ "Royal Spider": [
+  "https://www.crowdstrike.com/en-us/adversaries/royal-spider/",
+  "https://www.huntress.com/threat-library/threat-actors/royal-spider",
+  "https://www.crowdstrike.com/en-us/adversaries/",
+  "https://www.galaxywarden.com/blog/threat/chaos"
+ ],
+ "Tianwu": [
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/tianwu",
+  "https://blog.fox-it.com/2026/10/13/releasing-the-cobalt-strike-beacon-corpus/",
+  "https://www.seqrite.com/blog/operation-dragon-whistle-ung002-targets-chinese-academia-via-weaponized-institutional-lure/"
+ ],
+ "UAC-0145": [
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/sandworm",
+  "https://malpedia.caad.fkie.fraunhofer.de/actors",
+  "https://apt.etda.or.th/cgi-bin/listgroups.cgi"
+ ],
+ "UNC3347": [
+  "https://nao-sec.org/2023/08/groundpeony-crawling-with-malice.html",
+  "https://hitcon.org/2023/CMT/slide/GroundPeony_Crawling%20with%20Malice.pdf",
+  "https://misp-galaxy.org/threat-actor/"
+ ],
+ "Gallmaker": [
+  "https://www.symantec.com/blogs/threat-intelligence/gallmaker-attack-group",
+  "https://attack.mitre.org/groups/G0084/",
+  "https://misp-galaxy.org/threat-actor/#gallmaker"
+ ],
+ "UAC-0006": [
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/uac-0006",
+  "https://aachum.github.io/website/remus_analysis",
+  "https://www.zscaler.com/blogs/security-research/smokeloader-rises-ashes"
+ ],
+ "Magnetic Spider": [
+  "https://www.crowdstrike.com/en-us/adversaries/magnetic-spider/",
+  "https://misp-galaxy.org/threat-actor/#magnetic-spider",
+  "https://www.crowdstrike.com/en-us/adversaries/"
+ ],
+ "DarkVishnya": [
+  "https://www.bleepingcomputer.com/news/security/netbooks-rpis-and-bash-bunny-gear-attacking-banks-from-the-inside/",
+  "https://attack.mitre.org/groups/G0105/",
+  "https://misp-galaxy.org/threat-actor/#darkvishnya"
+ ],
+ "UAC-0086": [
+  "https://mallory.ai/actors/01a0023f-5386-734d-83fc-fb60b0e665f5",
+  "https://mallory.ai/stories/01a0016f-a8fc-7c5b-82d8-8e55cf160e01",
+  "https://apt.etda.or.th/cgi-bin/listgroups.cgi"
+ ],
+ "TG-6529": [
+  "https://breach-hq.com/threat-actors",
+  "https://misp-galaxy.org/threat-actor/",
+  "https://apt.etda.or.th/cgi-bin/listgroups.cgi"
+ ],
+ "OnionDog": [
+  "https://www.cfr.org/interactive/cyber-operations/onion-dog",
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/oniondog",
+  "http://news.softpedia.com/news/korean-energy-and-transportation-targets-attacked-by-oniondog-apt-501534.shtml"
+ ],
+ "Pale Panda": [
+  "https://www.crowdstrike.com/en-us/adversaries/pale-panda/",
+  "https://misp-galaxy.org/threat-actor/#pale-panda",
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/pale_panda"
+ ],
+ "Cron": [
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=Cron",
+  "https://thehackernews.com/2017/05/cron-mobile-banking-malware.html"
+ ],
+ "Wuqiong Cave": [
+  "https://www.threatstop.com/blog/mooove-away-from-mooo.com-dynamic-dns",
+  "https://dciber.org/apt-c-59-wuqiongdong-organizou-o-ataque-em-2021-para-coletar-segredos-da-china-e-vietna/",
+  "https://apt.etda.or.th/cgi-bin/listgroups.cgi"
+ ],
+ "UAC-0088": [
+  "https://cert.gov.ua/article/3808",
+  "https://securityaffairs.com/129417/malware/doublezero-wiper-hit-ukraine.html",
+  "https://socprime.com/blog/doublezero-destructive-malware-used-in-cyber-attacks-at-ukrainian-companies-cert-ua-alert/"
+ ],
+ "NineBlog": [
+  "https://www.digitalnewsasia.com/sites/default/files/files_upload/FireEye%20SEA%202H%202015%20Report.pdf",
+  "https://apt.etda.or.th/cgi-bin/listgroups.cgi",
+  "https://misp-galaxy.org/threat-actor/"
+ ],
+ "Hurricane Panda": [
+  "https://www.crowdstrike.com/blog/cyber-deterrence-in-action-a-story-of-one-long-hurricane-panda-campaign/",
+  "https://www.crowdstrike.com/blog/crowdstrike-discovers-use-64-bit-zero-day-privilege-escalation-exploit-cve-2014-4113-hurricane-panda/",
+  "https://apt.etda.or.th/cgi-bin/listgroups.cgi"
+ ],
+ "Unit8200": [
+  "https://securelist.com/blog/research/70504/the-mystery-of-duqu-2-0-a-sophisticated-cyberespionage-actor-returns/",
+  "https://www.cfr.org/interactive/cyber-operations/duqu",
+  "https://malpedia.caad.fkie.fraunhofer.de/actors"
+ ],
+ "BabyElephant": [
+  "https://rewterz.com/rewterz-news/rewterz-threat-alert-babyelephant-apt-targeting-bangladesh-navy-active-iocs",
+  "https://rewterz.com/rewterz-news/rewterz-threat-alert-babyelephant-apt-targeting-pakistani-defense-manufacturers",
+  "https://apt.etda.or.th/cgi-bin/listgroups.cgi"
+ ],
+ "sky-CNC": [
+  "https://otx.alienvault.com/pulse/61122fc7903f67d5ccfac828",
+  "https://blog.tdohacker.org/2021/08/202189-2021813.html",
+  "https://apt.etda.or.th/cgi-bin/listgroups.cgi"
+ ],
+ "Luoxk": [
+  "https://www.systemtek.co.uk/2018/07/luoxk-malware-exploiting-cve-2018-2893/",
+  "https://misp-galaxy.org/threat-actor/#luoxk"
+ ],
+ "TA425": [
+  "https://www.stamus-networks.com/stamus-labs/detection-update-2025-09-23",
+  "https://www.proofpoint.com/sites/default/files/misc/pfpt-covid-research_v2.pdf",
+  "https://apt.etda.or.th/cgi-bin/listgroups.cgi"
+ ],
+ "Hammer Panda": [
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/apt21",
+  "https://misp-galaxy.org/threat-actor/#apt21",
+  "https://apt.etda.or.th/cgi-bin/listgroups.cgi"
+ ],
+ "MoustachedBouncer": [
+  "https://www.welivesecurity.com/2021/12/09/moustachedbouncer-cyberespionage-campaigns-against-belarusian-diplomatic-entities/",
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/moustachedbouncer",
+  "https://apt.etda.or.th/cgi-bin/listgroups.cgi"
+ ],
+ "Hacking Team": [
+  "https://www.welivesecurity.com/2018/03/09/new-traces-hacking-team-wild/",
+  "https://en.wikipedia.org/wiki/Hacking_Team",
+  "https://misp-galaxy.org/threat-actor/#hacking-team"
+ ],
+ "Gold Encore": [
+  "https://www.sophos.com/en-us/threat-profiles/gold-encore",
+  "https://www.sophos.com/en-us/blog/2026-sophos-active-adversary-report",
+  "https://misp-galaxy.org/threat-actor/"
+ ],
+ "APT.3102": [
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/apt.3102",
+  "http://researchcenter.paloaltonetworks.com/2015/09/chinese-actors-use-3102-malware-in-attacks-on-us-government-and-eu-media/"
+ ],
+ "White Mjolnir": [
+  "https://www.crowdstrike.com/en-us/adversaries/white-mjolnir/",
+  "https://apt.etda.or.th/cgi-bin/listgroups.cgi",
+  "https://breach-hq.com/threat-actors"
+ ],
+ "LockBit": [
+  "https://www.galaxywarden.com/blog/threat/lockbit",
+  "https://atlas.brandefense.io/ransomware-intelligence/groups/lockbit",
+  "https://www.fbi.gov/news/speeches/fbi-cyber-deputy-assistant-director-brett-leathermans-remarks-at-press-conference-announcing-the-disruption-of-the-lockbit-ransomware-group",
+  "https://www.csoonline.com/article/4070290/lockbit-dragonforce-and-qilin-form-a-cartel-to-dictate-ransomware-market-conditions.html",
+  "https://www.dragos.com/blog/dragos-industrial-ransomware-analysis-q2-2026",
+  "https://www.darkreading.com/cybersecurity-operations/global-law-enforcement-disrupts-lockbit-ransomware-gang"
+ ],
+ "Qilin": [
+  "https://www.galaxywarden.com/blog/threat/qilin",
+  "https://atlas.brandefense.io/ransomware-intelligence/groups/qilin",
+  "https://www.dragos.com/blog/dragos-industrial-ransomware-analysis-q3-2026",
+  "https://www.csoonline.com/article/4070290/lockbit-dragonforce-and-qilin-form-a-cartel-to-dictate-ransomware-market-conditions.html",
+  "https://blackpointcyber.com/wp-content/uploads/2026/07/qilin-q326.pdf"
+ ],
+ "Akira": [
+  "https://www.galaxywarden.com/blog/threat/akira",
+  "https://atlas.brandefense.io/ransomware-intelligence/groups/akira",
+  "https://www.dragos.com/blog/dragos-industrial-ransomware-analysis-q3-2026",
+  "https://www.dragos.com/blog/dragos-industrial-ransomware-analysis-q2-2026",
+  "https://ransomnews.com/ransomtracker/group/akira/",
+  "https://ransomwareedp.github.io/Mapping/groups/akira.html",
+  "https://blackpointcyber.com/wp-content/uploads/2024/09/Akira-Ransomware-Threat-Profile_Adversary-Pursuit-Group-Blackpoint-Cyber_2024Q3.pdf"
+ ],
+ "Play": [
+  "https://www.galaxywarden.com/blog/threat/play",
+  "https://atlas.brandefense.io/ransomware-intelligence/groups/play",
+  "https://ransomnews.com/ransomtracker/group/play/",
+  "https://www.dragos.com/blog/dragos-industrial-ransomware-analysis-q2-2026",
+  "https://www.crowdstrike.com/en-us/adversaries/recess-spider/",
+  "https://www.ransomware.live/group/play"
+ ],
+ "The Gentlemen": [
+  "https://www.galaxywarden.com/blog/threat/gentlemen",
+  "https://www.dragos.com/blog/dragos-industrial-ransomware-analysis-q3-2026",
+  "https://ransomnews.com/ransomtracker/group/the-gentlemen/",
+  "https://secnews.co.uk/2026/10/gentlemen-ransomware-claims-deloitte-kfc-moneygram-leak-site/"
+ ],
+ "Inc Ransom": [
+  "https://www.galaxywarden.com/blog/threat/incransom",
+  "https://hunt.io/threat-actors/inc-ransom",
+  "https://www.dragos.com/blog/dragos-industrial-ransomware-analysis-q3-2026",
+  "https://www.dragos.com/blog/dragos-industrial-ransomware-analysis-q2-2026"
+ ],
+ "RansomHub": [
+  "https://www.galaxywarden.com/blog/threat/ransomhub",
+  "https://www.trendaisecurity.com/en-us/resources-insights/deep-research/ransomware-spotlight-ransomhub",
+  "https://ransomnews.com/ransomtracker/group/ransomhub/",
+  "https://atlas.brandefense.io/ransomware-intelligence/groups/ransomhub"
+ ],
+ "ALPHV": [
+  "https://www.galaxywarden.com/blog/threat/alphv",
+  "https://z7solutions.com/z7-cyber/alphv-blackcat/",
+  "https://ransomnews.com/ransomtracker/group/alphv/",
+  "https://atlas.brandefense.io/ransomware-intelligence/groups/alphv",
+  "https://www.sophos.com/en-us/blog/law-enforcement-takes-action-against-alphv-blackcat-ransomware",
+  "https://ransomwareedp.github.io/Mapping/groups/alphv.html",
+  "https://hunt.io/threat-actors/blackcat-alphv"
+ ],
+ "DragonForce": [
+  "https://www.galaxywarden.com/blog/threat/dragonforce",
+  "https://atlas.brandefense.io/ransomware-intelligence/groups/dragonforce",
+  "https://www.dragos.com/blog/dragos-industrial-ransomware-analysis-q2-2026",
+  "https://www.trendaisecurity.com/en-us/resources-insights/deep-research/ransomware-spotlight-ransomhub"
+ ],
+ "SafePay": [
+  "https://www.galaxywarden.com/blog/threat/safepay",
+  "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-293a",
+  "https://atlas.brandefense.io/ransomware-intelligence/groups/safepay",
+  "https://ransomnews.com/ransomtracker/group/safepay/"
+ ],
+ "Black Basta": [
+  "https://www.galaxywarden.com/blog/threat/blackbasta",
+  "https://atlas.brandefense.io/ransomware-intelligence/groups/blackbasta",
+  "https://ransomnews.com/ransomtracker/group/blackbasta/",
+  "https://cyllex.io/encyclopedia/apt/black-basta/"
+ ],
+ "Medusa": [
+  "https://www.galaxywarden.com/blog/threat/medusa",
+  "https://www.ic3.gov/CSA/2026/260818.pdf",
+  "https://atlas.brandefense.io/ransomware-intelligence/groups/medusa",
+  "https://ransomnews.com/ransomtracker/group/medusa/"
+ ],
+ "BianLian": [
+  "https://www.galaxywarden.com/blog/threat/bianlian",
+  "https://atlas.brandefense.io/ransomware-intelligence/groups/bianlian",
+  "https://ransomnews.com/ransomtracker/group/bianlian/"
+ ],
+ "Everest": [
+  "https://www.galaxywarden.com/blog/threat/everest",
+  "https://atlas.brandefense.io/ransomware-intelligence/groups/everest",
+  "https://ransomnews.com/ransomtracker/group/everest/"
+ ],
+ "8BASE": [
+  "https://www.galaxywarden.com/blog/threat/8base",
+  "https://brandefense.io/knowledge-hub/ransomware-groups/8base/",
+  "https://ransomnews.com/ransomtracker/group/8base/",
+  "https://atlas.brandefense.io/ransomware-intelligence/groups/8base"
+ ],
+ "Lynx": [
+  "https://www.galaxywarden.com/blog/threat/lynx",
+  "https://atlas.brandefense.io/ransomware-intelligence/groups/lynx",
+  "https://www.dragos.com/blog/dragos-industrial-ransomware-analysis-q3-2026",
+  "https://ransomnews.com/ransomtracker/group/lynx/"
+ ],
+ "NightSpire": [
+  "https://www.galaxywarden.com/blog/threat/nightspire",
+  "https://atlas.brandefense.io/ransomware-intelligence/groups/nightspire",
+  "https://www.dragos.com/blog/dragos-industrial-ransomware-analysis-q2-2026",
+  "https://ransomnews.com/ransomtracker/group/nightspire/"
+ ],
+ "Conti": [
+  "https://www.galaxywarden.com/blog/threat/conti",
+  "https://atlas.brandefense.io/ransomware-intelligence/groups/conti",
+  "https://ransomnews.com/ransomtracker/group/conti/",
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/unc2053",
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/wizard_spider",
+  "https://attack.mitre.org/groups/G0102/"
+ ],
+ "Rhysida": [
+  "https://www.galaxywarden.com/blog/threat/rhysida",
+  "https://atlas.brandefense.io/ransomware-intelligence/groups/rhysida",
+  "https://ransomnews.com/ransomtracker/group/rhysida/"
+ ],
+ "Cactus": [
+  "https://www.galaxywarden.com/blog/threat/cactus",
+  "https://atlas.brandefense.io/ransomware-intelligence/groups/cactus",
+  "https://ransomnews.com/ransomtracker/group/cactus/"
+ ],
+ "RansomHouse": [
+  "https://www.galaxywarden.com/blog/threat/ransomhouse",
+  "https://atlas.brandefense.io/ransomware-intelligence/groups/ransomhouse",
+  "https://ransomnews.com/ransomtracker/group/ransomhouse/"
+ ],
+ "Royal": [
+  "https://www.galaxywarden.com/blog/threat/royal",
+  "https://atlas.brandefense.io/ransomware-intelligence/groups/royal",
+  "https://ransomnews.com/ransomtracker/group/royal/",
+  "https://www.securityweek.com/blacksuit-ransomware-group-transitioning-to-chaos-amid-leak-site-seizure/"
+ ],
+ "Fog": [
+  "https://www.galaxywarden.com/blog/threat/fog",
+  "https://atlas.brandefense.io/ransomware-intelligence/groups/fog",
+  "https://ransomnews.com/ransomtracker/group/fog/"
+ ],
+ "Vice Society": [
+  "https://www.galaxywarden.com/blog/threat/vicesociety",
+  "https://atlas.brandefense.io/ransomware-intelligence/groups/vicesociety",
+  "https://ransomnews.com/ransomtracker/group/vicesociety/"
+ ],
+ "KryBit": [
+  "https://www.galaxywarden.com/blog/threat/krybit",
+  "https://atlas.brandefense.io/ransomware-intelligence/groups/krybit",
+  "https://www.dragos.com/blog/dragos-industrial-ransomware-analysis-q2-2026",
+  "https://ransomnews.com/ransomtracker/group/krybit/"
+ ],
+ "BlackSuit": [
+  "https://www.galaxywarden.com/blog/threat/blacksuit",
+  "https://www.securityweek.com/blacksuit-ransomware-group-transitioning-to-chaos-amid-leak-site-seizure/",
+  "https://atlas.brandefense.io/ransomware-intelligence/groups/blacksuit",
+  "https://ransomnews.com/ransomtracker/group/blacksuit/",
+  "https://www.microsoft.com/en-us/security/blog/2022/11/17/dev-0569-finds-new-ways-to-deliver-royal-ransomware-various-payloads/",
+  "https://onchainattack.org/software/OAK-S28/",
+  "https://attack.mitre.org/groups/G0119/"
+ ],
+ "Handala": [
+  "https://www.galaxywarden.com/blog/threat/handala",
+  "https://atlas.brandefense.io/ransomware-intelligence/groups/handala",
+  "https://ransomnews.com/ransomtracker/group/handala/"
+ ],
+ "ShinyHunters": [
+  "https://www.galaxywarden.com/blog/threat/shinyhunters",
+  "https://atlas.brandefense.io/ransomware-intelligence/groups/shinyhunters",
+  "https://ransomnews.com/ransomtracker/group/shinyhunters/"
+ ],
+ "Interlock": [
+  "https://www.galaxywarden.com/blog/threat/interlock",
+  "https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-203a",
+  "https://atlas.brandefense.io/ransomware-intelligence/groups/interlock",
+  "https://ransomnews.com/ransomtracker/group/interlock/"
+ ],
+ "BlackByte": [
+  "https://www.galaxywarden.com/blog/threat/blackbyte",
+  "https://atlas.brandefense.io/ransomware-intelligence/groups/blackbyte",
+  "https://ransomnews.com/ransomtracker/group/blackbyte/"
+ ],
+ "Anubis": [
+  "https://www.galaxywarden.com/blog/threat/anubis",
+  "https://atlas.brandefense.io/ransomware-intelligence/groups/anubis",
+  "https://ransomnews.com/ransomtracker/group/anubis/"
+ ],
+ "NoEscape": [
+  "https://www.galaxywarden.com/blog/threat/noescape",
+  "https://atlas.brandefense.io/ransomware-intelligence/groups/noescape",
+  "https://ransomnews.com/ransomtracker/group/noescape/"
+ ],
+ "Brain Cipher": [
+  "https://www.galaxywarden.com/blog/threat/braincipher",
+  "https://atlas.brandefense.io/ransomware-intelligence/groups/brain-cipher",
+  "https://ransomnews.com/ransomtracker/group/brain-cipher/"
+ ],
+ "DeadLock": [
+  "https://www.galaxywarden.com/blog/threat/deadlock",
+  "https://www.microsoft.com/en-us/security/blog/2026/08/10/deadlock-ransomware-breaking-down-a-rust-based-encryptor-with-decentralized-recovery-infrastructure",
+  "https://atlas.brandefense.io/ransomware-intelligence/groups/deadlock",
+  "https://www.dragos.com/blog/dragos-industrial-ransomware-analysis-q2-2026"
+ ],
+ "Chaos": [
+  "https://www.galaxywarden.com/blog/threat/chaos",
+  "https://atlas.brandefense.io/ransomware-intelligence/groups/chaos",
+  "https://www.dragos.com/blog/dragos-industrial-ransomware-analysis-q2-2026",
+  "https://ransomnews.com/ransomtracker/group/chaos/",
+  "https://www.crowdstrike.com/en-us/adversaries/royal-spider/",
+  "https://www.huntress.com/threat-library/threat-actors/royal-spider",
+  "https://www.crowdstrike.com/en-us/adversaries/"
+ ],
+ "Exotic Lily": [
+  "https://atlas.brandefense.io/threat-actors-database/exotic-lily",
+  "https://www.intrinsec.com/wp-content/uploads/2025/10/TLP-CLEAR-31072025-ShadowSyndicate-infrastructure-illumination-EN.pdf",
+  "https://mallory.ai/malware/019abad0-53f6-7d6d-bf3c-0f51612247f3"
+ ],
+ "Hunters International": [
+  "https://www.galaxywarden.com/blog/threat/hunters",
+  "https://www.securityweek.com/hunters-international-shuts-down-offers-free-decryptors-as-it-morphs-into-world-leaks/",
+  "https://atlas.brandefense.io/ransomware-intelligence/groups/hunters-international"
+ ],
+ "Storm-2460": [
+  "https://www.microsoft.com/en-us/security/blog/2025/04/08/exploitation-of-clfs-zero-day-leads-to-ransomware-activity/",
+  "https://www.microsoft.com/en-us/security/blog/2025/08/18/dissecting-pipemagic-inside-the-architecture-of-a-modular-backdoor-framework/",
+  "https://atlas.brandefense.io/threat-actors-database/storm-2460"
+ ],
+ "M3Rx": [
+  "https://atlas.brandefense.io/ransomware-intelligence/groups/m3rx",
+  "https://ransomnews.com/ransomtracker/group/m3rx/",
+  "https://www.dragos.com/blog/dragos-industrial-ransomware-analysis-q2-2026",
+  "https://www.galaxywarden.com/blog/threat/m3rx"
+ ],
+ "Bavacai": [
+  "https://ransomnews.com/ransomtracker/group/bavacai/",
+  "https://www.dragos.com/blog/dragos-industrial-ransomware-analysis-q2-2026"
+ ],
+ "Icarus": [
+  "https://atlas.brandefense.io/ransomware-intelligence/groups/icarus",
+  "https://ransomnews.com/ransomtracker/group/icarus/",
+  "https://www.galaxywarden.com/blog/threat/icarus"
+ ],
+ "3AM": [
+  "https://atlas.brandefense.io/ransomware-intelligence/groups/3am",
+  "https://ransomnews.com/ransomtracker/group/3am/",
+  "https://www.dragos.com/blog/dragos-industrial-ransomware-analysis-q2-2026",
+  "https://secureresearch.com/threat-actors/3am.html",
+  "https://ransomwarewire.com/articles/3am-ransomware-group-profile/",
+  "https://www.ransomware.live/group/3am",
+  "https://www.galaxywarden.com/blog/threat/threeam"
+ ],
+ "Payload": [
+  "https://atlas.brandefense.io/ransomware-intelligence/groups/payload",
+  "https://ransomnews.com/ransomtracker/group/payload/",
+  "https://www.galaxywarden.com/blog/threat/payload"
+ ],
+ "0APT": [
+  "https://atlas.brandefense.io/ransomware-intelligence/groups/0apt",
+  "https://atlas.brandefense.io/ransomware-intelligence/groups/krybit",
+  "https://ransomnews.com/ransomtracker/group/0apt/"
+ ],
+ "Aurora": [
+  "https://atlas.brandefense.io/ransomware-intelligence/groups/aurora",
+  "https://ransomnews.com/ransomtracker/group/aurora/",
+  "https://www.dragos.com/blog/dragos-industrial-ransomware-analysis-q2-2026",
+  "https://www.galaxywarden.com/blog/threat/aurora"
+ ],
+ "TG-8288": [
+  "https://zenodo.org/records/16869733/files/Threat_Actor_Collection.csv",
+  "https://attack.mitre.org/groups/"
+ ],
+ "Hive0109": [
+  "https://www.ibm.com/downloads/cas/ADLMYLAZ",
+  "https://www.justice.gov/archives/opa/pr/us-department-justice-disrupts-hive-ransomware-variant",
+  "https://atlas.brandefense.io/ransomware-intelligence/groups/hive"
+ ],
+ "APT3": [
+  "https://attack.mitre.org/groups/G0022/",
+  "https://brandefense.io/wp-content/uploads/2026/01/brandefense.io-apt3-boron-a-pioneering-china-aligned-cyber-espionage-g",
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/apt3"
+ ],
+ "Red Dev 26": [
+  "https://virusbulletin.com/conference/vb2022/abstracts/not-safe-windows-nsfw-china-based-threat-lot-say/",
+  "https://virusbulletin.com/uploads/pdf/conference/vb2022/slides/VB2022-Not-Safe-for-Windows-NSFW.pdf"
+ ],
+ "Eloquent Panda": [
+  "https://www.crowdstrike.com/en-us/adversaries/eloquent-panda/",
+  "https://misp-galaxy.org/threat-actor/"
+ ],
+ "Tempting Cedar Spyware": [
+  "https://blog.avast.com/avast-tracks-down-tempting-cedar-spyware",
+  "https://atlas.brandefense.io/threat-actors-database/tempting-cedar-spyware"
+ ],
+ "DangerousSavanna": [
+  "https://blog.checkpoint.com/2022/09/06/in-the-mighty-savana-check-point-research-reveals-a-2-year-campaign-targeting-large-financial-institutions-in-french-speaking-africa/",
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/dangeroussavanna"
+ ],
+ "BugDrop": [
+  "https://cyberscoop.com/spies-used-malware-eavesdrop-ukrainian-businesses-media-researchers-say/",
+  "https://www.cfr.org/cyber-operations/operation-bugdrop/"
+ ],
+ "UAC-0133": [
+  "https://socprime.com/blog/uac-0133-sandworm-attack-detection-russia-linked-hackers-aim-to-cripple-the-information-and-communication-systems-of-20-crit",
+  "https://mallory.ai/actors/019d020f-cc40-72ab-b10a-157854be2082",
+  "https://cip.gov.ua/en/news/khakeri-masovo-atakuyut-rozrobnikiv-ta-postachalnikiv-rishen-asutp-shob-distatisya-do-kritichno-vazhlivikh-ukrayinskikh-pid"
+ ],
+ "Careto": [
+  "https://zenodo.org/records/16869733/files/Threat_Actor_Collection.csv",
+  "https://securelist.com/operation-snake-everyone-loves-venom/66814/"
+ ],
+ "PlexingEagle": [
+  "https://securelist.com/top-10-unattributed-apt-mysteries/107676/",
+  "https://www.epicturla.com/recommended-material"
+ ],
+ "TRITON Group": [
+  "https://attack.mitre.org/groups/G0088/",
+  "https://www.fireeye.com/blog/threat-research/2018/10/triton-attribution-russian-government-owned-lab-most-likely-built-tools.html"
+ ],
+ "RedJuliett": [
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/redjuliett",
+  "https://brandefense.io/odin-research/what-is/flax-typhoon/",
+  "https://www.justice.gov/opa/pr/justice-department-and-fbi-seize-vulnerability-scanning-and-spear-phishing-tools-operated",
+  "https://attack.mitre.org/groups/G0135/"
+ ],
+ "UAC-0104": [
+  "https://cert.gov.ua/article/40135",
+  "https://www.bleepingcomputer.com/news/security/ukraine-warns-of-chemical-attack-phishing-pushing-stealer-malware/"
+ ],
+ "Poison Needles": [
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/operation_poison_needles",
+  "https://threatactor.info/threat-actors"
+ ],
+ "UAC-0063": [
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/uac-0063",
+  "https://businessinsights.bitdefender.com/uac-0063-cyber-espionage-operation-expanding-from-central-asia"
+ ],
+ "Gibberish Panda": [
+  "https://www.crowdstrike.com/en-us/adversaries/gibberish-panda/",
+  "https://misp-galaxy.org/threat-actor/"
+ ],
+ "IntrudingDivisor": [
+  "https://www.microsoft.com/en-us/security/blog/2022/09/08/microsoft-investigates-iranian-attacks-against-the-albanian-government/",
+  "https://socradar.io/blog/diplomatic-crisis-cyber-attack-from-iran-to-albania/",
+  "https://radar.certfa.com/en/insights/actor/7b80e2a2/"
+ ],
+ "Union Panda": [
+  "https://misp-galaxy.org/threat-actor/",
+  "https://www.securitystudies.info/cyber/actors/union-panda/"
+ ],
+ "TG-0919": [
+  "https://zenodo.org/records/16869733/files/Threat_Actor_Collection.csv",
+  "https://attack.mitre.org/groups/"
+ ],
+ "UNC3819": [
+  "https://cloud.google.com/blog/topics/threat-intelligence/zero-days-exploited-2022/"
+ ],
+ "KyivWarrior": [
+  "https://raw.githubusercontent.com/bushidouk/breach-report-collection/main/README.md",
+  "https://www.dragos.com/blog/deconstructing-a-cybersecurity-event/",
+  "https://cyberscoop.com/dragos-cyberattack-ransomware/"
+ ],
+ "Slime29": [
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/slime29",
+  "https://www.castellumlabs.com/wp-content/uploads/2026/08/Mustang-Panda-Advisory-Report-by-Castellum-Labs.pdf"
+ ],
+ "Big Panda": [
+  "https://misp-galaxy.org/threat-actor/",
+  "https://huggingface.co/datasets/TomTheAnalyst/ETDA-Threat-Actors"
+ ],
+ "Titan Rain": [
+  "https://www.cfr.org/cyber-operations/titan-rain",
+  "https://en.wikipedia.org/wiki/Titan_Rain"
+ ],
+ "White Tur": [
+  "https://securelist.com/top-10-unattributed-apt-mysteries/107676/",
+  "https://www.pwc.com/gx/en/issues/cybersecurity/cyber-threat-intelligence/threat-actor-of-in-tur-est.html"
+ ],
+ "UNC3905": [
+  "https://services.google.com/fh/files/misc/m_trends_2023_report.pdf"
+ ],
+ "UNC3784": [
+  "https://www.misp-galaxy.org/tidal-groups/",
+  "https://cloud.google.com/blog/topics/threat-intelligence/zero-days-exploited-2022/"
+ ],
+ "UNC3762": [
+  "https://services.google.com/fh/files/misc/m_trends_2023_report.pdf",
+  "https://vertex.link/files/docs/bootcamp/Module%2019%20-%20Introduction%20to%20Threat%20Intelligence%20in%20Synapse%20-%20Exercises%20Answer%20Key.pdf"
+ ],
+ "UAC-0100": [
+  "https://misp-galaxy.org/threat-actor/",
+  "https://www.levelblue.com/blogs/spiderlabs-blog/attacks-against-government-entities-defense-sector-and-human-targets",
+  "https://secureresearch.com/threat-actors/xaknet.html",
+  "https://atlas.brandefense.io/threat-actors-database/xaknet"
+ ],
+ "DEV-0861": [
+  "https://www.microsoft.com/security/blog/2022/09/08/microsoft-investigates-iranian-attacks-against-the-albanian-government",
+  "https://radar.certfa.com/en/insights/actor/7b80e2a2/"
+ ],
+ "UNC2975": [
+  "https://cloud.google.com/blog/topics/threat-intelligence/detecting-disrupting-malvertising-backdoors"
+ ],
+ "TG-1314": [
+  "https://attack.mitre.org/groups/G0028/",
+  "https://www.sophos.com/en-us/blog/living-off-the-land"
+ ],
+ "Bookworm": [
+  "https://unit42.paloaltonetworks.com/bookworm-trojan-a-model-of-modular-architecture/",
+  "https://unit42.paloaltonetworks.com/attack-campaign-on-the-government-of-thailand-delivers-bookworm-trojan/",
+  "https://aviatrix.ai/threat-research-center/stately-taurus-2022-bookworm-attribution-southeast-asia-apt/"
+ ],
+ "Maze": [
+  "https://www.bleepingcomputer.com/news/security/maze-ransomware-shuts-down-operations-denies-creating-cartel/",
+  "https://techcrunch.com/2020/11/02/maze-ransomware-group-shutting-down/",
+  "https://www.galaxywarden.com/blog/threat/maze"
+ ],
+ "UAC-0026": [
+  "https://mallory.ai/actors/019e60c0-6a3b-7005-93cc-178c2dd09e27",
+  "https://www.sentinelone.com/labs/chinese-threat-actor-scarab-targeting-ukraine/",
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=Scarab"
+ ],
+ "Frankenstein": [
+  "https://attack.mitre.org/groups/G0101/",
+  "https://attack.mitre.org/campaigns/C0001/"
+ ],
+ "Red Signature": [
+  "https://www.trendmicro.com/en_us/research/18/h/supply-chain-attack-operation-red-signature-targets-south-korean-organizations.html",
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/operation_red_signature"
+ ],
+ "UAC-0050": [
+  "https://mallory.ai/actors/019ab986-dc53-7a16-adde-9f5df628be2a",
+  "https://www.intrinsec.com/wp-content/uploads/2025/10/TLP-CLEAR-From-espionage-to-PsyOps-Tracking-operations-and-infrastructure-of-",
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/uac-0050"
+ ],
+ "Disneyland Team": [
+  "https://krebsonsecurity.com/2022/11/disneyland-malware-team-its-a-puny-world-after-all/",
+  "https://www.beyondidentity.com/resource/hacker-tracker-december-2022"
+ ],
+ "UNC2546": [
+  "https://cloud.google.com/blog/topics/threat-intelligence/accellion-fta-exploited-for-data-theft-and-extortion/",
+  "http://web.archive.org/web/20210527145358/https:/threatpost.com/accellion-zero-day-attacks-clop-ransomware-fin11/164150/"
+ ],
+ "Test Panda": [
+  "https://misp-galaxy.org/threat-actor/",
+  "https://www.securitystudies.info/cyber/actors/test-panda/"
+ ],
+ "Book of Eli": [
+  "https://www.welivesecurity.com/2016/09/22/libya-malware-analysis/",
+  "https://blog.eset.ie/2016/09/22/malware-in-libya-book-of-eli-african-targeted-attacks/"
+ ],
+ "Saaiwc Group": [
+  "https://www.group-ib.com/blog/dark-pink-apt/",
+  "https://www.group-ib.com/blog/dark-pink-episode-2/",
+  "https://mallory.ai/actors/019b13de-aa32-7918-ba10-a0f6d3db3743"
+ ],
+ "Dextorous Spider": [
+  "https://misp-galaxy.org/threat-actor/",
+  "https://www.securitystudies.info/cyber/actors/dextorous-spider/"
+ ],
+ "Attor": [
+  "https://www.eset.com/ca/about/newsroom/press-releases/eset-researchers-discover-attor-a-spy-platform-with-gsm-fingerprinting/",
+  "https://malpedia.caad.fkie.fraunhofer.de/details/win.attor"
+ ],
+ "Yellow Dev 32": [
+  "https://www.pwc.com/jp/ja/knowledge/thoughtleadership/2023/assets/pdf/cyber-year-in-retrospect.pdf",
+  "https://www.pwc.at/de/dienstleistungen/Cyber/2022-year-in-retrospect-report.pdf"
+ ],
+ "Predator Panda": [
+  "https://www.crowdstrike.com/en-us/adversaries/predator-panda/",
+  "https://misp-galaxy.org/threat-actor/"
+ ],
+ "UNC2682": [
+  "https://cloud.google.com/blog/topics/threat-intelligence/zero-day-exploits-in-sonicwall-email-security-lead-to-compromise",
+  "https://mallory.ai/actors/019c6dd6-fc87-702e-ab7c-ea13b432ae0b"
+ ],
+ "UAC-0140": [
+  "https://therecord.media/ukrainian-railway-state-agencies-allegedly-targeted-by-dolphincape-malware",
+  "https://socprime.com/blog/dolphincape-malware-detection-phishing-campaign-against-ukrainian-railway-transport-organization-of-ukraine-ukrzaliznytsia"
+ ],
+ "Impersonating Panda": [
+  "https://www.crowdstrike.com/en-us/adversaries/impersonating-panda/"
+ ],
+ "Snowglobe": [
+  "https://securelist.com/blog/research/69114/animals-in-the-apt-farm/",
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/snowglobe",
+  "https://www.cfr.org/interactive/cyber-operations/snowglobe"
+ ],
+ "Nocturnal Spider": [
+  "https://www.crowdstrike.com/en-us/adversaries/nocturnal-spider/",
+  "https://any.run/malware-trends/arkei/"
+ ],
+ "UNC2465": [
+  "https://secureresearch.com/threat-actors/unc2465.html",
+  "https://studylib.net/doc/28728783/m-trends-2026-en",
+  "https://mallory.ai/actors/019ab986-dc53-7a9b-bccc-55dcea54ec1b"
+ ],
+ "DEV-0365": [
+  "https://techcommunity.microsoft.com/blog/microsoftthreatprotectionblog/monthly-news---december-2023/3943236",
+  "https://www.microsoft.com/en-us/security/blog/2022/05/09/ransomware-as-a-service-understanding-the-cybercrime-gig-economy-and-how-to-protect-yourself/",
+  "https://www.microsoft.com/en-us/security/blog/2021/09/15/analyzing-attacks-that-exploit-the-mshtml-cve-2021-40444-vulnerability/"
+ ],
+ "leetMX": [
+  "https://www.clearskysec.com/leetmx/",
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=leetMX&n=1"
+ ],
+ "UNC2903": [
+  "https://cloud.google.com/blog/topics/threat-intelligence/cloud-metadata-abuse-unc2903?hl=en",
+  "https://mallory.ai/actors/019c6dd6-fc84-7918-aae8-57c1cb35018a"
+ ],
+ "Brain Spider": [
+  "https://www.crowdstrike.com/en-us/adversaries/brain-spider/",
+  "https://www.ckers.co.za/",
+  "https://www.scribd.com/document/980821453/2025-CrowdStrike-European-Threat-Landscape-Report",
+  "https://www.galaxywarden.com/blog/threat/dispossessor",
+  "https://www.ransomware.live/group/dispossessor"
+ ],
+ "UAC-0097": [
+  "https://cert.gov.ua/article/39606",
+  "https://cip.gov.ua/services/cm/api/attachment/download?id=68772",
+  "https://www.counterterrorismgroup.com/post/russian-based-ransomware-and-phishing-attacks"
+ ],
+ "Outrider Tiger": [
+  "https://www.crowdstrike.com/en-us/adversaries/outrider-tiger/",
+  "https://securityonline.info/sloppylemmings-espionage-campaign-targets-south-asia/",
+  "https://www.politico.com/newsletters/weekly-cybersecurity/2026/03/02/the-cyber-war-in-iran-00806706"
+ ],
+ "APT-C-33": [
+  "https://misp-galaxy.org/360net/",
+  "https://www.misp-project.org/galaxy.html"
+ ],
+ "Mana Team": [
+  "https://misp-galaxy.org/threat-actor/",
+  "https://www.securitystudies.info/cyber/actors/?scope=both&page=7"
+ ],
+ "Vapor Panda": [
+  "https://www.crowdstrike.com/en-us/adversaries/vapor-panda/",
+  "https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/",
+  "https://brandefense.io/knowledge-hub/apt-groups/vapor-panda/"
+ ],
+ "ParkingBear": [
+  "https://securelist.com/apt-review-of-the-year/89117/",
+  "https://apt.etda.or.th/cgi-bin/listgroups.cgi"
+ ],
+ "Mahdi": [
+  "https://en.wikipedia.org/wiki/Mahdi_(malware)",
+  "https://www.wired.com/2012/07/mahdi/"
+ ],
+ "DEV-0506": [
+  "https://www.securitystudies.info/cyber/actors/storm-0506/",
+  "https://secureresearch.com/threat-actors/storm-0506.html",
+  "https://mallory.ai/actors/019bf599-ac49-7007-a4a6-3948a8f13ca9"
+ ],
+ "APT1": [
+  "https://nsarchive.gwu.edu/media/21484/ocr",
+  "https://threatpost.com/comment-crew-expos-new-level-china-attack-attribution-021913/77538/",
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?u=b99367ed-e483-40a3-98d0-8d3a2102a4ab"
+ ],
+ "UAC-0096": [
+  "https://socprime.com/blog/remote-utilities-exploitation-new-phishing-campaign-by-the-uac-0096-group-targeting-ukrainian-organizations/",
+  "https://hybrid-analysis.blogspot.com/2026/07/suspected-russian-threat-actor.html",
+  "https://www.cyfirma.com/news/weekly-intelligence-report-03-mar-2023/"
+ ],
+ "APT-C-39": [
+  "https://blog.360totalsecurity.com/en/the-cia-hacking-group-apt-c-39-conducts-cyber-espionage-operation-on-chinas-critical-industries-for-11-years/",
+  "https://www.bleepingcomputer.com/news/security/chinese-security-firm-says-cia-hackers-attacked-china-since-2008/",
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=Subgroup:%20Longhorn,%20The%20Lamberts"
+ ],
+ "APT-Q-28": [
+  "https://www.qianxin.com/news/detail?news_id=2511",
+  "https://ti.qianxin.com/blog/articles/the-electronic-party-of-borderless-hackers/"
+ ],
+ "Pusikurac": [
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=Pusikurac&n=1",
+  "http://apt.etda.or.th/img/Threat_Group_Cards_v2.0.pdf"
+ ],
+ "DarkUniverse": [
+  "https://securelist.com/darkuniverse-the-mysterious-apt-framework-27/94897/",
+  "https://apt.securelist.com/apt/darkuniverse"
+ ],
+ "Streetskip": [
+  "https://www.crowdstrike.com/en-us/adversaries/compass-spider/",
+  "https://www.ckers.co.za/"
+ ],
+ "Fishing Elephant": [
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/fishing_elephant",
+  "https://secureresearch.com/threat-actors/fishing-elephant.html",
+  "https://mallory.ai/actors/019ab986-dc58-7b86-9c9b-37fa0f7a2617",
+  "https://www.crowdstrike.com/en-us/adversaries/outrider-tiger/",
+  "https://securityonline.info/sloppylemmings-espionage-campaign-targets-south-asia/",
+  "https://www.politico.com/newsletters/weekly-cybersecurity/2026/03/02/the-cyber-war-in-iran-00806706"
+ ],
+ "Carderbee": [
+  "https://www.security.com/threat-intelligence/carderbee-software-supply-chain-certificate-abuse",
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=Carderbee",
+  "https://www.securityweek.com/new-carderbee-apt-targeted-chinese-security-software-in-supply-chain-attack/"
+ ],
+ "Mimic Spider": [
+  "https://www.crowdstrike.com/en-us/adversaries/mimic-spider/",
+  "https://mallory.ai/malware/019ae026-c7b3-74f8-8014-dd671061a86d",
+  "https://www.morphisec.com/blog/elenor-corp-mimic-ransomware-variant/"
+ ],
+ "White Dev 75": [
+  "https://www.pwc.no/no/publikasjoner/cyber-threats-2021.pdf",
+  "https://storage.ghost.io/c/ea/a0/eaa014ba-c39c-4d9a-a133-41045822028c/content/files/gx/en/issues/cybersecurity/cyber-threat-intelligence/cyber-year-in-retrospect/yir-cyber-threats-report-download.pdf"
+ ],
+ "Shady RAT": [
+  "https://graphics8.nytimes.com/packages/pdf/technology/mcafee_shadyrat_report.pdf",
+  "https://en.wikipedia.org/wiki/Operation_Shady_RAT",
+  "https://www.cfr.org/cyber-operations/shady-rat/"
+ ],
+ "Sands Casino": [
+  "https://www.cfr.org/cyber-operations/compromise-of-the-sands-casino",
+  "https://www.congress.gov/crs-product/IF11406",
+  "https://www.nextgov.com/cybersecurity/2014/12/software-vulnerability-network-intrusion-cyber/143547/"
+ ],
+ "Foxy Panda": [
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/foxy_panda",
+  "https://secureresearch.com/threat-actors/foxy-panda.html"
+ ],
+ "CardinalLizard": [
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/cardinallizard",
+  "https://secureresearch.com/threat-actors/cardinallizard.html"
+ ],
+ "White Dev 51": [
+  "https://www.pwc.co.uk/cyber-security/pdf/pwc-cyber-threats-2020-a-year-in-retrospect.pdf",
+  "https://www.studocu.com/in/document/pec-university-of-technology/btech-in-computer-science-and-engineering/pwc-cyber-threats-2020-a-year-in-retrospect/17080933"
+ ],
+ "Yingmob": [
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=Yingmob&n=1",
+  "https://threatpost.com/chinese-ad-firm-raking-in-300k-a-month-through-adfraud-android-malware/119030/",
+  "https://atlas.brandefense.io/threat-actors-database/yingmob"
+ ],
+ "Singing Spider": [
+  "https://huggingface.co/datasets/TomTheAnalyst/ETDA-Threat-Actors/viewer/default/train?p=1",
+  "https://misp-galaxy.org/threat-actor/"
+ ],
+ "Wirelurker": [
+  "https://unit42.paloaltonetworks.com/wirelurker-new-era-os-x-ios-malware/",
+  "https://en.wikipedia.org/wiki/Wirelurker"
+ ],
+ "Riddle Spider": [
+  "https://www.crowdstrike.com/en-us/adversaries/riddle-spider/",
+  "https://www.crowdstrike.com/en-us/blog/how-ransomware-adversaries-reacted-to-the-darkside-pipeline-attack/",
+  "https://www.bleepingcomputer.com/news/security/avaddon-ransomware-shuts-down-and-releases-decryption-keys/"
+ ],
+ "Octane Panda": [
+  "https://www.crowdstrike.com/en-us/adversaries/octane-panda/",
+  "https://www.ckers.co.za/",
+  "https://www.deepwatch.com/labs/customer-advisory-threat-actors-actively-exploiting-manageengine-vulnerability-cve-2022-47966/"
+ ],
+ "False Hunter": [
+  "https://www.eset.com/us/business/services/apt-reports/",
+  "https://web-assets.esetstatic.com/wls/en/papers/threat-reports/eset-apt-activity-report-q4-2024-q1-2025.pdf"
+ ],
+ "Popping Eagle": [
+  "https://unit42.paloaltonetworks.com/popping-eagle-malware/",
+  "https://www.paloaltonetworks.com/cyberpedia/what-is-advanced-persistent-threat-apt"
+ ],
+ "Shattered Panda": [
+  "https://www.crowdstrike.com/en-us/adversaries/shattered-panda/",
+  "https://www.ckers.co.za/"
+ ],
+ "LadyBoyle": [
+  "https://www.securitystudies.info/cyber/actors/dizzy-panda/",
+  "https://misp-galaxy.org/threat-actor/"
+ ],
+ "DarkOxide": [
+  "https://www.crowdstrike.com/en-us/blog/darkoxide-technical-analysis/",
+  "https://ics-media.kasperskycontenthub.com/uploads/2026/07/1783512455-kaspersky-ics-cert-apt-attacks-on-industrial-companies-in-h2-2021-en-2.pdf"
+ ],
+ "The Big Bang": [
+  "https://research.checkpoint.com/2018/apt-attack-middle-east-big-bang/",
+  "https://secureresearch.com/threat-actors/the-big-bang.html",
+  "https://atlas.brandefense.io/threat-actors-database/the-big-bang"
+ ],
+ "GhostNet": [
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/ghostnet",
+  "https://en.wikipedia.org/wiki/GhostNet"
+ ],
+ "Murenshark": [
+  "https://nsfocusglobal.com/investigation-report-on-new-apt-organization-murenshark-torpedoes-fired-to-turkish-navy-1/",
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/murenshark",
+  "https://secureresearch.com/threat-actors/murenshark.html"
+ ],
+ "UAC-0102": [
+  "https://csirt.csi.cip.gov.ua/en/posts/uac-0102-cyber-attacks",
+  "https://cip.gov.ua/en/news/cert-ua-poperedzhaye-pro-fishingovi-ataki-z-metoyu-vikradennya-poshtovikh-akauntiv-ukr-net",
+  "https://brandefense.io/blog/uac-0102-apt-group/"
+ ],
+ "UNC3512": [
+  "https://services.google.com/fh/files/misc/gcat-threat-horizons-aug2023.pdf",
+  "https://services.google.com/fh/files/misc/m-trends-2025-en.pdf"
+ ],
+ "Petrovite": [
+  "https://www.dragos.com/threat/petrovite",
+  "https://industrialcyber.co/threats-attacks/dragos-detects-three-new-threat-activity-groups-with-interest-in-targeting-ics-ot-environments-in-2021/",
+  "https://www.dragos.com/threat-groups?hsLang=en"
+ ],
+ "White Dev 89": [
+  "https://www.pwc.no/no/publikasjoner/cyber-threats-2021.pdf",
+  "https://www.splunk.com/en_us/blog/security/windows-security-sddl-guide-access-control.html"
+ ],
+ "Static Spider": [
+  "https://www.crowdstrike.com/en-us/adversaries/static-spider/",
+  "https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-earns-perfect-score-in-se-labs-ransomware-evaluation/"
+ ],
+ "Tidal Spider": [
+  "https://www.crowdstrike.com/en-us/adversaries/tidal-spider/",
+  "https://www.crowdstrike.com/en-us/adversaries/narwhal-spider/",
+  "https://malpedia.caad.fkie.fraunhofer.de/details/win.cutwail"
+ ],
+ "DEV-0228": [
+  "https://www.crowdstrike.com/en-us/adversaries/imperial-kitten/",
+  "https://learn.microsoft.com/en-us/unified-secops/microsoft-threat-actor-naming",
+  "https://radar.certfa.com/en/insights/actor/a1187447/",
+  "https://www.crowdstrike.com/en-us/blog/imperial-kitten-deploys-novel-malware-families/",
+  "https://attack.mitre.org/groups/G0091/"
+ ],
+ "APT2": [
+  "https://attack.mitre.org/groups/G0024/",
+  "https://www.crowdstrike.com/en-us/adversaries/putter-panda/",
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/putter_panda",
+  "https://en.wikipedia.org/wiki/PLA_Unit_61486"
+ ],
+ "Sand Eagle": [
+  "https://securelist.com/coruna-framework-updated-operation-triangulation-exploit/119228/",
+  "https://attack.mitre.org/campaigns/C0054/",
+  "https://risky.biz/risky-biz-news-ukrainian-hackers/",
+  "https://www.ctfiot.com/119630.html"
+ ],
+ "UNC2717": [
+  "https://cloud.google.com/blog/topics/threat-intelligence/suspected-apt-actors-leverage-bypass-techniques-pulse-secure-zero-day/",
+  "https://cloud.google.com/blog/topics/threat-intelligence/updates-on-chinese-apt-compromising-pulse-secure-vpn-devices/",
+  "https://mallory.ai/actors/019ab986-dc53-7316-b8f3-248e2f3ae43d"
+ ],
+ "RedEcho": [
+  "https://www.recordedfuture.com/research/redecho-targeting-indian-power-sector",
+  "https://www.recordedfuture.com/research/continued-targeting-of-indian-power-grid-assets",
+  "https://attack.mitre.org/groups/G1042/",
+  "https://www.sekoia.com/blog/neighbors-being-neighborly-a-glimpse-into-the-india-china-cyber-espionage-landscape"
+ ],
+ "TA555": [
+  "https://www.proofpoint.com/us/threat-insight/post/new-modular-downloaders-fingerprint-systems-part-2-advisorsbot",
+  "https://secureresearch.com/threat-actors/ta555.html",
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=TA555"
+ ],
+ "Chimera": [
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=Chimera",
+  "https://secureresearch.com/threat-actors/chimera.html",
+  "https://atlas.brandefense.io/threat-actors-database/chimera",
+  "https://www.crowdstrike.com/en-us/adversaries/temper-panda/",
+  "https://secureresearch.com/threat-actors/admin-338.html",
+  "https://mallory.ai/actors/019ab986-dc53-785b-b156-0d0845f1b5f3",
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=Temper%20Panda%2C%20admin%40338"
+ ],
+ "Calypso": [
+  "https://mallory.ai/actors/019ab986-dc57-776e-b9b6-381297114f1a",
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=Calypso",
+  "https://atlas.brandefense.io/threat-actors-database/calypso",
+  "https://secureresearch.com/threat-actors/calypso.html"
+ ],
+ "DEV-0796": [
+  "https://secureresearch.com/threat-actors/phlox-tempest.html",
+  "https://atlas.brandefense.io/threat-actors-database/dev-0796",
+  "https://learn.microsoft.com/en-us/defender-xdr/microsoft-threat-actor-naming"
+ ],
+ "Gold Dupont": [
+  "https://secureresearch.com/threat-actors/gold-dupont.html",
+  "https://atlas.brandefense.io/threat-actors-database/gold-dupont",
+  "https://ransomwarewire.com/articles/ransomexx-enterprise-ransomware-group-profile-2026/",
+  "https://www.galaxywarden.com/blog/threat/ransomexx"
+ ],
+ "Scarlet Mimic": [
+  "https://unit42.paloaltonetworks.com/scarlet-mimic-years-long-espionage-targets-minority-activists/",
+  "https://secureresearch.com/threat-actors/scarlet-mimic.html",
+  "https://atlas.brandefense.io/threat-actors-database/scarlet-mimic"
+ ],
+ "Opera1er": [
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=Opera1er",
+  "https://www.group-ib.com/blog/money-mules/",
+  "https://atlas.brandefense.io/threat-actors-database/opera1er"
+ ],
+ "Lunar Spider": [
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=Lunar%20Spider",
+  "https://secureresearch.com/threat-actors/lunar-spider.html",
+  "https://atlas.brandefense.io/threat-actors-database/lunar-spider"
+ ],
+ "Rampant Kitten": [
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=Rampant%20Kitten",
+  "https://atlas.brandefense.io/threat-actors-database/rampant-kitten"
+ ],
+ "Gold Waterfall": [
+  "https://secureresearch.com/threat-actors/gold-waterfall.html",
+  "https://atlas.brandefense.io/threat-actors-database/gold-waterfall",
+  "https://ransomwareedp.github.io/Mapping/groups/darkside.html",
+  "https://any.run/malware-trends/darkside/"
+ ],
+ "FlowingFrog": [
+  "https://www.welivesecurity.com/2022/04/27/lookback-ta410-umbrella-cyberespionage-ttps-activity/",
+  "https://www.eset.com/us/business/services/apt-reports/",
+  "https://mallory.ai/actors/019ab986-dc50-7e53-9ae7-37fcac78987a"
+ ],
+ "Gold Phantom": [
+  "https://pages.secureworks.com/rs/725-SMC-563/images/Threat%20Intelligence%20Executive%20Report%20-%20Volume%202021,%20Number%201.pdf",
+  "https://heimdalsecurity.com/blog/egregor-ransomware/",
+  "https://atlas.brandefense.io/threat-actors-database/gold-phantom"
+ ],
+ "RedAlpha": [
+  "https://secureresearch.com/threat-actors/redalpha.html",
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=RedAlpha",
+  "https://atlas.brandefense.io/threat-actors-database/redalpha"
+ ],
+ "Boson Spider": [
+  "https://secureresearch.com/threat-actors/boson-spider.html",
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=Boson%20Spider",
+  "https://atlas.brandefense.io/threat-actors-database/boson-spider"
+ ],
+ "Rancor Group": [
+  "https://secureresearch.com/threat-actors/rancor.html",
+  "https://atlas.brandefense.io/threat-actors-database/rancor",
+  "https://www.securitystudies.info/cyber/actors/rancor/?news=world"
+ ],
+ "TarnishedGauntlet": [
+  "https://mallory.ai/actors/019d02a2-6467-7123-8409-83c7cab3fcb6",
+  "https://learn.microsoft.com/en-us/defender-xdr/microsoft-threat-actor-naming",
+  "https://breach-hq.com/threat-actors"
+ ],
+ "Asylum Ambuscade": [
+  "https://blog.talosintelligence.com/highlighting-ta866-asylum-ambuscade/",
+  "https://www.proofpoint.com/us/blog/threat-insight/operation-endgame-quakes-rhadamanthys",
+  "https://secureresearch.com/threat-actors/ta866.html",
+  "https://atlas.brandefense.io/threat-actors-database/asylum-ambuscade"
+ ],
+ "Yanbian Gang": [
+  "https://secureresearch.com/threat-actors/yanbian-gang.html",
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=Yanbian%20Gang",
+  "https://mallory.ai/malware/019aba99-65ec-7511-b447-23b33b119ba5"
+ ],
+ "Shark Spider": [
+  "https://secureresearch.com/threat-actors/shark-spider.html",
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=Shark%20Spider",
+  "https://atlas.brandefense.io/threat-actors-database/shark-spider"
+ ],
+ "DarkHotel": [
+  "https://hunt.io/threat-actors/darkhotel",
+  "https://atlas.brandefense.io/threat-actors-database/darkhotel",
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=DarkHotel",
+  "https://brandefense.io/blog/darkhotel-apt-group/"
+ ],
+ "Bronze Butler": [
+  "https://bragg.substack.com/p/daily-drop-1170",
+  "https://cyllex.io/encyclopedia/apt/tick/",
+  "https://atlas.brandefense.io/threat-actors-database/bronze-butler",
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=Bronze%20Butler%2C%20Tick%2C%20RedBaldNight%2C%20Stalker%20Panda"
+ ],
+ "APT5": [
+  "https://cyllex.io/encyclopedia/apt/apt5/",
+  "https://mallory.ai/actors/019abb75-d1b9-79fc-b47c-e80e06fbaaae",
+  "https://secureresearch.com/threat-actors/apt5.html",
+  "https://atlas.brandefense.io/threat-actors-database/apt5"
+ ],
+ "Gold Blazer": [
+  "https://www.sophos.com/en-us/blog/law-enforcement-takes-action-against-alphv-blackcat-ransomware",
+  "https://ransomwareedp.github.io/Mapping/groups/alphv.html",
+  "https://hunt.io/threat-actors/blackcat-alphv"
+ ],
+ "Viking Spider": [
+  "https://secureresearch.com/threat-actors/viking-spider.html",
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=Viking%20Spider",
+  "https://atlas.brandefense.io/threat-actors-database/viking-spider"
+ ],
+ "Gold Aztec": [
+  "https://www.sophos.com/en-us/threat-profiles/cobalt-aztec",
+  "https://www.sophos.com/en-us/blog/eeny-meeny-miny-moe-how-ransomware-operators-choose-victims",
+  "https://breach-hq.com/threat-actors"
+ ],
+ "Circus Spider": [
+  "https://secureresearch.com/threat-actors/circus-spider.html",
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=Circus%20Spider",
+  "https://atlas.brandefense.io/threat-actors-database/netwalker"
+ ],
+ "Sea Turtle": [
+  "https://secureresearch.com/threat-actors/sea-turtle.html",
+  "https://mallory.ai/actors/019abb75-d1b2-73ae-b7d0-cffc1b8f6690",
+  "https://atlas.brandefense.io/threat-actors-database/sea-turtle",
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=Sea%20Turtle"
+ ],
+ "KelvinSec Team": [
+  "https://www.crowdstrike.com/en-us/adversaries/curious-jackal/",
+  "https://secureresearch.com/threat-actors/kelvinsecurity.html",
+  "https://atlas.brandefense.io/threat-actors-database/kelvinsecurity"
+ ],
+ "The Business Club": [
+  "https://secureresearch.com/threat-actors/gold-evergreen.html",
+  "https://www.sophos.com/en-us/blog/law-enforcement-takes-action-against-alphv-blackcat-ransomware"
+ ],
+ "Gold Hawthorne": [
+  "https://itbrief.com.au/story/52-of-ransomware-incidents-started-with-compromise-of-unpatched-remote-services",
+  "https://ai-techpark.com/secureworks-state-of-the-threat-report-2022/"
+ ],
+ "Sp1d3r": [
+  "https://secureresearch.com/threat-actors/sp1d3r.html",
+  "https://blog.marcfredericgomez.com/shinyhunters-scattered-spider-and-sp1d3rhunters-malware/",
+  "https://www.sekoia.com/blog/gotta-breach-em-all-the-journey-of-shinyhunters"
+ ],
+ "UNC5537": [
+  "https://mallory.ai/actors/019ab986-dc4e-715a-bad1-35d6d6c8d2eb",
+  "https://secureresearch.com/threat-actors/unc5537.html",
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=UNC5537"
+ ],
+ "Vendetta": [
+  "https://secureresearch.com/threat-actors/ta2719.html",
+  "https://atlas.brandefense.io/threat-actors-database/vendetta",
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=Vendetta%2C%20TA2719"
+ ],
+ "Hazard Spider": [
+  "https://www.crowdstrike.com/en-us/adversaries/hazard-spider/",
+  "https://brandefense.io/knowledge-hub/malware/amadey/"
+ ],
+ "Salty Spider": [
+  "https://www.justice.gov/usao-cdca/pr/sality-malware-disrupted-in-international-cyber-takedown",
+  "https://secureresearch.com/threat-actors/salty-spider.html",
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=Salty%20Spider"
+ ],
+ "Dust Storm": [
+  "https://secureresearch.com/threat-actors/dust-storm.html",
+  "https://atlas.brandefense.io/threat-actors-database/dust-storm",
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=Dust%20Storm"
+ ],
+ "Packrat": [
+  "https://citizenlab.ca/research/packrat-report/",
+  "https://secureresearch.com/threat-actors/packrat.html",
+  "https://atlas.brandefense.io/threat-actors-database/packrat"
+ ],
+ "Lotus Blossom": [
+  "https://blog.talosintelligence.com/lotus-blossom-espionage-group/",
+  "https://secureresearch.com/threat-actors/lotus-blossom.html",
+  "https://atlas.brandefense.io/threat-actors-database/lotus-blossom",
+  "https://securite360.net/the-intriguing-lotus-a-deep-dive-into-sagerunex"
+ ],
+ "XDSpy": [
+  "https://secureresearch.com/threat-actors/xdspy.html",
+  "https://mallory.ai/actors/019ab986-dc46-7336-ba98-02e0f2590a6d",
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=XDSpy",
+  "https://atlas.brandefense.io/threat-actors-database/xdspy"
+ ],
+ "EmpireMonkey": [
+  "https://secureresearch.com/threat-actors/anthropoid-spider.html",
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=EmpireMonkey%2C%20CobaltGoblin",
+  "https://atlas.brandefense.io/threat-actors-database/empiremonkey"
+ ],
+ "Golden Falcon": [
+  "https://www.orangecyberdefense.com/fileadmin/global/CyberIntelligenceBureau/Gangs_Investigations/GoldenFalcon/GoldenFalcon_Group.pdf",
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=DustSquad%2C%20Golden%20Falcon",
+  "https://atlas.brandefense.io/threat-actors-database/nomadic-octopus",
+  "https://secureresearch.com/threat-actors/nomadic-octopus.html"
+ ],
+ "FIN4": [
+  "https://secureresearch.com/threat-actors/fin4.html",
+  "https://atlas.brandefense.io/threat-actors-database/fin4",
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=FIN4%2C%20Wolf%20Spider",
+  "https://www.securityscientist.net/blog/12-questions-and-answers-about-fin4-g0085/"
+ ],
+ "Temper Panda": [
+  "https://www.crowdstrike.com/en-us/adversaries/temper-panda/",
+  "https://secureresearch.com/threat-actors/admin-338.html",
+  "https://mallory.ai/actors/019ab986-dc53-785b-b156-0d0845f1b5f3",
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=Temper%20Panda%2C%20admin%40338"
+ ],
+ "Kamacite": [
+  "https://www.dragos.com/threat/kamacite",
+  "https://atlas.brandefense.io/threat-actors-database/kamacite"
+ ],
+ "Moshen Dragon": [
+  "https://www.sentinelone.com/labs/moshen-dragons-triad-and-error-approach-abusing-security-software-to-sideload-plugx-and-shadowpad/",
+  "https://secureresearch.com/threat-actors/moshen-dragon.html",
+  "https://atlas.brandefense.io/threat-actors-database/moshen-dragon"
+ ],
+ "CopyKittens": [
+  "https://secureresearch.com/threat-actors/copykittens.html",
+  "https://mallory.ai/actors/019ab986-dc43-711f-ab57-b93a06348d8f",
+  "https://atlas.brandefense.io/threat-actors-database/copykittens",
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=CopyKittens%2C%20Slayer%20Kitten"
+ ],
+ "Roaming Tiger": [
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=Roaming%20Tiger",
+  "https://atlas.brandefense.io/threat-actors-database/roaming-tiger",
+  "https://github.com/alexander-hanel/APTnotes-md"
+ ],
+ "FIN13": [
+  "https://www.crowdstrike.com/en-us/adversaries/squab-spider/",
+  "https://attack.mitre.org/groups/G1016/",
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=FIN13",
+  "https://atlas.brandefense.io/threat-actors-database/fin13"
+ ],
+ "DEV-0215": [
+  "https://atlas.brandefense.io/threat-actors-database/dev-0215",
+  "https://atlas.brandefense.io/threat-actors-database/pearl-sleet",
+  "https://learn.microsoft.com/en-us/defender-xdr/microsoft-threat-actor-naming"
+ ],
+ "Outlaw Spider": [
+  "https://secureresearch.com/threat-actors/outlaw-spider.html",
+  "https://mallory.ai/malware/019aed06-b245-7d66-a402-3a92d0dca78e"
+ ],
+ "Flash Kitten": [
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/flash_kitten",
+  "https://attack.mitre.org/groups/G0077/",
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/leafminer"
+ ],
+ "Tiny Spider": [
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/tiny_spider",
+  "https://www.crowdstrike.com/en-us/adversaries/tiny-spider/"
+ ],
+ "MalKamak": [
+  "https://www.darkreading.com/cyberattacks-data-breaches/aerospace-firms-telcos-victim-of-stealthy-iranian-cyber-espionage-campaign",
+  "https://www.securityweek.com/iran-linked-malkamak-hackers-targeting-aerospace-telcos-shellclient-rat/",
+  "https://www.sophos.com/en-us/threat-profiles/cobalt-mirage"
+ ],
+ "Gold Lotus": [
+  "https://www.sophos.com/en-us/threat-profiles/gold-lotus",
+  "https://www.sophos.com/en-us/threat-profiles"
+ ],
+ "TA571": [
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/ta571",
+  "https://www.proofpoint.com/us/blog/threat-insight/clipboard-compromise-powershell-self-pwn",
+  "https://www.darkreading.com/remote-workforce/cut-paste-tactics-import-malware"
+ ],
+ "TsNIIKhM": [
+  "https://home.treasury.gov/news/press-releases/sm1162",
+  "https://home.treasury.gov/news/press-releases/jy0692",
+  "https://www.cisa.gov/sites/default/files/publications/AA22-083A_TTPs_of_Indicted_State-Sponsored_Russian_Cyber_Actors_Targeting_the_Energy_Sector.pdf"
+ ],
+ "Erythrite": [
+  "https://mallory.ai/actors/019abbe3-3f5e-785d-92d6-68bc76a5121d",
+  "https://www.csoonline.com/article/574545/attacks-on-industrial-infrastructure-on-the-rise-defenses-struggle-to-keep-up.html",
+  "https://hub.dragos.com/hubfs/117-Webinar-Slides/2022/2021%20ICS%20YIR%20Webinar%20-%20Dragos%202022.pdf"
+ ],
+ "Bohrium": [
+  "https://www.securityweek.com/iranian-apt-targets-aviation-software-companies-with-updated-tools/",
+  "https://mallory.ai/actors/01a02698-8ccf-7206-bc87-1c29cc52f73e",
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=Subgroup:%20TA455,%20Smoke%20Sandstorm"
+ ],
+ "Gcman": [
+  "https://attack.mitre.org/groups/G0036/",
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/gcman",
+  "https://securelist.com/apt-style-bank-robberies-increase-with-metel-gcman-and-carbanak-2-0-attacks/73638/"
+ ],
+ "BlackOasis": [
+  "https://attack.mitre.org/groups/G0063/",
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/blackoasis",
+  "https://secureresearch.com/threat-actors/blackoasis.html"
+ ],
+ "FIN1": [
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/fin1",
+  "https://www.securityweek.com/russian-hackers-using-bootkit-steal-payment-data/",
+  "https://secureresearch.com/threat-actors/fin1.html"
+ ],
+ "TaskMasters": [
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/taskmasters",
+  "https://www.securityweek.com/researchers-analyze-chinese-malware-used-against-russian-government/",
+  "https://secureresearch.com/threat-actors/taskmasters.html"
+ ],
+ "RATicate": [
+  "https://www.sophos.com/en-us/blog/raticate",
+  "https://atlas.brandefense.io/threat-actors-database/raticate",
+  "https://mallory.ai/actors/019d0233-4052-736d-a945-be765a78f671"
+ ],
+ "Antlion": [
+  "https://www.security.com/threat-intelligence/china-apt-antlion-taiwan-financial-attacks",
+  "https://www.darkreading.com/threat-intelligence/china-linked-group-attacked-taiwanese-financial-firms-for-18-months",
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/antlion"
+ ],
+ "EvilTraffic": [
+  "https://secureresearch.com/threat-actors/eviltraffic.html",
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/eviltraffic",
+  "https://securityaffairs.com/68059/cyber-crime/eviltraffic-malvertising-campaign.html"
+ ],
+ "Smoky Spider": [
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/smoky_spider",
+  "https://secureresearch.com/threat-actors/smoky-spider.html",
+  "https://www.zscaler.com/blogs/security-research/smokeloader-rises-ashes"
+ ],
+ "Dangerous Password": [
+  "https://www.crowdstrike.com/en-us/adversaries/genie-spider/",
+  "https://www.clearskysec.com/cryptocore-group/",
+  "https://mallory.ai/actors/019d020f-cc40-7f8a-8534-bb3073655103",
+  "https://mallory.ai/actors/019d53be-68b6-7d4f-a623-bd4cb09ac079"
+ ],
+ "TA800": [
+  "https://www.proofpoint.com/us/blog/threat-insight/nimzaloader-ta800s-new-initial-access-malware",
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/ta800",
+  "https://mallory.ai/actors/019ab986-dc56-7983-991f-f143ab1f493c"
+ ],
+ "Pay2Key": [
+  "https://www.clearskysec.com/wp-content/uploads/2020/12/Pay2Kitten.pdf",
+  "https://beazley.security/insights/pay2key-iranian-linked-ransomware-is-back-back-again",
+  "https://www.sophos.com/en-us/threat-profiles/cobalt-foxglove"
+ ],
+ "Flying Kitten": [
+  "https://www.crowdstrike.com/en-us/adversaries/flying-kitten/",
+  "https://www.cfr.org/cyber-operations/saffron-rose",
+  "https://attack.mitre.org/groups/G0130/",
+  "https://attack.mitre.org/groups/G0118/"
+ ],
+ "LuminousMoth": [
+  "https://attack.mitre.org/groups/G1014/",
+  "https://securelist.com/apt-luminousmoth/103332/",
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/luminousmoth",
+  "https://support.trellix.com/s/article/KB94922"
+ ],
+ "TA2541": [
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/ta2541",
+  "https://www.proofpoint.com/us/blog/threat-insight/charting-ta2541s-flight",
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=TA2541"
+ ],
+ "TA516": [
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/ta516",
+  "https://misp-galaxy.org/threat-actor/",
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=TA516"
+ ],
+ "Earth Berberoka": [
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/earth_berberoka",
+  "https://securelist.com/diceyf-deploys-gameplayerframework-in-online-casino-development-studio/107723/",
+  "https://thehackernews.com/2022/10/chinese-hackers-targeting-online.html"
+ ],
+ "ToddyCat": [
+  "https://www.kaspersky.com/about/press-releases/toddycat-an-advanced-threat-actor-targets-high-profile-entities-with-new-malware",
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/toddycat",
+  "https://usa.kaspersky.com/about/press-releases/kaspersky-uncovers-new-toddycat-apt-group-cyber-espionage-tools"
+ ],
+ "CostaRicto": [
+  "https://attack.mitre.org/campaigns/C0004/",
+  "https://attack.mitre.org/groups/G0132/",
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/costaricto"
+ ],
+ "UNC3886": [
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/unc3886",
+  "https://mallory.ai/actors/019ab986-dc57-7aa4-9a69-8525d88e73d3",
+  "https://attack.mitre.org/groups/"
+ ],
+ "Greenbug": [
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/greenbug",
+  "https://unit42.paloaltonetworks.com/unit42-oilrig-uses-ismdoor-variant-possibly-linked-greenbug-threat-group/",
+  "https://www.crowdstrike.com/en-us/adversaries/tracer-kitten/"
+ ],
+ "MoneyTaker": [
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/moneytaker",
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=MoneyTaker",
+  "https://www.bleepingcomputer.com/news/security/moneytaker-hacker-group-steals-millions-from-us-and-russian-banks/"
+ ],
+ "Gelsemium": [
+  "https://www.welivesecurity.com/en/eset-research/unveiling-wolfsbane-gelsemiums-linux-counterpart-to-gelsevirine/",
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/gelsemium",
+  "https://unit42.paloaltonetworks.com/rare-possible-gelsemium-attack-targets-se-asia/"
+ ],
+ "FIN5": [
+  "https://attack.mitre.org/groups/G0053/",
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/fin5",
+  "https://www.bugcrowd.com/glossary/fin5/"
+ ],
+ "Gold Equinox": [
+  "https://www.sophos.com/en-us/threat-profiles/gold-equinox",
+  "https://www.sophos.com/en-us/threat-profiles"
+ ],
+ "Gold Symphony": [
+  "https://www.sophos.com/en-us/threat-profiles/gold-symphony",
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/gold_symphony"
+ ],
+ "Gold Fairfax": [
+  "https://www.sophos.com/en-us/threat-profiles/gold-fairfax",
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/gold_fairfax"
+ ],
+ "Mabna Institute": [
+  "https://attack.mitre.org/groups/G0122/",
+  "https://www.proofpoint.com/us/threat-insight/post/threat-actor-profile-ta407-silent-librarian",
+  "https://radar.certfa.com/en/insights/cluster/4d3033ef/"
+ ],
+ "DarkHydrus": [
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/darkhydrus",
+  "https://unit42.paloaltonetworks.com/darkhydrus-delivers-new-trojan-that-can-use-google-drive-for-c2-communications/",
+  "https://attack.mitre.org/groups/G0079/"
+ ],
+ "Gold Rebellion": [
+  "https://www.sophos.com/en-us/threat-profiles/gold-rebellion",
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/gold_rebellion"
+ ],
+ "Zombie Spider": [
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/zombie_spider",
+  "https://www.crowdstrike.com/en-us/blog/pinchy-spider-adopts-big-game-hunting/"
+ ],
+ "TA427": [
+  "https://www.proofpoint.com/us/blog/threat-insight/social-engineering-dmarc-abuse-ta427s-art-information-gathering",
+  "https://attack.mitre.org/groups/G0094/",
+  "https://www.infosecurity-magazine.com/news/kimsuky-exploits-dmarc-web-beacons/"
+ ],
+ "Outlaw": [
+  "https://mallory.ai/actors/019c3c9f-cfb6-753c-847a-a6d312dcf069",
+  "https://mallory.ai/malware/019c2505-5fc5-7010-9a0e-b1481fe1f7ee",
+  "https://github.com/negrete-8/threat-intelligence/blob/main/reports/outlaw-shellbot-2026-05.md"
+ ],
+ "Gold Hideaway": [
+  "https://www.sophos.com/en-us/threat-profiles/gold-hideaway",
+  "https://www.sophos.com/en-us/threat-profiles"
+ ],
+ "Boss Spider": [
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/boss_spider",
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/gold_lowell"
+ ],
+ "Malteiro": [
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/malteiro",
+  "https://malpedia.caad.fkie.fraunhofer.de/details/win.mispadu"
+ ],
+ "Grep": [
+  "https://www.bleepingcomputer.com/news/security/telefonica-confirms-internal-ticketing-system-breach-after-data-leak/",
+  "https://www.bleepingcomputer.com/news/security/dell-investigates-data-breach-claims-after-hacker-leaks-employee-info/",
+  "https://cyberinsider.com/computer-giant-dell-allegedly-breached-employee-and-partners-data-leaked/"
+ ],
+ "FamousSparrow": [
+  "https://research.checkpoint.com/2026/not-all-that-glitters-is-gold-tracking-copperdragons-sparrow-framework-around-the-globe/",
+  "https://hunt.io/threat-actors/salt-typhoon",
+  "https://www.fortiguard.com/threat-actor/5557/salt-typhoon"
+ ],
+ "ShopifyGUY": [
+  "https://www.obscureiq.com/threat-actors/shopifyguy",
+  "https://www.darkreading.com/cyberattacks-data-breaches/indian-consumer-electronics-manufacturer-boat-leaks-data-on-7m-customers",
+  "https://www.business-standard.com/companies/news/data-of-7-5-mn-boat-customers-leaked-on-dark-web-forbes-india-report-124040800627_1.html"
+ ],
+ "UNC2374": [
+  "https://cloud.google.com/blog/topics/threat-intelligence/melting-unc2198-icedid-to-ransomware-operations/",
+  "https://mallory.ai/actors/019d020f-cc67-7a32-8603-b8b10bfbeafc",
+  "https://mallory.ai/stories/01a001a3-5494-7ef2-bcc4-e4f1f091df20"
+ ],
+ "UNC2053": [
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/unc2053",
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/wizard_spider",
+  "https://attack.mitre.org/groups/G0102/"
+ ],
+ "Solar Spider": [
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/solar_spider",
+  "https://www.resecurity.com/blog/article/the-new-version-of-jsoutprox-is-attacking-financial-institutions-in-apac-and-mena-via-gitlab-abuse",
+  "https://www.crowdstrike.com/en-us/adversaries/solar-spider/"
+ ],
+ "TA547": [
+  "https://www.proofpoint.com/us/blog/threat-insight/security-brief-ta547-targets-german-organizations-rhadamanthys-stealer",
+  "https://www.proofpoint.com/us/blog/threat-insight/operation-endgame-quakes-rhadamanthys",
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/ta547"
+ ],
+ "Distant Spider": [
+  "https://www.crowdstrike.com/en-us/adversaries/distant-spider/"
+ ],
+ "DEV-0387": [
+  "https://learn.microsoft.com/en-us/defender-xdr/microsoft-threat-actor-naming",
+  "https://malpedia.caad.fkie.fraunhofer.de/actors"
+ ],
+ "TA558": [
+  "https://www.proofpoint.com/us/blog/threat-insight/reservations-requested-ta558-targets-hospitality-and-travel"
+ ],
+ "Gold Village": [
+  "https://www.proofpoint.com/us/threat-insight/post/ta2101-plays-government-imposter-distribute-malware-german-italian-and-us",
+  "https://misp-galaxy.org/threat-actor/",
+  "https://raw.githubusercontent.com/microsoft/mstic/master/PublicFeeds/ThreatActorNaming/MicrosoftMapping.json",
+  "https://www.crowdstrike.com/en-us/adversaries/tunnel-spider/",
+  "https://secureresearch.com/threat-actors/ta2101.html",
+  "https://attack.mitre.org/groups/G0118/",
+  "https://attack.mitre.org/groups/G0119/"
+ ],
+ "Hidden Spider": [
+  "https://www.crowdstrike.com/en-us/adversaries/hidden-spider/"
+ ],
+ "APT20": [
+  "https://assets.bwbx.io/documents/users/iqjWHBFdfxIU/r2j8hGaMCSHM/v0",
+  "https://www.insurancejournal.com/news/international/2019/12/19/552478.htm?print"
+ ],
+ "Toxic Panda": [
+  "https://www.crowdstrike.com/en-us/adversaries/toxic-panda/",
+  "https://docs.huihoo.com/rsaconference/usa-2014/anf-t07b-the-art-of-attribution-identifying-and-pursuing-your-cyber-adversaries-final.pdf"
+ ],
+ "IronHusky": [
+  "https://www.bleepingcomputer.com/news/security/chinese-hackers-target-russian-govt-with-upgraded-rat-malware/",
+  "https://securelist.com/mysterysnail-attacks-with-windows-zero-day/104509/"
+ ],
+ "Poseidon Group": [
+  "https://attack.mitre.org/groups/G0033/",
+  "https://www.kaspersky.com/about/press-releases/kaspersky-lab-exposes-the-poseidon-group-a-commercial-malware-boutique-operating-on-land-air-and-sea"
+ ],
+ "APT14": [
+  "https://misp-galaxy.org/threat-actor/",
+  "https://secureresearch.com/threat-actors/apt14.html"
+ ],
+ "FruityArmor": [
+  "https://attack.mitre.org/groups/G0038/",
+  "https://citizenlab.ca/2016/05/stealth-falcon/",
+  "https://wwv.vulncheck.com/hubfs/Research/2026-VulnCheck-Exploit-Intelligence-Report.pdf"
+ ],
+ "A41APT": [
+  "http://jsac.jpcert.or.jp/archive/2022/pdf/JSAC2022_9_yanagishita-tamada-nakatsuru-ishimaru_en.pdf"
+ ],
+ "InvisiMole": [
+  "https://www.eset.com/us/business/services/threat-intelligence/",
+  "https://web-assets.esetstatic.com/wls/2020/06/ESET_InvisiMole.pdf"
+ ],
+ "Taidoor": [
+  "https://attack.mitre.org/software/S0011/",
+  "https://www.trendmicro.com/vinfo/us/security/news/cyber-attacks/taidoor-campaign-targets-government-agencies-in-taiwan",
+  "https://threatlabs.netskope.com/library/malware/taidoor"
+ ],
+ "Wassonite": [
+  "https://www.dragos.com/threat/wassonite",
+  "https://hub.dragos.com/hubfs/312-Year-in-Review/2023/Dragos-2023-Year-in-Review-Executive-Summary.pdf"
+ ],
+ "Epic Manchego": [
+  "https://blog.nviso.eu/2020/09/01/epic-manchego-atypical-maldoc-delivery-brings-flurry-of-infostealers/",
+  "http://apt.etda.or.th/cgi-bin/showcard.cgi?g=Operation%20Epic%20Manchego"
+ ],
+ "Cadelle": [
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=Cadelle",
+  "https://secureresearch.com/threat-actors/cadelle.html"
+ ],
+ "Red Menshen": [
+  "https://misp-galaxy.org/threat-actor/",
+  "https://www.trendmicro.com/en_us/research/25/d/bpfdoor-hidden-controller.html"
+ ],
+ "Gold Concord": [
+  "https://www.sophos.com/en-us/threat-profiles/gold-concord"
+ ],
+ "WildPressure": [
+  "https://www.kaspersky.com/about/press-releases/wildpressures-multi-platform-malware-hits-macos-in-the-middle-east",
+  "https://securelist.com/wildpressure-targets-macos/103072/"
+ ],
+ "Honey Spider": [
+  "https://www.crowdstrike.com/en-us/adversaries/honey-spider/"
+ ],
+ "White Morok": [
+  "https://zenodo.org/records/16869733/files/Threat_Actor_Collection.csv?download=1",
+  "https://misp-galaxy.org/threat-actor/"
+ ],
+ "Comando": [
+  "https://unit42.paloaltonetworks.com/operation-comando-or-how-to-run-a-cheap-and-effective-credit-card-business/",
+  "https://misp-galaxy.org/threat-actor/"
+ ],
+ "APT19": [
+  "https://attack.mitre.org/groups/G0073/",
+  "https://misp-galaxy.org/threat-actor/"
+ ],
+ "Cobalt Agora": [
+  "https://www.sophos.com/en-us/threat-profiles/cobalt-agora"
+ ],
+ "Hive0087": [
+  "https://learn.microsoft.com/en-us/defender-xdr/microsoft-threat-actor-naming",
+  "https://zenodo.org/records/16869733/files/Threat_Actor_Collection.csv?download=1"
+ ],
+ "ZooPark": [
+  "https://www.kaspersky.com/about/press-releases/zoopark-new-android-based-malware",
+  "https://securelist.com/whos-who-in-the-zoo/85394/"
+ ],
+ "IndigoZebra": [
+  "https://attack.mitre.org/groups/G0136/",
+  "https://research.checkpoint.com/2021/indigozebra-apt-continues-to-attack-central-asia-with-evolving-tools/"
+ ],
+ "Aoqin Dragon": [
+  "https://www.sentinelone.com/labs/aoqin-dragon-newly-discovered-chinese-linked-apt-has-been-quietly-spying-on-organizations-for-10-years/"
+ ],
+ "Guru Spider": [
+  "https://www.crowdstrike.com/en-us/adversaries/guru-spider/"
+ ],
+ "Windigo": [
+  "https://attack.mitre.org/groups/G0124/",
+  "https://attack.mitre.org/software/S0377/"
+ ],
+ "Common Raven": [
+  "https://www2.swift.com/isac/report/10118",
+  "https://blog.group-ib.com/opera1er-apt",
+  "https://misp-galaxy.org/threat-actor/"
+ ],
+ "Hound Spider": [
+  "https://www.crowdstrike.com/en-us/adversaries/hound-spider/"
+ ],
+ "NewsPenguin": [
+  "https://blogs.blackberry.com/en/2023/02/newspenguin-a-previously-unknown-threat-actor-targets-pakistan-with-advanced-espionage-tool",
+  "https://misp-galaxy.org/threat-actor/"
+ ],
+ "Chaotic Spider": [
+  "https://www.crowdstrike.com/en-us/adversaries/chaotic-spider/",
+  "https://cyberint.com/blog/research/desorden-group-the-thai-blitz/"
+ ],
+ "TA574": [
+  "https://www.proofpoint.com/us/blog/threat-insight/first-step-initial-access-leads-ransomware"
+ ],
+ "Gnosticplayers": [
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=ShinyHunters",
+  "https://misp-galaxy.org/threat-actor/"
+ ],
+ "Lockean": [
+  "https://www.crowdstrike.com/en-us/adversaries/wandering-spider/",
+  "https://attack.mitre.org/groups/G1037/",
+  "https://www.proofpoint.com/us/blog/identity-threat-defense/ta577-attack-ntlm",
+  "https://www.proofpoint.com/us/blog/threat-insight/first-step-initial-access-leads-ransomware"
+ ],
+ "Goldmouse": [
+  "https://misp-galaxy.org/threat-actor/",
+  "https://ti.360.net/blog/articles/analysis-of-apt-c-27/"
+ ],
+ "Pacha Group": [
+  "https://www.intezer.com/blog-technical-analysis-pacha-group/",
+  "https://misp-galaxy.org/threat-actor/"
+ ],
+ "ModifiedElephant": [
+  "https://www.sentinelone.com/labs/modifiedelephant-apt-and-a-decade-of-fabricating-evidence/"
+ ],
+ "BelialDemon": [
+  "https://unit42.paloaltonetworks.com/matanbuchus-malware-as-a-service/",
+  "https://misp-galaxy.org/threat-actor/"
+ ],
+ "Hive0089": [
+  "https://learn.microsoft.com/en-us/defender-xdr/microsoft-threat-actor-naming",
+  "https://zenodo.org/records/16869733/files/Threat_Actor_Collection.csv?download=1"
+ ],
+ "Platinum": [
+  "https://attack.mitre.org/groups/G0068/",
+  "http://download.microsoft.com/download/2/2/5/225BFE3E-E1DE-4F5B-A77B-71200928D209/Platinum%20feature%20article%20-%20Targeted%20attacks%20in%20South%20and%20Southeast%20Asia%20April%202016.pdf"
+ ],
+ "UAC-0099": [
+  "https://cip.gov.ua/en/news/vam-povistka-v-sud-khakeri-atakuyut-ukrayinski-derzhorgani-ta-oboronku-za-dopomogoyu-fishingovikh-listiv",
+  "https://www.trendaisecurity.com/en-us/resources-insights/trendai-security-blog/earth-sirrush-russia-aligned-intrusion-set-4-years-evolving-espionage-tooling"
+ ],
+ "Gold Barondale": [
+  "https://www.sophos.com/en-us/threat-profiles/gold-barondale"
+ ],
+ "Cutting Kitten": [
+  "https://attack.mitre.org/groups/G0003/",
+  "https://www.crowdstrike.com/en-us/adversaries/cutting-kitten/"
+ ],
+ "TA2552": [
+  "https://www.proofpoint.com/us/blog/threat-insight/ta2552-uses-oauth-access-token-phishing-exploit-read-only-risks",
+  "https://misp-galaxy.org/threat-actor/"
+ ],
+ "Chaoscc/Desorden Group": [
+  "https://misp-galaxy.org/threat-actor/",
+  "https://cyberint.com/blog/research/desorden-group-the-thai-blitz/",
+  "https://www.crowdstrike.com/en-us/adversaries/chaotic-spider/"
+ ],
+ "SandCat": [
+  "https://misp-galaxy.org/threat-actor/",
+  "https://securelist.com/zero-day-in-windows-kernel-transaction-manager-cve-2018-8611/89253/"
+ ],
+ "Sphinx": [
+  "https://apt.etda.or.th/img/Threat_Group_Cards_v2.0.pdf",
+  "https://mallory.ai/actors/019f2dd0-b9e7-7b30-8338-cd018394e775"
+ ],
+ "Potao Express": [
+  "https://mallory.ai/stories/01a001bd-f5c8-7f3d-9a1c-60cd51b3131c",
+  "https://apt.etda.or.th/img/Threat_Group_Cards_v2.0.pdf"
+ ],
+ "UAC-0120": [
+  "https://socprime.com/blog/agenttesla-spyware-massively-distributed-in-phishing-email-campaigns-targeting-ukrainian-austrian-and-german-organizations/"
+ ],
+ "Stealth Mango and Tangelo": [
+  "https://www.cfr.org/cyber-operations/stealth-mango-and-tangelo",
+  "https://github.com/MISP/misp-galaxy/blob/main/clusters/threat-actor.json"
+ ],
+ "Shadow Force": [
+  "https://mallory.ai/actors/019ab986-dc49-7669-9d26-4149454e1ffe",
+  "https://github.com/MISP/misp-galaxy/blob/main/clusters/threat-actor.json"
+ ],
+ "Earth Yako": [
+  "https://www.trendmicro.com/en_us/research/23/b/invitation-to-secret-event-uncovering-earth-yako-campaigns.html",
+  "https://secureresearch.com/threat-actors/earth-yako.html"
+ ],
+ "APT22": [
+  "https://attack.mitre.org/groups/G0039/",
+  "https://secureresearch.com/threat-actors/suckfly.html",
+  "https://www.hhs.gov/sites/default/files/china-based-threat-actor-profiles-tlpclear.pdf"
+ ],
+ "UNC2835": [
+  "https://breach-hq.com/threat-actors",
+  "https://www.sirar.com.sa/wp-content/uploads/2023/02/sirar_ThreatLandscape_Report2022_R06-V2.pdf",
+  "https://cloud.google.com/blog/topics/threat-intelligence/russian-targeting-gov-business"
+ ],
+ "UNC1945": [
+  "https://www.crowdstrike.com/blog/an-analysis-of-lightbasin-telecommunications-attacks/",
+  "https://blog.talosintelligence.com/introducing-shrouded-snooper/",
+  "https://secureresearch.com/threat-actors/lightbasin.html"
+ ],
+ "Earth Longzhi": [
+  "https://www.trendmicro.com/en_us/research/23/e/attack-on-security-titans-earth-longzhi-returns-with-new-tricks.html",
+  "https://www.trendmicro.com/en_us/research/22/k/hack-the-real-box-apt41-new-subgroup-earth-longzhi.html",
+  "https://secureresearch.com/threat-actors/earth-longzhi.html"
+ ],
+ "Recess Spider": [
+  "https://www.crowdstrike.com/en-us/adversaries/recess-spider/",
+  "https://www.ransomware.live/group/play"
+ ],
+ "Avivore": [
+  "https://www.computerweekly.com/news/252471769/New-threat-group-behind-Airbus-cyber-attacks-claim-researchers",
+  "https://secureresearch.com/threat-actors/avivore.html"
+ ],
+ "SSHPsychos": [
+  "https://blogs.cisco.com/security/talos/sshpsychos",
+  "https://ris.utwente.nl/ws/files/23866526/j1hof.pdf",
+  "https://secureresearch.com/threat-actors/slingshot.html"
+ ],
+ "Cobalt Aztec": [
+  "https://www.sophos.com/en-us/threat-profiles/cobalt-aztec",
+  "https://breach-hq.com/threat-actors",
+  "https://secureresearch.com/threat-actors/cobalt-aztec.html"
+ ],
+ "APT6": [
+  "https://threatpost.com/fbi-quietly-admits-to-multi-year-apt-attack-sensitive-data-stolen/117267/",
+  "https://secureresearch.com/threat-actors/apt6.html"
+ ],
+ "TA564": [
+  "https://www.proofpoint.com/us/threat-insight/post/coronavirus-threat-landscape-update",
+  "https://www.proofpoint.com/us/blog/threat-insight/brief-history-danabot-longtime-ecrime-juggernaut-disrupted-operation-endgame"
+ ],
+ "UAC-0101": [
+  "https://www.cybersecurity-help.cz/blog/2621.html"
+ ],
+ "0ktapus": [
+  "https://unit42.paloaltonetworks.com/threat-group-assessment-muddled-libra-2024/",
+  "https://phish.report/IOK/tags/target.okta"
+ ],
+ "REvil": [
+  "https://any.run/malware-trends/sodinokibi/",
+  "https://www.ransomware.live/group/revil",
+  "https://www.galaxywarden.com/blog/threat/revil"
+ ],
+ "3AM Group": [
+  "https://secureresearch.com/threat-actors/3am.html",
+  "https://ransomwarewire.com/articles/3am-ransomware-group-profile/",
+  "https://www.ransomware.live/group/3am"
+ ],
+ "netnsher": [
+  "https://www.bleepingcomputer.com/news/security/adt-confirms-data-breach-after-customer-info-leaked-on-hacking-forum/"
+ ],
+ "FIN11": [
+  "https://ransom-isac.org/blog/clop-windchill-flexplm-exploitation/",
+  "https://secureresearch.com/threat-actors/fin11.html",
+  "https://www.crowdstrike.com/blog/double-trouble-ransomware-data-leak-extortion-part-1/"
+ ],
+ "UNC4841": [
+  "https://secureresearch.com/threat-actors/unc4841.html",
+  "https://github.com/MISP/misp-galaxy/blob/main/clusters/threat-actor.json"
+ ],
+ "Fortibitch": [
+  "https://www.securityweek.com/fortinet-data-breach-impacts-customer-information"
+ ],
+ "Jiangsu State Security Department": [
+  "https://www.justice.gov/archives/opa/pr/chinese-intelligence-officer-charged-economic-espionage-involving-theft-trade-secrets-leading"
+ ],
+ "Trigona": [
+  "https://ransomware-reverse.de/en/ransomware/trigona/",
+  "https://secureresearch.com/threat-actors/trigona.html"
+ ],
+ "Earth Baxia": [
+  "https://www.trendaisecurity.com/en-us/resources-insights/trendai-security-blog/earth-baxia-spear-phishing-and-geoserver-exploit",
+  "https://secureresearch.com/threat-actors/earth-baxia.html"
+ ],
+ "Sudo rm-RF": [
+  "https://cybernews.com/cyber-war/ukrainian-hackers-russian-state-media-cyberattack-putin-birthday"
+ ],
+ "drussellx": [
+  "https://www.bleepingcomputer.com/news/security/free-frances-second-largest-isp-confirms-data-breach-after-leak/"
+ ],
+ "UNC2447": [
+  "https://secureresearch.com/threat-actors/unc2447.html",
+  "https://github.com/MISP/misp-galaxy/blob/main/clusters/threat-actor.json"
+ ],
+ "CeranaKeeper": [
+  "https://web-assets.esetstatic.com/blog/en/papers/white-papers/ceranakeeper.pdf",
+  "https://secureresearch.com/threat-actors/ceranakeeper.html"
+ ],
+ "ZeroSevenGroup": [
+  "https://siliconangle.com/2024/08/20/toyota-alleges-stolen-customer-data-published-hacking-site-came-outside-supplier/",
+  "https://secureresearch.com/threat-actors/zerosevengroup.html"
+ ],
+ "Song Wu": [
+  "https://www.justice.gov/usao-ndga/pr/chinese-national-charged-multi-year-spear-phishing-campaign"
+ ],
+ "UNC5820": [
+  "https://secureresearch.com/threat-actors/unc5820.html",
+  "https://services.google.com/fh/files/misc/m-trends-2025-en.pdf"
+ ],
+ "WeRedEvils": [
+  "https://www.theregister.com/security/2024/08/02/israeli-hacktivist-group-claims-it-took-down-irans-internet/1419766",
+  "https://secureresearch.com/threat-actors/weredevils.html"
+ ],
+ "Tanaka": [
+  "https://www.csoonline.com/article/3543250/data-of-300k-digidirect-customers-leaked-in-alleged-attack.html"
+ ],
+ "Ransomed.vc": [
+  "https://www.securityweek.com/ransomware-group-ransomedvc-closes-shop/",
+  "https://github.com/MISP/misp-galaxy/blob/main/clusters/threat-actor.json",
+  "https://www.galaxywarden.com/blog/threat/raznatovic"
+ ],
+ "Underground": [
+  "https://ransom.privtools.eu/group/underground/",
+  "https://www.ransomware.live/group/underground",
+  "https://www.galaxywarden.com/blog/threat/underground"
+ ],
+ "RansomedVC": [
+  "https://www.securityweek.com/ransomware-group-ransomedvc-closes-shop/",
+  "https://www.galaxywarden.com/blog/threat/raznatovic"
+ ],
+ "Menelik": [
+  "https://www.bleepingcomputer.com/news/security/dell-api-abused-to-steal-49-million-customer-records-in-data-breach/"
+ ],
+ "KevAdams": [
+  "https://hackerdose.com/security/breach-hits-french-telecom-sfr/"
+ ],
+ "USDoD": [
+  "https://krebsonsecurity.com/2023/09/fbi-hacker-dropped-stolen-airbus-data-on-9-11/",
+  "https://www.hackread.com/us-environmental-protection-agency-hacked-data-leaked/",
+  "https://socradar.io/unmasking-usdod-the-enigma-of-the-cyber-realm/",
+  "https://en.wikipedia.org/wiki/BreachForums"
+ ],
+ "kiberphant0m": [
+  "https://krebsonsecurity.com/2024/11/hacker-in-snowflake-extortions-may-be-a-u-s-soldier"
+ ],
+ "Equation Group": [
+  "https://attack.mitre.org/groups/G0020/",
+  "https://secureresearch.com/threat-actors/equation-group.html",
+  "https://arstechnica.com/information-technology/2015/02/how-omnipotent-hackers-tied-to-the-nsa-hid-for-14-years-and-were-found-at-last/"
+ ],
+ "Metador": [
+  "https://attack.mitre.org/groups/G1013/",
+  "https://secureresearch.com/threat-actors/metador.html"
+ ],
+ "Strider": [
+  "https://attack.mitre.org/groups/G0041/",
+  "https://secureresearch.com/threat-actors/strider.html"
+ ],
+ "Libyan Scorpions": [
+  "https://secureresearch.com/threat-actors/libyan-scorpions.html",
+  "https://github.com/MISP/misp-galaxy/blob/main/clusters/threat-actor.json"
+ ],
+ "Dd4bc": [
+  "https://www.crowdstrike.com/en-us/adversaries/pizzo-spider/",
+  "https://www.crowdstrike.com/en-us/blog/double-trouble-ransomware-data-leak-extortion-part-1/"
+ ],
+ "Slingshot": [
+  "https://securelist.com/apt-slingshot/84312/",
+  "https://secureresearch.com/threat-actors/slingshot.html"
+ ],
+ "UNC245": [
+  "https://breach-hq.com/threat-actors",
+  "https://cloud.google.com/blog/topics/threat-intelligence/russian-targeting-gov-business",
+  "https://github.com/MISP/misp-galaxy/blob/main/clusters/threat-actor.json"
+ ],
+ "SideWinder": [
+  "https://attack.mitre.org/groups/G0121/"
+ ],
+ "Callisto Group": [
+  "https://attack.mitre.org/groups/G0135/"
+ ],
+ "Blind Eagle": [
+  "https://attack.mitre.org/groups/G0099/"
+ ],
+ "Iridium": [
+  "https://attack.mitre.org/groups/G0116/"
+ ],
+ "Gallium": [
+  "https://attack.mitre.org/groups/G0093/"
+ ],
+ "TA445": [
+  "https://attack.mitre.org/groups/G0117/"
+ ],
+ "Flax Typhoon": [
+  "https://attack.mitre.org/groups/G0135/"
+ ],
+ "Donot Team": [
+  "https://attack.mitre.org/groups/G0132/"
+ ],
+ "Bitter": [
+  "https://attack.mitre.org/groups/G0122/"
+ ],
+ "APT31": [
+  "https://attack.mitre.org/groups/G0044/",
+  "https://www.crowdstrike.com/en-us/adversaries/hurricane-panda/",
+  "https://apps.dtic.mil/sti/pdfs/AD1090355.pdf",
+  "https://www.crowdstrike.com/blog/crowdstrike-discovers-use-64-bit-zero-day-privilege-escalation-exploit-cve-2014-4113-hurricane-panda/",
+  "https://apt.etda.or.th/cgi-bin/listgroups.cgi"
+ ],
+ "APT36": [
+  "https://attack.mitre.org/groups/G0050/"
+ ],
+ "Cicada3301": [
+  "https://www.galaxywarden.com/blog/threat/cicada3301",
+  "https://www.ransomware.live/group/cicada3301"
+ ],
+ "Evasive Panda": [
+  "https://attack.mitre.org/groups/G0128/"
+ ],
+ "PKPLUG": [
+  "https://attack.mitre.org/groups/G0095/"
+ ],
+ "Goblin Panda": [
+  "https://attack.mitre.org/groups/G0134/"
+ ],
+ "Moonstone Sleet": [
+  "https://attack.mitre.org/groups/G0132/"
+ ],
+ "TA413": [
+  "https://attack.mitre.org/groups/G0040/"
+ ],
+ "RedDelta": [
+  "https://attack.mitre.org/groups/G0118/"
+ ],
+ "Tortoiseshell": [
+  "https://attack.mitre.org/groups/G0091/"
+ ],
+ "Hexane": [
+  "https://attack.mitre.org/groups/G0109/",
+  "https://secureresearch.com/threat-actors/hexane.html",
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/hexane"
+ ],
+ "Patchwork": [
+  "https://attack.mitre.org/groups/G0123/"
+ ],
+ "Werewolves": [
+  "https://www.ransomware.live/group/werewolves",
+  "https://www.galaxywarden.com/blog/threat/werewolves"
+ ],
+ "StrongPity": [
+  "https://attack.mitre.org/groups/G0126/"
+ ],
+ "Leviathan": [
+  "https://attack.mitre.org/groups/G0035/"
+ ],
+ "Magic Kitten": [
+  "https://attack.mitre.org/groups/G0099/"
+ ],
+ "Rocket Kitten": [
+  "https://attack.mitre.org/groups/G0118/"
+ ],
+ "Winter Vivern": [
+  "https://attack.mitre.org/groups/G0116/"
+ ],
+ "HomeLand Justice": [
+  "https://attack.mitre.org/groups/G0118/",
+  "https://www.darkreading.com/cyberattacks-data-breaches/aerospace-firms-telcos-victim-of-stealthy-iranian-cyber-espionage-campaign",
+  "https://www.securityweek.com/iran-linked-malkamak-hackers-targeting-aerospace-telcos-shellclient-rat/",
+  "https://www.sophos.com/en-us/threat-profiles/cobalt-mirage"
+ ],
+ "Gorgon Group": [
+  "https://attack.mitre.org/groups/G0078/"
+ ],
+ "BlackTech": [
+  "https://attack.mitre.org/groups/G0113/",
+  "https://attack.mitre.org/groups/G0098/"
+ ],
+ "Tonto Team": [
+  "https://attack.mitre.org/groups/G0138/"
+ ],
+ "Domestic Kitten": [
+  "https://attack.mitre.org/groups/G0097/"
+ ],
+ "SideCopy": [
+  "https://attack.mitre.org/groups/G0121/"
+ ],
+ "GhostEmperor": [
+  "https://attack.mitre.org/groups/G0096/"
+ ],
+ "RedCurl": [
+  "https://attack.mitre.org/groups/G0112/"
+ ],
+ "Polonium": [
+  "https://attack.mitre.org/groups/G0121/"
+ ],
+ "APT15": [
+  "https://attack.mitre.org/groups/G0025/"
+ ],
+ "Evil Eye": [
+  "https://attack.mitre.org/groups/G0117/"
+ ],
+ "Curious Gorge": [
+  "https://attack.mitre.org/groups/G0119/"
+ ],
+ "El Machete": [
+  "https://attack.mitre.org/groups/G0119/"
+ ],
+ "Void Rabisu": [
+  "https://attack.mitre.org/groups/G0132/"
+ ],
+ "TeamXRat": [
+  "https://attack.mitre.org/groups/G0121/"
+ ],
+ "TA554": [
+  "https://attack.mitre.org/groups/G0116/"
+ ],
+ "YoroTrooper": [
+  "https://attack.mitre.org/groups/G0119/",
+  "https://brandefense.io/knowledge-hub/apt-groups/silent-lynx/",
+  "https://securityaffairs.com/201003/apt/silent-lynx-kazakhstan-linked-hackers-target-russian-refinery-and-government.html",
+  "https://www.hivepro.com/threat-advisory/silent-lynx-apt-espionage-operations-targeting-central-asias-critical-infrastructure"
+ ],
+ "Agrius": [
+  "https://attack.mitre.org/groups/G0109/",
+  "https://attack.mitre.org/groups/G1030/"
+ ],
+ "FunnyDream": [
+  "https://attack.mitre.org/groups/G0126/"
+ ],
+ "Gold Heron": [
+  "https://attack.mitre.org/groups/G0118/"
+ ],
+ "Gold Sonata": [
+  "https://attack.mitre.org/groups/G0118/"
+ ],
+ "Cloud Atlas": [
+  "https://attack.mitre.org/groups/G0100/"
+ ],
+ "Gold Rococo": [
+  "https://attack.mitre.org/groups/G0118/"
+ ],
+ "DEV-0234": [
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/lilac_typhoon",
+  "https://learn.microsoft.com/en-us/defender-xdr/microsoft-threat-actor-naming",
+  "https://raw.githubusercontent.com/microsoft/mstic/master/PublicFeeds/ThreatActorNaming/MicrosoftMapping.json",
+  "https://attack.mitre.org/groups/G0116/"
+ ],
+ "Volatile Cedar": [
+  "https://attack.mitre.org/groups/G0123/",
+  "https://secureresearch.com/threat-actors/volatile-cedar.html",
+  "https://blog.checkpoint.com/volatilecedar/",
+  "https://attack.mitre.org/software/S0569/"
+ ],
+ "Dark Basin": [
+  "https://citizenlab.ca/wp-content/uploads/2025/12/Report128-dark-basin.pdf",
+  "https://en.wikipedia.org/wiki/Dark_Basin",
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=Dark%20Basin",
+  "https://www.commondreams.org/news/aviram-azari",
+  "https://attack.mitre.org/groups/G0116/"
+ ],
+ "Percussion Spider": [
+  "https://www.crowdstrike.com/en-us/adversaries/percussion-spider/",
+  "https://www.ckers.co.za/",
+  "https://attack.mitre.org/groups/G0119/"
+ ],
+ "Wet Panda": [
+  "https://www.crowdstrike.com/en-us/adversaries/wet-panda/",
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/wet_panda",
+  "https://attack.mitre.org/groups/G0117/"
+ ],
+ "Gold Flanders": [
+  "https://secureresearch.com/threat-actors/gold-flanders.html",
+  "https://www.sophos.com/en-us/threat-profiles/gold-flanders",
+  "https://attack.mitre.org/groups/G0118/"
+ ],
+ "UNC2824": [
+  "https://cloud.google.com/blog/topics/threat-intelligence/ransomware-attacks-surge-rely-on-public-legitimate-tools",
+  "https://docs.mandiant.com/home/vbr20260121",
+  "https://attack.mitre.org/groups/G0119/"
+ ],
+ "Mikroceen": [
+  "https://www.welivesecurity.com/2020/05/14/mikroceen-spying-backdoor-high-profile-networks-central-asia/",
+  "https://atlas.brandefense.io/threat-actors-database/mikroceen",
+  "https://secureresearch.com/threat-actors/nazar.html",
+  "https://attack.mitre.org/groups/G0118/"
+ ],
+ "Hezb": [
+  "https://secureresearch.com/threat-actors/hezb.html",
+  "https://atlas.brandefense.io/threat-actors-database/mimo",
+  "https://www.scworld.com/brief/magento-docker-instances-subjected-to-cryptominer-proxyware-compromise",
+  "https://attack.mitre.org/groups/G0121/"
+ ],
+ "Gold Riverview": [
+  "https://www.securitystudies.info/cyber/actors/gold-riverview/",
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/monty_spider",
+  "https://www.crowdstrike.com/en-us/adversaries/monty-spider/",
+  "https://attack.mitre.org/groups/G0118/"
+ ],
+ "UAC-0119": [
+  "https://cip.gov.ua/en/faqs/cyber-threat-overview-and-defense-strategies-in-2025-cert-ua-s-experience",
+  "https://breach-hq.com/threat-actors",
+  "https://attack.mitre.org/groups/G0121/"
+ ],
+ "Nexus Zeta": [
+  "https://secureresearch.com/threat-actors/nexus-zeta.html",
+  "https://atlas.brandefense.io/threat-actors-database/nexus-zeta",
+  "https://blog.newskysecurity.com/masuta-satori-creators-second-botnet-weaponizes-a-new-router-exploit-2ddc51cc52a7",
+  "https://attack.mitre.org/groups/G0119/"
+ ],
+ "Nazar": [
+  "https://secureresearch.com/threat-actors/nazar.html",
+  "https://atlas.brandefense.io/threat-actors-database/nazar",
+  "https://misp-galaxy.org/threat-actor/",
+  "https://attack.mitre.org/groups/G0118/"
+ ],
+ "DEV-0569": [
+  "https://www.microsoft.com/en-us/security/blog/2022/11/17/dev-0569-finds-new-ways-to-deliver-royal-ransomware-various-payloads/",
+  "https://atlas.brandefense.io/ransomware-intelligence/groups/blacksuit",
+  "https://onchainattack.org/software/OAK-S28/",
+  "https://attack.mitre.org/groups/G0119/"
+ ],
+ "Snake Wine": [
+  "https://secureresearch.com/threat-actors/snake-wine.html",
+  "https://misp-galaxy.org/threat-actor/",
+  "https://attack.mitre.org/groups/G0119/"
+ ],
+ "Budminer": [
+  "https://secureresearch.com/threat-actors/budminer.html",
+  "https://www.symantec.com/connect/blogs/taiwan-targeted-new-cyberespionage-back-door-trojan",
+  "https://attack.mitre.org/groups/G0120/"
+ ],
+ "Wang Spur": [
+  "https://www.misp-project.org/galaxy.html",
+  "https://misp-galaxy.org/threat-actor/",
+  "https://breach-hq.com/threat-actors",
+  "https://attack.mitre.org/groups/G0131/"
+ ],
+ "Red Dev 14": [
+  "https://storage.ghost.io/c/ea/a0/eaa014ba-c39c-4d9a-a133-41045822028c/content/files/gx/en/issues/cybersecurity/cyber-threat-intelligence/cyber-year-in-retrospect/yir-cyber-threats-report-download.pdf",
+  "https://misp-galaxy.org/threat-actor/",
+  "https://attack.mitre.org/groups/G0121/"
+ ],
+ "UNC3151": [
+  "https://docs.mandiant.com/home/vbr20260121",
+  "https://github.com/CTI-Center/PatchWork/blob/main/docs/Easy-access/GTI/Mandiant/How-does-Mandiant-track-threat-actors.md",
+  "https://attack.mitre.org/groups/G0122/"
+ ],
+ "Nwgen Team": [
+  "https://secureresearch.com/threat-actors/storm-0829.html",
+  "https://www.securitystudies.info/cyber/actors/storm-0829/",
+  "https://attack.mitre.org/groups/G0119/"
+ ],
+ "LuoYu": [
+  "https://secureresearch.com/threat-actors/red-nue.html",
+  "https://blogs.jpcert.or.jp/en/2021/10/windealer.html",
+  "https://blogs.blackberry.com/en/2022/06/threat-thursday-china-based-apt-plays-auto-updater-card-to-deliver-windealer-malware",
+  "https://attack.mitre.org/groups/G0122/"
+ ],
+ "White Helios": [
+  "https://breach-hq.com/threat-actors",
+  "https://misp-galaxy.org/threat-actor/",
+  "https://attack.mitre.org/groups/G0120/"
+ ],
+ "FIN10": [
+  "https://services.google.com/fh/files/misc/rpt-fin-10-anatomy-of-a-cyber-en.pdf",
+  "https://attack.mitre.org/groups/G0095/",
+  "https://www.cbc.ca/news/science/canada-mines-casinos-hacked-ransom-extortion-fireeye-fin10-1.4162940",
+  "https://attack.mitre.org/groups/G0051/"
+ ],
+ "DEV-0960": [
+  "https://www.microsoft.com/en-us/security/blog/2022/10/14/new-prestige-ransomware-impacts-organizations-in-ukraine-and-poland/",
+  "https://learn.microsoft.com/en-us/defender-xdr/microsoft-threat-actor-naming",
+  "https://www.securityweek.com/microsoft-links-prestige-ransomware-attacks-russian-state-sponsored-hackers",
+  "https://attack.mitre.org/groups/G0121/"
+ ],
+ "APT16": [
+  "https://attack.mitre.org/groups/G0023/",
+  "https://secureresearch.com/threat-actors/apt16.html"
+ ],
+ "TA579": [
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/ta579",
+  "https://secureresearch.com/threat-actors/ta579.html",
+  "https://attack.mitre.org/groups/G0119/"
+ ],
+ "Orangeworm": [
+  "https://attack.mitre.org/groups/G0071/",
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/orangeworm",
+  "https://secureresearch.com/threat-actors/orangeworm.html"
+ ],
+ "The Tetrade": [
+  "https://www.kaspersky.com/about/press-releases/tetrade-brazilian-cybercriminals-take-the-next-generation-of-banking-malware-global",
+  "https://www.kaspersky.com/about/press-releases/2020_tetrade-brazilian-cybercriminals-take-the-next-generation-of-banking-malware-global",
+  "https://attack.mitre.org/groups/G0119/"
+ ],
+ "Moskalvzapoe": [
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=TA511&n=1",
+  "https://mallory.ai/actors/01a00208-2533-710d-813f-841f32f5a347",
+  "https://attack.mitre.org/groups/G0111/"
+ ],
+ "Gold Camouflage": [
+  "https://www.sophos.com/en-us/research/darktortilla-malware-analysis",
+  "https://attack.mitre.org/software/S1066/",
+  "https://rewterz.com/threat-advisory/darktortilla-malware-active-iocs",
+  "https://attack.mitre.org/groups/G0118/"
+ ],
+ "Gold Burlap": [
+  "https://secureresearch.com/threat-actors/gold-burlap.html",
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/gold_burlap",
+  "https://attack.mitre.org/groups/G0118/"
+ ],
+ "DEV-0530": [
+  "https://www.microsoft.com/en-us/security/security-insider/storm-0530",
+  "https://www.microsoft.com/en-us/security/blog/2022/07/14/north-korean-threat-actor-targets-small-and-midsize-businesses-with-h0lygh0st-ransomware/",
+  "https://attack.mitre.org/groups/G0131/"
+ ],
+ "xHunt": [
+  "https://radar.certfa.com/en/insights/actor/f34bedb2/",
+  "https://atlas.brandefense.io/threat-actors-database/xhunt",
+  "https://www.picussecurity.com/resource/iranian-threat-actors-what-defenders-need-to-know",
+  "https://attack.mitre.org/groups/G0118/"
+ ],
+ "Pickaxe": [
+  "https://secureresearch.com/threat-actors/pickaxe.html",
+  "https://www.cyberbreaches.org/en/threat-actor/pickaxe",
+  "https://attack.mitre.org/groups/G0119/"
+ ],
+ "North African Fox": [
+  "https://threatactor.info/threat-actors",
+  "https://misp-galaxy.org/threat-actor/",
+  "https://breach-hq.com/threat-actors",
+  "https://attack.mitre.org/groups/G0134/"
+ ],
+ "Bamboo Spider": [
+  "https://www.crowdstrike.com/en-us/adversaries/bamboo-spider/",
+  "https://secureresearch.com/threat-actors/bamboo-spider.html",
+  "https://attack.mitre.org/groups/G0119/"
+ ],
+ "Samba Panda": [
+  "https://www.crowdstrike.com/en-us/blog/2025-latam-threat-landscape-report-deep-dive/",
+  "https://www.crowdstrike.com/en-us/press-releases/crowdstrike-releases-2025-latam-threat-report/",
+  "https://attack.mitre.org/groups/G0119/"
+ ],
+ "APT9": [
+  "https://attack.mitre.org/groups/G0009/",
+  "https://secureresearch.com/threat-actors/apt9.html",
+  "https://storage.ghost.io/c/ea/a0/eaa014ba-c39c-4d9a-a133-41045822028c/content/files/gx/en/issues/cybersecurity/cyber-threat-intelligence/cyber-year-in-retrospect/yir-cyber-threats-report-download.pdf",
+  "https://attack.mitre.org/groups/G0096/"
+ ],
+ "CloudSorcerer": [
+  "https://www.kaspersky.com/about/press-releases/kaspersky-identifies-new-apt-group-targeting-russian-government-entities",
+  "https://www.securityweek.com/kaspersky-flags-cyberespionage-apt-cloudsorcerer-targeting-russian-government/",
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=CloudSorcerer&n=1",
+  "https://attack.mitre.org/groups/G0120/"
+ ],
+ "Tunnel Spider": [
+  "https://www.crowdstrike.com/en-us/adversaries/tunnel-spider/",
+  "https://secureresearch.com/threat-actors/ta2101.html",
+  "https://raw.githubusercontent.com/microsoft/mstic/master/PublicFeeds/ThreatActorNaming/MicrosoftMapping.json",
+  "https://attack.mitre.org/groups/G0119/"
+ ],
+ "Dark Caracal": [
+  "https://secureresearch.com/threat-actors/dark-caracal.html",
+  "https://attack.mitre.org/groups/G0070/",
+  "https://hunt.io/threat-actors/dark-caracal"
+ ],
+ "Gold Northfield": [
+  "https://secureresearch.com/threat-actors/gold-northfield.html",
+  "https://www.sophos.com/en-us/threat-profiles/gold-northfield",
+  "https://attack.mitre.org/groups/G0118/"
+ ],
+ "Chamelgang": [
+  "https://secureresearch.com/threat-actors/chamelgang.html",
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=ChamelGang",
+  "https://web-assets.eset.com/fileadmin/ESET/US/B2B_Resource_centre/whitepapers/Navigating_Ransomware_in_2025_Key_Insights_and_Prevention_Strategies.pdf",
+  "https://attack.mitre.org/groups/G0121/"
+ ],
+ "Metel": [
+  "https://securelist.com/apt-style-bank-robberies-increase-with-metel-gcman-and-carbanak-2-0-attacks/73638/",
+  "https://atlas.brandefense.io/threat-actors-database/corkow-metel",
+  "https://threatactor.info/threat-actors",
+  "https://attack.mitre.org/groups/G0120/"
+ ],
+ "WizardOpium": [
+  "https://www.kaspersky.com/blog/google-chrome-zeroday-wizardopium/29126/",
+  "https://secureresearch.com/threat-actors/operation-wizardopium.html",
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?u=d25e7c98-dbe9-45c7-8052-1108add0a929",
+  "https://attack.mitre.org/groups/G0119/"
+ ],
+ "OurMine": [
+  "https://en.wikipedia.org/wiki/OurMine",
+  "https://secureresearch.com/threat-actors/ourmine.html",
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=OurMine",
+  "https://www.bitdefender.com/en-us/blog/hotforsecurity/marvel-netflix-twitter-accounts-hacked-by-ourmine",
+  "https://attack.mitre.org/groups/G0119/"
+ ],
+ "DEV-0216": [
+  "https://raw.githubusercontent.com/microsoft/mstic/master/PublicFeeds/ThreatActorNaming/MicrosoftMapping.json",
+  "https://www.crowdstrike.com/en-us/adversaries/tunnel-spider/",
+  "https://secureresearch.com/threat-actors/ta2101.html",
+  "https://attack.mitre.org/groups/G0118/"
+ ],
+ "Alchemist Spider": [
+  "https://www.crowdstrike.com/en-us/adversaries/alchemist-spider/",
+  "https://www.ckers.co.za/",
+  "https://attack.mitre.org/groups/G0118/"
+ ],
+ "DEV-0230": [
+  "https://mallory.ai/actors/019bf599-ac35-742e-86f6-758825262fb3",
+  "https://raw.githubusercontent.com/microsoft/mstic/master/PublicFeeds/ThreatActorNaming/MicrosoftMapping.json",
+  "https://attack.mitre.org/groups/G0119/"
+ ],
+ "APT4": [
+  "https://www.crowdstrike.com/en-us/adversaries/maverick-panda/",
+  "https://cloud.google.com/security/resources/insights/apt-groups",
+  "https://attack.mitre.org/groups/G0060/"
+ ],
+ "Predatory Sparrow": [
+  "https://irancybernews.org/en/cyberactors/predatory-sparrow/",
+  "https://en.wikipedia.org/wiki/Predatory_Sparrow",
+  "https://www.wired.com/story/israels-predatory-sparrow-hackers-are-waging-cyberwar-on-irans-financial-system/",
+  "https://www.telegraph.co.uk/world-news/2026/06/23/israel-behind-cyber-attack-on-iranian-banks/"
+ ],
+ "1877 Team": [
+  "https://www.silentpush.com/blog/the-1877-team-a-kurdish-hacker-group-on-the-rise/",
+  "https://socradar.io/dark-web-profile-overthinker1877/",
+  "https://x.com/VECERTRadar/status/2100226065658482732"
+ ],
+ "Sprek3rsSec": [
+  "https://pdfcoffee.com/thales-whoswho-cyberattack-pappdf-pdf-free.html",
+  "https://breach-hq.com/threat-actors"
+ ],
+ "Luhansk Group": [
+  "https://www.cip.gov.ua/services/cm/api/attachment/download?id=68753",
+  "https://mallory.ai/actors/019ab986-dc4a-79df-a3a5-5c5ceae05a54",
+  "https://secureresearch.com/threat-actors/wisteria-tsunami.html"
+ ],
+ "Corsair Jackal": [
+  "https://www.crowdstrike.com/en-us/adversaries/corsair-jackal/",
+  "https://web.archive.org/web/20160315044507/https://www.crowdstrike.com/blog/regional-conflict-and-cyber-blowback/",
+  "https://misp-galaxy.org/threat-actor/"
+ ],
+ "Russiansec": [
+  "https://pdfcoffee.com/thales-whoswho-cyberattack-pappdf-pdf-free.html",
+  "https://breach-hq.com/threat-actors"
+ ],
+ "Altoufan Team": [
+  "https://threatactor.info/altoufan-team/",
+  "https://mallory.ai/actors/019cfdb2-d5ce-7a85-98c6-1ee5421d71a8",
+  "https://thedefensepost.com/2024/02/13/hackers-target-us-navy/"
+ ],
+ "Cyber Caliphate Army": [
+  "https://en.wikipedia.org/wiki/Islamic_State_Hacking_Division",
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=Sofacy,+APT+28,+Fancy+Bear,+Sednit",
+  "https://www.secnews.gr/en/101962/cyber-caliphate-isis-hakarei-lathos-google"
+ ],
+ "Demonsad": [
+  "https://pdfcoffee.com/thales-whoswho-cyberattack-pappdf-pdf-free.html",
+  "https://pastebin.com/UgFLP6XH",
+  "https://breach-hq.com/threat-actors"
+ ],
+ "Chuckling Squad": [
+  "https://pdfcoffee.com/thales-whoswho-cyberattack-pappdf-pdf-free.html",
+  "https://www.vice.com/en/article/nca-arrest-chuckling-squad-aqua-sim-swappers/",
+  "https://www.defendedge.com/the-community-that-spawned-notorious-threat-actors/"
+ ],
+ "Bax026": [
+  "https://www.crowdstrike.com/en-us/adversaries/frontline-jackal/",
+  "https://www.anomali.com/blog/the-10-week-silence-before-the-storm-irans-cyber-retaliation-gap-demands-immediate-action"
+ ],
+ "NSO Group": [
+  "https://delano.lu/article/nso-the-supplier-of-pegasus-spyware-is-changing-hands",
+  "https://www.techspot.com/news/110209-pegasus-creator-nso-group-reboots-under-new-ownership.html",
+  "https://summerlee.house.gov/sites/evo-subsites/summerlee.house.gov/files/evo-media-document/2026-05-06.lee-letter-to-commerce-re-nso-group.pdf"
+ ],
+ "UAC-0041": [
+  "https://mallory.ai/actors/019e61f7-ae78-7cb7-8f1a-a957047809d6",
+  "https://misp-galaxy.org/threat-actor/"
+ ],
+ "Lizard Squad": [
+  "https://en.wikipedia.org/wiki/Lizard_Squad",
+  "https://www.vice.com/en/article/inside-lizard-squad-twitter-psn-xbox-ddos-attack/"
+ ],
+ "Curious Jackal": [
+  "https://www.crowdstrike.com/en-us/adversaries/curious-jackal/",
+  "https://misp-galaxy.org/threat-actor/"
+ ],
+ "RedHack": [
+  "https://en.wikipedia.org/wiki/RedHack",
+  "https://www.crowdstrike.com/en-us/adversaries/crimson-jackal/",
+  "https://www.radware.com/cyberpedia/redhack/"
+ ],
+ "Blue Dragon": [
+  "https://pdfcoffee.com/thales-whoswho-cyberattack-pappdf-pdf-free.html",
+  "https://breach-hq.com/threat-actors"
+ ],
+ "Water Dybbuk": [
+  "https://www.trendmicro.com/en_us/research/23/b/what-socs-need-to-know-about-water-dybbuk.html",
+  "https://www.trendmicro.com/content/dam/trendmicro/global/en/research/23/what-socs-need-to-know-about-water-dybbuk-a-bec-actor-using-criminal-open-source-toolkits/iocs-what-socs-need-to-know-about-water-dybbuk-a-bec-actor-using-criminal-open-source-toolkits.txt"
+ ],
+ "Fallaga team": [
+  "https://www.securityweek.com/notepad-site-hacked-response-je-suis-charlie-edition/",
+  "https://www.bitdefender.com/en-us/blog/hotforsecurity/notepad-defaced-by-islamist-hackers-after-je-suis-charlie-edition",
+  "https://www.crowdstrike.com/en-us/adversaries/rebel-jackal/"
+ ],
+ "NullBulge": [
+  "https://www.sentinelone.com/labs/nullbulge-threat-actor-masquerades-as-hacktivist-group-rebelling-against-ai/",
+  "https://www.404media.co/man-who-hacked-disney-with-malicious-ai-tool-pleads-guilty/",
+  "https://agentbeam.com/blog/nullbulge-disney-ai-tool-felony-case"
+ ],
+ "APT 69420": [
+  "https://mallory.ai/stories/019e5fbe-2427-7d01-acf4-077d73247042",
+  "https://www.bankinfosecurity.com/swiss-national-accused-breaching-us-organizations-a-16217",
+  "https://www.404media.co/man-who-hacked-disney-with-malicious-ai-tool-pleads-guilty/"
+ ],
+ "Velvet Ant": [
+  "https://www.sygnia.co/blog/operation-highland-velvet-ant",
+  "https://www.bleepingcomputer.com/news/security/chinese-hackers-hijack-auth-flow-spy-on-isolated-network-for-a-decade/",
+  "https://threat.wiki/actors/velvet-ant/"
+ ],
+ "Telegram": [
+  "https://www.cl.cam.ac.uk/news/2026/08-17-stayin-alive-how-global/",
+  "https://nordlayer.com/blog/cybercrime-discussions-telegram-research/",
+  "https://aviatrix.ai/threat-research-center/telegram-darknet-market-2026-chinese-cybercrime/"
+ ],
+ "NoName": [
+  "https://brandefense.io/blog/hacktivist-ddos-claims-2026/",
+  "https://blog.checkpoint.com/exposure-management/noname05716-renews-opjapan/",
+  "https://hunt.io/threat-actors/noname057(16)",
+  "https://www.galaxywarden.com/blog/threat/noname"
+ ],
+ "SiegedSec": [
+  "https://dailydot.com/furry-hackers-sieged-sec-fbi-informant",
+  "https://www.starobserver.com.au/news/gay-furry-hackers-return-leak-info-from-alt-right-think-tank/231981",
+  "https://www.dexpose.io/hacktivist-groups/"
+ ],
+ "Cyber partisans": [
+  "https://therecord.media/hackers-ukraine-belarus-russia",
+  "https://en.wikipedia.org/wiki/Cyber_Partisans",
+  "https://by.cpartisans.org/en/about"
+ ],
+ "The Impact Team": [
+  "https://en.wikipedia.org/wiki/Ashley_Madison",
+  "https://www.theguardian.com/technology/2015/jul/20/ashley-madison-hack-attack-fraud"
+ ],
+ "The Shadow Brokers": [
+  "https://en.wikipedia.org/wiki/The_Shadow_Brokers",
+  "https://en.wikipedia.org/wiki/EternalBlue"
+ ],
+ "Sath-ı Müdafaa": [
+  "https://www.thehackernews.com/2016/12/ddos-attack-game.html",
+  "https://eugit.opencloud.lu/MISP/misp-galaxy/raw/commit/2d658a657779df6087ab92e61091614f5d894b22/clusters/threat-actor.json",
+  "https://secureresearch.com/threat-actors/sath-m-dafaa.html"
+ ],
+ "Lorian Synaro": [
+  "https://thenextweb.com/news/lorian-synaro-of-anonymous-explains-the-motive-behind-opsudan-and-opzimbabwe",
+  "https://pdfcoffee.com/thales-whoswho-cyberattack-pappdf-pdf-free.html",
+  "https://breach-hq.com/threat-actors"
+ ],
+ "EvilNominatus": [
+  "https://www.clearskysec.com/evilnominatus-ransomware/",
+  "https://www.clearskysec.com/wp-content/uploads/2022/04/EvilNominatus_Ransomware_7.4.22.pdf"
+ ],
+ "Gantengers Crew": [
+  "https://www.crowdstrike.com/en-us/adversaries/shifty-jackal/",
+  "https://www.defendedge.com/the-community-that-spawned-notorious-threat-actors/"
+ ],
+ "Lorec53": [
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=SaintBear,%20Lorec53",
+  "https://misp-galaxy.org/threat-actor/"
+ ],
+ "Z-Team": [
+  "https://www.bleepingcomputer.com/news/security/ukraine-says-russian-hacktivists-use-new-somnia-ransomware/",
+  "https://secureresearch.com/threat-actors/uac-0118.html",
+  "https://atlas.brandefense.io/threat-actors-database/uac-0118"
+ ],
+ "Molotov Jackal": [
+  "https://www.crowdstrike.com/en-us/adversaries/molotov-jackal/",
+  "https://en.wikipedia.org/wiki/Phineas_Fisher",
+  "https://www.axios.com/2019/11/18/phineas-fisher-hacktivism-corporate-secrets-leaks"
+ ],
+ "Radical Jackal": [
+  "https://www.larazon.es/sociedad/ataques-anonymous-espana-instituciones-empresas-partidos-politicos_20260222699af7b92f00a0468821b2d4.html",
+  "https://www.crowdstrike.com/en-us/adversaries/radical-jackal/",
+  "https://raw.githubusercontent.com/blackorbird/APT_REPORT/master/summary/2024/threat%20actor%20list%20from%20cs.csv"
+ ],
+ "Viking Jackal": [
+  "https://www.crowdstrike.com/en-us/adversaries/viking-jackal/",
+  "https://zenodo.org/records/16869733/files/Threat_Actor_Collection.csv?download=1"
+ ],
+ "Ictus Team": [
+  "https://www.crowdstrike.com/en-us/adversaries/intrepid-jackal/",
+  "https://industrialcyber.co/reports/forescout-reports-ot-threat-landscape-shift-as-hacktivists-nation-state-actors-target-critical-infrastructure/"
+ ],
+ "Festive Jackal": [
+  "https://www.crowdstrike.com/en-us/adversaries/festive-jackal/",
+  "https://raw.githubusercontent.com/blackorbird/APT_REPORT/master/summary/2024/threat%20actor%20list%20from%20cs.csv"
+ ],
+ "Anonymous Sudan": [
+  "https://www.crowdstrike.com/en-us/blog/anonymous-sudan-hacktivist-group-ddos-indictment/",
+  "https://mallory.ai/stories/019e5fc7-afc0-7088-bec0-f8db6e574c0b",
+  "https://www.zerofox.com/advisories/31121/"
+ ],
+ "Cyber Av3ngers": [
+  "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-097a",
+  "https://www.safebreach.com/blog/cisa-aa26-097a-iranian-plc-exploitation-safebreach-coverage/",
+  "https://www.kharon.com/brief/iran-war-cyberattacks-water-systems-cyberav3ngers",
+  "https://secureresearch.com/threat-actors/cyber-av3ngers.html"
+ ],
+ "CyberRoot": [
+  "https://harrigan.house.gov/media/in-the-news/techcrunch-group-bipartisan-lawmakers-ask-us-government-ban-several-hack-hire",
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/wisteria_tsunami",
+  "https://www.nextgov.com/cybersecurity/2026/09/lawmakers-ask-commerce-sanction-indian-firms-involved-mercenary-hacking/415874/"
+ ],
+ "Storm-1175": [
+  "https://www.microsoft.com/en-us/security/blog/2026/04/06/storm-1175-focuses-gaze-on-vulnerable-web-facing-assets-in-high-tempo-medusa-ransomware-operations/",
+  "https://www.bleepingcomputer.com/news/security/microsoft-links-medusa-ransomware-affiliate-to-zero-day-attacks/",
+  "https://breachnews.com/threat-actors/storm-1175/",
+  "https://mallory.ai/actors/019ab986-dc49-7a87-9b59-a83fa2223de9"
+ ],
+ "Integrity Technology Group": [
+  "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-281a",
+  "https://www.cisa.gov/news-events/news/cisa-fbi-nsa-and-international-partners-warn-china-based-cybersecurity-company-enabling-threat",
+  "https://www.ncsc.gov.uk/sites/default/files/2026-10/China-linked-malicious-actors-called-out-by-UK-and-international-partners-for-targeting-sensitive-data-globally_1.pdf"
+ ],
+ "888": [
+  "https://mallory.ai/actors/019b4d5f-0f3c-7953-b125-b1f33bda670b",
+  "https://www.crimson7.io/resources/blogs/accenture-888-azure-devops-pat-leak"
+ ],
+ "LazyScripter": [
+  "https://attack.mitre.org/groups/G0140/",
+  "https://www.bleepingcomputer.com/news/security/lazyscripter-hackers-target-airlines-with-remote-access-trojans/",
+  "https://www.securitymagazine.com/articles/94697-malwarebytes-unveils-a-new-apt-group-lazyscripter"
+ ],
+ "Gold Sahara": [
+  "https://ransomnews.com/ransomtracker/group/akira/",
+  "https://ransomwareedp.github.io/Mapping/groups/akira.html",
+  "https://blackpointcyber.com/wp-content/uploads/2024/09/Akira-Ransomware-Threat-Profile_Adversary-Pursuit-Group-Blackpoint-Cyber_2024Q3.pdf"
+ ],
+ "Cabassous": [
+  "https://mallory.ai/malware/019aed06-b250-7b61-be88-7590777b261a",
+  "https://mallory.ai/stories/019d8c4f-1bea-7f27-95e3-43654921e2a5",
+  "https://www.ckers.co.za/"
+ ],
+ "Notrobin": [
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/notrobin",
+  "https://mallory.ai/malware/019ae1a7-17ee-795f-8777-0ed0eb30de33"
+ ],
+ "Holy Souls": [
+  "https://www.ic3.gov/CSA/2024/241030.pdf",
+  "https://data.europa.eu/apps/eusanctionstracker/subjects/182107",
+  "https://www.crowdstrike.com/en-us/adversaries/haywire-kitten/",
+  "https://learn.microsoft.com/en-us/defender-xdr/microsoft-threat-actor-naming"
+ ],
+ "TA459": [
+  "https://attack.mitre.org/groups/G0062/",
+  "https://www.proofpoint.com/us/blog/threat-insight/above-fold-and-your-inbox-tracing-state-aligned-activity-targeting-journalists",
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=TA459"
+ ],
+ "TA570": [
+  "https://www.proofpoint.com/sites/default/files/misc/pfpt-us-threat-research-2023-05-12-cybercrime-experimentation.pdf",
+  "https://secureresearch.com/threat-actors/ta570.html",
+  "https://mallory.ai/actors/019ae026-f47c-7a75-a206-81a0474e83b7"
+ ],
+ "Red Foxtrot": [
+  "https://assets.recordedfuture.com/insikt-report-pdfs/2021/cta-2021-0616.pdf",
+  "https://mallory.ai/actors/019fbed2-8384-781d-b5ac-5e8a806cf3e1"
+ ],
+ "Masked Spider": [
+  "https://www.crowdstrike.com/en-us/adversaries/masked-spider/",
+  "https://www.huntress.com/threat-library/threat-actors/masked-spider",
+  "https://www.crowdstrike.com/en-us/global-threat-report/"
+ ],
+ "APT26": [
+  "https://www.crowdstrike.com/en-us/adversaries/turbine-panda/",
+  "https://mallory.ai/actors/019ab986-dc57-7404-95c2-8bbb89b0a505",
+  "https://apt.etda.or.th/cgi-bin/listgroups.cgi"
+ ],
+ "DEV-0343": [
+  "https://www.microsoft.com/en-us/security/security-insider/gray-sandstorm",
+  "https://radar.certfa.com/en/insights/actor/9b1d5961/",
+  "https://radar.certfa.com/en/threats/view/b63f9c2f/"
+ ],
+ "Buhtrap": [
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/buhtrap",
+  "https://malpedia.caad.fkie.fraunhofer.de/details/win.buhtrap"
+ ],
+ "Allanite": [
+  "https://attack.mitre.org/groups/G1000/",
+  "https://www.dragos.com/threat/allanite",
+  "https://secureresearch.com/threat-actors/allanite.html"
+ ],
+ "Blue Termite": [
+  "https://mallory.ai/actors/019cf98d-5f8c-73ba-a5bb-ca6f0040a8e6",
+  "https://mallory.ai/malware/01a001e3-7e94-7768-be3d-6d1170d57013",
+  "https://secureresearch.com/threat-actors/blue-termite.html"
+ ],
+ "BackdoorDiplomacy": [
+  "https://attack.mitre.org/groups/G0135/",
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=BackdoorDiplomacy"
+ ],
+ "Wadhrama": [
+  "https://www.microsoft.com/en-us/security/security-insider/threat-landscape/wine-tempest",
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/parinacota",
+  "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Ransom:Win32/Wadhrama"
+ ],
+ "Fxmsp": [
+  "https://www.justice.gov/usao-wdwa/pr/citizen-kazakhstan-known-fxmsp-charged-computer-fraud-wire-fraud-and-conspiracy-hacking",
+  "https://www.securityweek.com/threat-actor-sold-access-networks-135-organizations/",
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=Fxmsp"
+ ],
+ "Retefe Gang": [
+  "https://mallory.ai/malware/019aed06-b23f-71e7-badf-9b28919d8e45",
+  "https://unit42.paloaltonetworks.com/retefe-banking-trojan-targets-sweden-switzerland-and-japan/",
+  "https://malpedia.caad.fkie.fraunhofer.de/details/win.retefe"
+ ],
+ "Achilles": [
+  "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=Achilles&n=1",
+  "https://www.advanced-intel.com/blog/achilles-hacker-behind-attacks-on-military-shipbuilders-unicef-international-corporations"
+ ],
+ "Fishmaster": [
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/earth_lusca",
+  "https://attack.mitre.org/groups/G1006/",
+  "https://intel.threadlinqs.com/threat/TL-2026-0986"
+ ],
+ "Iron Group": [
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/rocke",
+  "https://attack.mitre.org/groups/G0106/"
+ ],
+ "Blackgear": [
+  "https://secureresearch.com/threat-actors/blackgear.html",
+  "https://www.securitystudies.info/cyber/actors/blackgear/"
+ ],
+ "Whitefly": [
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/whitefly",
+  "https://attack.mitre.org/groups/G0107/",
+  "https://attack.mitre.org/groups/G0103/"
+ ],
+ "SN Blackmeta": [
+  "https://www.newsweek.com/catastrophic-internet-archive-hack-hits-31-million-people-1966866",
+  "https://atlas.brandefense.io/threat-actors-database/sn-blackmeta",
+  "https://www.securitystudies.info/cyber/actors/blackmeta/"
+ ],
+ "Monti Gang": [
+  "https://www.darkreading.com/vulnerabilities-threats/monti-conti-ransomware-recycled-code",
+  "https://securityaffairs.com/165076/cyber-crime/monti-gang-wayne-memorial-hospital-pennsylvania.html"
+ ],
+ "Satanic": [
+  "https://cacm.acm.org/news/the-infamous-infostealer/",
+  "https://socradar.io/blog/twilio-sendgrid-breach/"
+ ],
+ "Ghostr": [
+  "https://www.group-ib.com/blog/the-cybercriminal-with-four-faces-revealing-group-ib-s-investigation-into-altdos-desorden-ghostr-and-0mid16b/",
+  "https://www.bleepingcomputer.com/news/security/suspected-desorden-hacker-arrested-for-breaching-90-organizations/",
+  "https://www.group-ib.com/top-investigations/operation-altdos/"
+ ],
+ "xenZen": [
+  "https://www.reuters.com/sustainability/boards-policy-regulation/star-health-hacker-says-they-sent-death-threats-bullets-india-executives-2025-05-09/",
+  "https://www.reuters.com/technology/cybersecurity/hacker-uses-telegram-chatbots-leak-data-top-indian-insurer-star-health-2024-09-20/"
+ ],
+ "Praying Mantis": [
+  "https://www.sygnia.co/threat-reports-and-advisories/praying-mantis-an-advanced-memory-resident-attack/",
+  "https://www.darkreading.com/cyberattacks-data-breaches/praying-mantis-threat-group-targeting-us-firms-in-sophisticated-attacks"
+ ],
+ "Gold Atmosphere": [
+  "https://www.sophos.com/en-us/threat-profiles/gold-atmosphere",
+  "https://mallory.ai/stories/01a00197-26cc-7790-b733-44fc5d4731a2",
+  "https://mallory.ai/actors/019ab986-dc52-7124-8241-d9a15382c2a3"
+ ],
+ "Gold Zodiac": [
+  "https://www.sophos.com/en-us/threat-profiles/gold-zodiac",
+  "https://www.ic3.gov/CSA/2026/261116.pdf",
+  "https://www.secure.com/news/gootloader-takedown"
+ ],
+ "Xe Group": [
+  "https://virusbulletin.com/uploads/pdf/conference/vb2025/papers/Sophistication-or-missed-opportunity-Analysing-XE-Groups-long-term-exploitation-of-zero-days-with-limited-impact.pdf",
+  "https://intezer.com/blog/xe-group-exploiting-zero-days",
+  "https://www.bleepingcomputer.com/news/security/xe-group-exposed-for-eight-years-of-hacking-credit-card-theft/"
+ ],
+ "LookBack": [
+  "https://www.proofpoint.com/us/blog/threat-insight/ta410-group-behind-lookback-attacks-against-us-utilities-sector-returns-new",
+  "https://mallory.ai/malware/019abbac-1209-7f3c-bfac-fc52aee83a0e",
+  "https://threatpost.com/espionage-group-utilities-spy-tool/156425/"
+ ],
+ "UNC2190": [
+  "https://cloud.google.com/blog/topics/threat-intelligence/sabbath-ransomware-affiliate",
+  "https://www.techtarget.com/cybersecurity/news/252510169/Hack-Sabbath-Elusive-new-ransomware-detected",
+  "https://misp-galaxy.org/tidal-campaigns/"
+ ],
+ "White Dev 140": [
+  "https://www.pwc.at/de/dienstleistungen/Cyber/2022-year-in-retrospect-report.pdf",
+  "https://breach-hq.com/threat-actors"
+ ],
+ "DEV-0448": [
+  "https://learn.microsoft.com/en-us/defender-xdr/microsoft-threat-actor-naming",
+  "https://breach-hq.com/threat-actors"
+ ],
+ "Vanadinite": [
+  "https://www.dragos.com/threat/vanadinite/",
+  "https://learn.microsoft.com/en-us/defender-xdr/microsoft-threat-actor-naming",
+  "https://mallory.ai/actors/019ab986-dbfa-773b-a3a4-8de6bda3fd33"
+ ],
+ "Silence": [
+  "https://attack.mitre.org/groups/G0091/",
+  "https://github.com/blackorbird/APT_REPORT/blob/master/summary/2024/threat%20actor%20list%20from%20cs.csv",
+  "https://mallory.ai/actors/019ab986-cb3a-7e77-bd18-9b52ea5d1a72"
+ ],
+ "EGoManiac": [
+  "https://www.sentinelone.com/labs/egomaniac-an-unscrupulous-turkish-nexus-threat-actor/",
+  "https://secureresearch.com/threat-actors/egomaniac.html"
+ ],
+ "Earth Bogle": [
+  "https://www.trendmicro.com/en_us/research/23/a/earth-bogle-campaigns-target-middle-east-with-geopolitical-lures.html",
+  "https://www.ncsc.gov.bh/en/alerts-advisories/threat-advisories/44.html"
+ ],
+ "DEV-0322": [
+  "https://www.microsoft.com/en-us/security/blog/2021/07/13/microsoft-discovers-threat-actor-targeting-solarwinds-serv-u-software-with-0-day-exploit/",
+  "https://www.microsoft.com/en-us/security/blog/2021/11/08/threat-actor-dev-0322-exploiting-zoho-manageengine-adselfservice-plus/",
+  "https://learn.microsoft.com/en-us/defender-xdr/microsoft-threat-actor-naming"
+ ],
+ "Watchdog": [
+  "https://malpedia.caad.fkie.fraunhofer.de/actor/watchdog",
+  "https://www.securitystudies.info/cyber/actors/watchdog/"
+ ],
+ "Evanescent Bat": [
+  "https://zenodo.org/records/16869733",
+  "https://breach-hq.com/threat-actors",
+  "https://www.securitystudies.info/cyber/actors/"
+ ],
+ "TwoSail Junk": [
+  "https://www.virusbulletin.com/conference/vb2020/abstracts/take-care-spyware-slipping-your-phones-through-operation-poisoned-news/",
+  "https://documents.trendmicro.com/assets/Tech-Brief-Operation-Poisoned-News-Hong-Kong-Users-Targeted-with-Mobile-Malware-via-Local-News-Links.pdf",
+  "https://secureresearch.com/threat-actors/twosail-junk.html"
+ ],
+ "Water Orthrus": [
+  "https://secureresearch.com/threat-actors/water-orthrus.html",
+  "https://mallory.ai/actors/019ab986-dc52-7124-8241-d9a15382c2a3",
+  "https://mallory.ai/stories/01a001ba-3182-73be-b6a1-cfc399b47eaf"
+ ],
+ "JuiceLedger": [
+  "https://www.sentinelone.com/labs/pypi-phishing-campaign-juiceledger-threat-actor-pivots-from-fake-apps-to-supply-chain-attacks/",
+  "https://secureresearch.com/threat-actors/juiceledger.html"
+ ],
+ "Black Atlas": [
+  "http://documents.trendmicro.com/assets/Operation_Black%20Atlas_Technical_Brief.pdf",
+  "https://securityaffairs.com/42464/cyber-crime/operation-black-atlas.html"
+ ],
+ "Nixploiter": [
+  "https://www.zerofox.com/advisories/36247/",
+  "https://www.crowdstrike.com/en-us/adversaries/veto-spider/",
+  "https://www.ckers.co.za/"
+ ],
+ "Blue Mockingbird": [
+  "https://attack.mitre.org/groups/G0108/",
+  "https://redcanary.com/blog/blue-mockingbird-cryptominer/"
+ ]
+}

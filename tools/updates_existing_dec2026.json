@@ -1,0 +1,193 @@
+{
+  "Akira": {
+    "status": "Disrupted",
+    "summary": "Russia-nexus ransomware-as-a-service that grew out of the Conti diaspora and became one of the three most active brands of 2025-2026. Brandefense tracks 1,580 confirmed victims on its leak site since April 2023, concentrated in the United States and in consulting and professional services. Akira relies on mass exploitation of Cisco, SonicWall and Fortinet VPN appliances that lack multi-factor authentication, exfiltrates through legitimate file-sharing services, and ships Windows alongside Rust-based Linux and ESXi encryptors. In December 2026 Operation Dystopia arrested a suspected infrastructure administrator in Romania and seized or disrupted more than 300 servers and domains.",
+    "addNotable": [
+      "Operation Dystopia: 12 countries plus Europol and Eurojust coordinated a takedown on 9 December 2026, announced on 14 December, arresting a suspect in Romania and seizing or disrupting more than 300 servers and domains",
+      "Law enforcement imaged over 750 servers, seized more than EUR 3 million in crypto and fiat currency, and sent over 1,650 victim notifications",
+      "Europol says Akira affected over 12,000 victims worldwide with losses above EUR 355 million, including EUR 224 million in ransoms paid since September 2025",
+      "The arrested suspect is a 25-year-old Ukrainian national accused of building and maintaining Akira's server infrastructure for about USD 15,000 a month",
+      "US prosecutors say Akira has attacked at least 1,830 US victims and extracted roughly USD 400 million in ransoms; court filings link it to Conti, Karakurt, Royal and SchoolBoys"
+    ],
+    "addSources": [
+      "https://www.justice.gov/opa/pr/us-and-foreign-partners-disrupt-one-worlds-largest-ransomware-networks",
+      "https://www.eurojust.europa.eu/news/targeted-action-against-akira-global-ransomware-threat",
+      "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+      "https://www.europol.europa.eu/media-press/newsroom/news/ransomware-group-akira-targeted-in-global-operation"
+    ]
+  },
+  "Chaos": {
+    "status": "Disrupted",
+    "summary": "Successor brand to the Royal and BlackSuit lineage, run by operators that researchers link back to the original Wizard Spider and Conti cluster and that recruit affiliates on the RAMP forum. It reuses Conti-derived encryptor code and callback-phishing tradecraft, and has widened to Windows, Linux, ESXi and NAS. Brandefense tracks 107 confirmed victims, 79 percent of them in the United States, and GalaxyWarden records 106 claimed incidents with activity to 16 November 2026. In November 2026 German police seized its dark-web leak and extortion sites under Operation Checkmate, and four suspected members were arrested in Ukraine.",
+    "addNotable": [
+      "Operation Checkmate: German police seized Chaos's dark-web leak and extortion sites in November 2026, announced on 8 December, and confirmed the operation is the same group as BlackSuit and Royal",
+      "Four suspects aged 24 to 34 were arrested in Ukraine; at least three more remain at large",
+      "German authorities estimate the group hit more than 670 victims worldwide, including 40 in Germany, caused about USD 370 million in damage and demanded more than USD 500 million",
+      "Ukrainian police said the gang used a custom platform with AI-generated voice messages to impersonate IT support and trick employees into sharing credentials",
+      "Chaos first appeared in February or March 2025 and continued operating after the July 2025 BlackSuit takedown"
+    ],
+    "addSources": [
+      "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+      "https://www.bleepingcomputer.com/news/security/ukraine-fbi-arrest-ransomware-gang-members-tied-to-40m-in-ransoms/",
+      "https://therecord.media/ukraine-ransomware-arrests-cyber"
+    ]
+  },
+  "Qilin": {
+    "addNotable": [
+      "December 2026: BimDefense counted 95 Qilin victims in the last 30 days and 1,362 over 12 months, ranking it the most active ransomware group it tracks",
+      "Claimed a breach of Uwharrie Capital, a North Carolina bank, on 18 December 2026",
+      "The suspected Qilin developer arrested in Germany after extradition from Japan has been linked to the 2024 Synnovis attack that contributed to a patient's death",
+      "Qilin affiliates have exploited a PAN-OS authentication bypass for initial access, according to 2026 reporting"
+    ],
+    "addSources": [
+      "https://www.americanbanker.com/news/ransomware-group-claims-files-from-north-carolina-bank",
+      "https://www.bimdefense.com/ransomware/qilin/",
+      "https://www.bitdefender.com/en-us/blog/hotforsecurity/qilin-ransomware-arrested-synnovis-patient-death"
+    ]
+  },
+  "The Gentlemen": {
+    "addNotable": [
+      "18 November 2026: listed NVIDIA on its leak site with a nine-day countdown; NVIDIA said it found no sign of compromise in its own systems and was investigating a third-party partner incident",
+      "8 December 2026: escalated the NVIDIA listing with claimed initial access and clearnet proof links; Hunt.io mapped the leak host to a live DcRat command-and-control server",
+      "SOCRadar linked an affiliate using modified Gentlemen encryptors and KryBit data-theft tools under the private brand Contracon; its exposed server held sessions for 238 FortiGate firewalls in 27 countries",
+      "GalaxyWarden added 125 attributed incidents between 26 November and 17 December 2026, taking the total to 1,356"
+    ],
+    "addSources": [
+      "https://www.bleepingcomputer.com/news/security/nvidia-investigating-gentlemen-ransomware-breach-claims/",
+      "https://hunt.io/blog/thegentlemen-nvidia-leak-host-dcrat-cluster",
+      "https://socradar.io/blog/contracon-ransomware-the-gentlemen-krybit/"
+    ]
+  },
+  "N0n": {
+    "addNotable": [
+      "17 December 2026: claimed Accenture as a victim, listing the Irish professional-services giant on its leak site",
+      "17 December 2026: also listed Amazon, claiming 102 million records; Amazon said it had not seen any breach",
+      "GalaxyWarden's count jumped from 462 to 762 attributed incidents between 25 November and 17 December 2026, a gain of 300",
+      "Bitdefender noted that November's industry-wide victim total falls below 1,100 once N0n's claimed victims are excluded"
+    ],
+    "addSources": [
+      "https://www.promptit.com/intel/accenture-n0n-ransomware/",
+      "https://www.techradar.com/pro/security/hackers-claim-they-stole-102-million-records-from-amazon-but-the-company-says-it-hasnt-seen-any-breaches",
+      "https://www.bitdefender.com/en-us/blog/businessinsights/bitdefender-threat-debrief-december-2026"
+    ]
+  },
+  "Inc Ransom": {
+    "addNotable": [
+      "17 November 2026: Kazakh national Roman Khlynovskiy, an alleged member of the '8-Digits Team' affiliated with INC and Lynx, was extradited from Italy to face US charges",
+      "Prosecutors say the 8-Digits Team conspiracy targeted hospitals, healthcare providers and schools in at least six states, boasted of 50 TB and more than 70 million health records, and issued over USD 500 million in ransom demands"
+    ],
+    "addSources": [
+      "https://www.justice.gov/opa/pr/alleged-member-8-digits-team-ransomware-group-extradited-italy-role-major-data-extortion",
+      "https://www.bleepingcomputer.com/news/security/alleged-inc-lynx-ransomware-affiliate-extradited-to-us-faces-27-years-in-prison/"
+    ]
+  },
+  "Lynx": {
+    "addNotable": [
+      "17 November 2026: Kazakh national Roman Khlynovskiy, an alleged member of the '8-Digits Team' affiliated with INC and Lynx, was extradited from Italy to face US charges",
+      "Prosecutors say the 8-Digits Team conspiracy targeted hospitals, healthcare providers and schools in at least six states, boasted of 50 TB and more than 70 million health records, and issued over USD 500 million in ransom demands"
+    ],
+    "addSources": [
+      "https://www.justice.gov/opa/pr/alleged-member-8-digits-team-ransomware-group-extradited-italy-role-major-data-extortion",
+      "https://www.bleepingcomputer.com/news/security/alleged-inc-lynx-ransomware-affiliate-extradited-to-us-faces-27-years-in-prison/"
+    ]
+  },
+  "Evasive Panda": {
+    "addAliases": [
+      "StormBamboo",
+      "Daggerfly"
+    ],
+    "lastSeen": "Sep 2026",
+    "lastSeenPrecision": "verified",
+    "summary": "A China-nexus espionage actor, also tracked as StormBamboo, Daggerfly and Bronze Highland, that targets Tibetan, Uyghur and other diaspora communities and organisations connected to China. It has used spear-phishing lures impersonating the United Nations, the European Union and academic institutions, and in 2026 exploited the Nepal-Tibet floods with emails sent from a compromised Bagmati provincial government account to more than 200 Tibetan and Nepalese targets. That campaign delivered the HEADACHE loader and the open-source Sliver implant, alongside VSHELL and NIMPLANT backdoors used in other 2026 operations.",
+    "addNotable": [
+      "December 2026: Volexity detailed a September 2026 campaign that exploited the Nepal-Tibet floods, using a compromised Bagmati Provincial Government email to target more than 200 Tibetan and Nepalese organisations",
+      "Delivered the HEADACHE loader and the open-source Sliver implant through compromised Indian government websites",
+      "Other 2026 operations used VSHELL and NIMPLANT backdoors and impersonated the Office of the Dalai Lama and Taiwanese government email accounts",
+      "Also tracked as StormBamboo, Daggerfly and Bronze Highland; active for more than a decade targeting the groups China calls the 'Five Poisons'"
+    ],
+    "addSources": [
+      "https://www.volexity.com/blog/2026/12/10/stormbamboo-exploits-a-disaster-in-nepal-for-targeted-spear-phishing/",
+      "https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans",
+      "https://www.thaicert.or.th/en/2026/12/14/stormbamboo-uses-nepal-tibet-floods-in-spear-phishing-campaign-to-deliver-sliver-malware/"
+    ]
+  },
+  "Cyber Av3ngers": {
+    "addNotable": [
+      "14 December 2026: the EU Council sanctioned the Shahid Kaveh unit, IRGC-CEC head Hamid Reza Lashgarian and officers Reza Salarvand and Mahdi Lashgarian for cyber-attacks on France and the EU",
+      "The EU says Shahid Kaveh disrupted refrigeration systems at about 700 supermarkets in France and attacked small hydroelectric installations, causing stock losses and at least 15 fires",
+      "With these listings the EU's horizontal cyber-sanctions regime covers 30 individuals and 13 entities"
+    ],
+    "addSources": [
+      "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/cyber-attacks-council-lists-four-iranian-individuals-and-entity-over-recent-hacks-against-france-and-the-eu/",
+      "https://www.aljazeera.com/news/2026/12/14/eu-imposes-new-sanctions-on-iran-citing-supermarket-hacks",
+      "https://www.reuters.com/world/middle-east/eu-adopts-sanctions-against-iran-over-french-supermarket-cyber-attack-2026-12-14/"
+    ]
+  },
+  "8BASE": {
+    "addNotable": [
+      "17 December 2026: Swiss federal prosecutors indicted two Russian nationals over 8Base ransomware attacks on Swiss companies; both defendants admitted the crimes, according to Swiss and wire reporting"
+    ],
+    "addSources": [
+      "https://www.reuters.com/legal/government/switzerland-indicts-two-russians-over-cyberattacks-companies-2026-12-17/",
+      "https://cypro.co.uk/insights/cyber-bulletins/8base-ransomware-suspects-indicted-in-switzerland/"
+    ]
+  },
+  "SilentRansomGroup": {
+    "addAliases": [
+      "LeakedData",
+      "Leakeddata"
+    ],
+    "addNotable": [
+      "Its leak site now trades as LeakedData on business-data-leaks.com, the DLS that RansomLook and Ransomware.live attribute to Silent Ransom Group",
+      "Leak-site posting continued through December 2026, still concentrated in US legal and professional-services victims (about 48 percent)"
+    ],
+    "addSources": [
+      "https://www.ransomlook.io/group/Leakeddata",
+      "https://research.therenoproject.org/groups/silentransom",
+      "https://cloud.google.com/blog/topics/threat-intelligence/targeted-campaign-us-law-firms/"
+    ]
+  },
+  "KryBit": {
+    "addNotable": [
+      "SOCRadar's December 2026 Contracon research linked a private affiliate brand to KryBit data-theft tools and modified The Gentlemen encryptors",
+      "CISA reported in December 2026 that CVE-2023-20867, a VMware Tools authentication bypass, is now used in ransomware attacks; SOCRadar links that exploitation to Contracon affiliates"
+    ],
+    "addSources": [
+      "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+      "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+      "https://socradar.io/blog/contracon-ransomware-the-gentlemen-krybit/"
+    ]
+  },
+  "Bavacai": {
+    "summary": "Double-extortion ransomware operator that first posted victims in May 2026 and concentrates on manufacturing, industrial and Canadian public-sector targets. It encrypts files and threatens publication on a public leak site. GalaxyWarden and Brandefense both record 292 attributed incidents with activity to 19 December 2026, a sharp jump from the 28 victims tracked in June 2026 when the brand was still small. Visibility comes from leak-site postings rather than technical reporting, marking it as one of the faster-scaling new entrants of 2026.",
+    "setNotable": [
+      "First listed on 5 May 2026 and grew from 28 victims in June 2026 to 292 by 19 December 2026",
+      "GalaxyWarden and Brandefense both record 292 confirmed victims, a large December jump for a small brand",
+      "Claims include Canadian organisations, among them a federal government department",
+      "Double extortion with file encryption plus leak-site publication threats",
+      "12 industrial claims in Q2 2026 (Dragos) and continuing leak-site activity into December 2026"
+    ],
+    "addSources": [
+      "https://www.galaxywarden.com/blog/threat/bavacai"
+    ]
+  },
+  "Monti Gang": {
+    "addNotable": [
+      "GalaxyWarden logs 110 attributed incidents across 20 countries, with leak-site activity continuing into May 2025",
+      "Rebuilt a new Linux variant in 2023 with significantly less Conti code similarity and experimented with an affiliate model"
+    ],
+    "addSources": [
+      "https://www.galaxywarden.com/blog/threat/monti",
+      "https://www.ransomware.live/group/monti",
+      "https://atlas.brandefense.io/ransomware-intelligence/groups/monti"
+    ]
+  },
+  "Riddle Spider": {
+    "addSources": [
+      "https://www.galaxywarden.com/blog/threat/avaddon",
+      "https://www.ransomware.live/group/avaddon",
+      "https://atlas.brandefense.io/ransomware-intelligence/groups/avaddon"
+    ],
+    "summary": "Riddle Spider is CrowdStrike's name for the criminal operation behind Avaddon ransomware, which came into operation around June 2020 as a ransomware-as-a-service advertised on underground forums on a 65 to 35 split between the affiliate distributing the code and the operator. Customers distributed Avaddon through spam and stolen remote-access credentials. The operation drew public attention after the Colonial Pipeline disruption and the DarkSide leak site pushed rival operators to post blanket forum bans on Avaddon marketing. Avaddon shut down in June 2021 and released 2,934 decryption keys, though GalaxyWarden still logs victim claims attributed to the brand until September 2021."
+  }
+}

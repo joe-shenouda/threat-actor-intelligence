@@ -1,0 +1,21 @@
+VERIFICATION RECEIPT - Threat Actor Intelligence Platform (December 2026 refresh)
+==============================================================================
+Written 2026-12-19 15:01:47 West-Europa (standaardtijd)
+
+  intel-data.json                1491870 bytes  sha256 587c516c173778f8dcdb2c75adeb9ccbe26b92e2f5512f6d5076e06ec8700d23
+  index.html                       61840 bytes  sha256 c71330ff3c06a4af907c2d4030918809a56e59f480c8c0b566e01be5263dc34c
+
+  records                 : 766
+  logged incidents        : 33,352
+  actor types             : 13
+  origin countries        : 44
+  verified last-seen      : 427
+  active groups           : 284
+  high sophistication     : 281
+  new operations added    : 26
+  existing re-based       : 26
+  existing enriched       : 15
+  unique cited URLs       : 1806
+  dated refresh notices   : 1 (hero banner only)
+
+  validator    exit 0  |  idempotence    exit 0  |  live matches local: True

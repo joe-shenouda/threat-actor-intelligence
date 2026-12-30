@@ -1,0 +1,834 @@
+[
+  {
+    "id": "2027 Dataleaks-815",
+    "name": "2027 Dataleaks",
+    "aliases": [
+      "2027 Dataleaks",
+      "2027-dataleaks"
+    ],
+    "origin": "Unknown",
+    "type": "Ransomware Gang",
+    "sophistication": "Mid",
+    "incidents": 117,
+    "status": "Active",
+    "firstSeen": "Dec 2026",
+    "targets": "Consulting and professional services, healthcare, technology, financial services and retail; United States, United Kingdom and Australia-weighted",
+    "summary": "Emerging extortion group that opened its leak site in December 2026 and claimed 117 victims within its first two weeks, unusually fast for a new brand, so its claims should be treated with caution until independently verified. GalaxyWarden and Brandefense both log 117 confirmed victims between 6 and 18 December 2026. Consulting and professional services account for about 39 percent of postings and healthcare another 29 percent, with the United States, United Kingdom and Australia the most affected countries. Early claims include IQVIA and Knights plc.",
+    "notable": [
+      "First leak-site posts appeared on 6 December 2026 and reached 117 confirmed victims by 18 December",
+      "Consulting and professional services (about 39 percent) and healthcare (about 29 percent) dominate the victim list",
+      "Victims concentrated in the United States (about 34 percent), the United Kingdom (17 percent) and Australia (15 percent) across 19 countries",
+      "Claims posted on 18 December 2026 include IQVIA and Knights plc",
+      "Operation is only weeks old; claims are unverified and the brand may be an opportunistic or copycat entry"
+    ],
+    "lastSeen": "Dec 2026",
+    "lastSeenPrecision": "verified",
+    "sources": [
+      "https://www.galaxywarden.com/blog/threat/2027dataleaks",
+      "https://www.ransomware.live/group/2027%20Dataleaks",
+      "https://atlas.brandefense.io/ransomware-intelligence/groups/2027-dataleaks",
+      "https://ransomware.live/recent"
+    ]
+  },
+  {
+    "id": "APT73-816",
+    "name": "APT73",
+    "aliases": [
+      "APT73",
+      "Bashe",
+      "Eraleign",
+      "Group_APT73",
+      "APT73 Ransomware"
+    ],
+    "origin": "Unknown",
+    "type": "Ransomware Gang",
+    "sophistication": "Mid",
+    "incidents": 157,
+    "status": "Active",
+    "firstSeen": "Apr 2024",
+    "targets": "Professional services, technology, financial services and government; United States and United Kingdom-weighted",
+    "summary": "Ransomware and extortion group that appeared in April 2024 calling itself an APT, a label researchers dispute; much of the early public information about it surfaced through LockBit's leak-site ecosystem. Also tracked as Bashe and Eraleign, it runs a leak site and affiliate operation that claimed 160 confirmed victims on Brandefense as of 19 December 2026 and 157 on GalaxyWarden. Professional services and technology make up about a third of victims, spread across 49 countries with the United States, United Kingdom, Brazil, France and Germany most affected.",
+    "notable": [
+      "Emerged in mid-April 2024 and markets itself as 'APT73'; researchers treat the APT label as marketing rather than tradecraft",
+      "Also tracked as Bashe, Eraleign and Group_APT73",
+      "157 incidents on GalaxyWarden and 160 confirmed victims on Brandefense as of 19 December 2026",
+      "Professional services (20 percent) and technology (17 percent) are the leading sectors; victims span 49 countries",
+      "Last recorded leak-site activity 30 November 2026"
+    ],
+    "lastSeen": "Nov 2026",
+    "lastSeenPrecision": "verified",
+    "sources": [
+      "https://www.galaxywarden.com/blog/threat/apt73",
+      "https://www.ransomware.live/group/apt73",
+      "https://atlas.brandefense.io/ransomware-intelligence/groups/apt73"
+    ]
+  },
+  {
+    "id": "Arcus Media-817",
+    "name": "Arcus Media",
+    "aliases": [
+      "Arcus Media",
+      "Arcusmedia"
+    ],
+    "origin": "Unknown",
+    "type": "Ransomware Gang",
+    "sophistication": "Mid",
+    "incidents": 117,
+    "status": "Active",
+    "firstSeen": "May 2024",
+    "targets": "Professional services, technology, manufacturing, transport and agriculture; Brazil-weighted, then the United States and Spain",
+    "summary": "Ransomware-as-a-service operation that emerged in May 2024 and runs a referral-vetted affiliate programme with double-extortion payloads using ChaCha20 and RSA-2048 encryption. Brandefense counts 124 confirmed victims and GalaxyWarden 117, with Brazil the most targeted country ahead of the United States and Spain. Professional services, technology and manufacturing make up the bulk of victims. Posting slowed after its 2026 peak, with the last leak-site activity recorded on 9 October 2026, but the brand remains registered as active.",
+    "notable": [
+      "Launched in May 2024 with a referral-based affiliate vetting process",
+      "Double extortion using ChaCha20 and RSA-2048 encryption",
+      "Brazil is the most targeted country (about 19 percent), ahead of the United States and Spain",
+      "Professional services (24 percent), technology (21 percent) and manufacturing (12 percent) lead the victim sectors",
+      "Last leak-site activity 9 October 2026; 117 incidents recorded on GalaxyWarden"
+    ],
+    "lastSeen": "Oct 2026",
+    "lastSeenPrecision": "verified",
+    "sources": [
+      "https://www.galaxywarden.com/blog/threat/arcusmedia",
+      "https://www.ransomware.live/group/arcusmedia",
+      "https://atlas.brandefense.io/ransomware-intelligence/groups/arcusmedia"
+    ]
+  },
+  {
+    "id": "Cloak-818",
+    "name": "Cloak",
+    "aliases": [
+      "Cloak",
+      "Cloak RaaS"
+    ],
+    "origin": "Unknown",
+    "type": "Ransomware Gang",
+    "sophistication": "Mid",
+    "incidents": 175,
+    "status": "Active",
+    "firstSeen": "Aug 2023",
+    "targets": "Small and mid-sized organisations in manufacturing, healthcare, education and government; Europe (especially Germany) and the United States",
+    "summary": "Ransomware-as-a-service brand active since late 2022 that specialises in small and mid-sized enterprises in Europe, above all Germany, across manufacturing, healthcare, education and government, before expanding into North America and Asia. It recruits through initial-access brokers and malvertising and runs a leak site whose confirmed victim count reached 152 to 175 depending on the tracker. GalaxyWarden records 175 attributed incidents with activity to 19 November 2026. Cloak is assessed as a mid-tier affiliate operation rather than a tier-one brand.",
+    "notable": [
+      "Active since late 2022, with a strong small-and-mid-market focus in Germany and wider Europe",
+      "Initial access is obtained through initial-access brokers and malvertising",
+      "Manufacturing, healthcare, education and government are the core target sectors",
+      "Germany (about 23 percent) and the United States (about 25 percent) are the leading victim countries",
+      "GalaxyWarden records 175 incidents with last leak-site activity on 19 November 2026"
+    ],
+    "lastSeen": "Nov 2026",
+    "lastSeenPrecision": "verified",
+    "sources": [
+      "https://www.galaxywarden.com/blog/threat/cloak",
+      "https://www.ransomware.live/group/cloak",
+      "https://atlas.brandefense.io/ransomware-intelligence/groups/cloak",
+      "https://cybercrime.works/groups/cloak"
+    ]
+  },
+  {
+    "id": "Coinbase Cartel-819",
+    "name": "Coinbase Cartel",
+    "aliases": [
+      "Coinbase Cartel",
+      "CoinbaseCartel",
+      "coinbasecartel",
+      "Storm-2981"
+    ],
+    "origin": "Unknown",
+    "type": "Data Extortion",
+    "sophistication": "Mid",
+    "incidents": 213,
+    "status": "Active",
+    "firstSeen": "Sep 2025",
+    "targets": "Technology, professional services, manufacturing, retail and financial services; United States-weighted",
+    "summary": "Financially motivated data-extortion crew first observed in September 2025 that operates a high-volume leak site and states it does not encrypt victim systems, focusing purely on data theft and publication pressure. Microsoft tracks it as Storm-2981. GalaxyWarden records 213 attributed incidents and Intrinsec counted more than 140 victims by mid-2026, with technology and professional services the leading sectors and the United States the most targeted country. Posting paused after 24 August 2026, though the leak site remains online.",
+    "notable": [
+      "Data-extortion only: no system encryption or operational disruption in its operations",
+      "First observed September 2025 and tracked by Microsoft as Storm-2981",
+      "213 incidents recorded on GalaxyWarden; Intrinsec counted more than 140 victims by mid-2026",
+      "Technology (30 percent), professional services (14 percent) and manufacturing (12 percent) lead the victim profile",
+      "Last leak-site activity 24 August 2026, with the group inactive since"
+    ],
+    "lastSeen": "Aug 2026",
+    "lastSeenPrecision": "verified",
+    "sources": [
+      "https://www.galaxywarden.com/blog/threat/coinbasecartel",
+      "https://www.ransomware.live/group/coinbasecartel",
+      "https://atlas.brandefense.io/ransomware-intelligence/groups/coinbasecartel",
+      "https://www.fortiguard.com/threat-actor/6386/coinbase-cartel-ransomware"
+    ]
+  },
+  {
+    "id": "DevMan-820",
+    "name": "DevMan",
+    "aliases": [
+      "DevMan",
+      "Devman",
+      "Devman 2.0"
+    ],
+    "origin": "Unknown",
+    "type": "Ransomware Gang",
+    "sophistication": "Mid",
+    "incidents": 183,
+    "status": "Active",
+    "firstSeen": "Jun 2023",
+    "targets": "Technology, healthcare, financial services, government and retail; United States-weighted",
+    "summary": "Ransomware operation first listed in June 2023 that ransomware.live describes as a former RansomHub and INC Ransom affiliate now running its own brand. Brandefense counts 147 confirmed victims and GalaxyWarden 183 attributed incidents, with technology, healthcare and financial services the leading sectors and the United States by far the largest victim country. Posting slowed after early 2026, with the last recorded leak-site activity in March 2026.",
+    "notable": [
+      "First recorded in June 2023; described as a former RansomHub and INC Ransom affiliate",
+      "183 incidents recorded on GalaxyWarden and 147 confirmed victims on Brandefense",
+      "Technology (17 percent), healthcare (15 percent) and financial services (9 percent) are the main sectors",
+      "The United States accounts for about a quarter of victims, with activity across 39 countries",
+      "No leak-site activity recorded since March 2026"
+    ],
+    "lastSeen": "Mar 2026",
+    "lastSeenPrecision": "verified",
+    "sources": [
+      "https://www.galaxywarden.com/blog/threat/devman",
+      "https://www.ransomware.live/group/devman",
+      "https://atlas.brandefense.io/ransomware-intelligence/groups/devman"
+    ]
+  },
+  {
+    "id": "Dire Wolf-821",
+    "name": "Dire Wolf",
+    "aliases": [
+      "Dire Wolf",
+      "DireWolf",
+      "DireWolf",
+      "Direwolf"
+    ],
+    "origin": "Unknown",
+    "type": "Ransomware Gang",
+    "sophistication": "Mid",
+    "incidents": 150,
+    "status": "Active",
+    "firstSeen": "Apr 2025",
+    "targets": "Technology, professional services, healthcare and manufacturing; United States, Malaysia and Brazil among 37 countries",
+    "summary": "Human-operated ransomware group first documented in May 2025 that uses Golang payloads and Curve25519/ChaCha20 encryption against technology, professional-services, healthcare and manufacturing targets. Reporting describes a tight core team rather than a broad affiliate programme, with ransom demands reaching about 500,000 US dollars. Brandefense counts 147 confirmed victims and GalaxyWarden 150 incidents across 37 countries; the United States leads, followed by Malaysia, Brazil and Thailand. Activity was still current at the end of November 2026.",
+    "notable": [
+      "First documented in May 2025; runs Golang payloads with Curve25519 and ChaCha20 encryption",
+      "Operated by a tight core team rather than a wide affiliate programme, with demands up to about 500,000 US dollars",
+      "Technology (17 percent), professional services (15 percent), healthcare (15 percent) and manufacturing (13 percent) lead",
+      "Victims recorded across 37 countries, led by the United States, Malaysia, Brazil and Thailand",
+      "Last leak-site activity 27 November 2026; 150 incidents recorded on GalaxyWarden"
+    ],
+    "lastSeen": "Nov 2026",
+    "lastSeenPrecision": "verified",
+    "sources": [
+      "https://www.galaxywarden.com/blog/threat/direwolf",
+      "https://www.ransomware.live/group/direwolf",
+      "https://atlas.brandefense.io/ransomware-intelligence/groups/direwolf"
+    ]
+  },
+  {
+    "id": "FunkSec-822",
+    "name": "FunkSec",
+    "aliases": [
+      "FunkSec",
+      "Funksec"
+    ],
+    "origin": "Unknown",
+    "type": "Ransomware Gang",
+    "sophistication": "Mid",
+    "incidents": 170,
+    "status": "Dormant",
+    "firstSeen": "Dec 2024",
+    "targets": "Government, technology, professional services, education and retail; India and the United States-weighted",
+    "summary": "AI-assisted ransomware-as-a-service group that launched its leak site in December 2024 and claimed more than 85 victims that month, out-posting every other tracked brand while charging unusually low ransoms. Check Point and Bitdefender documented its use of generative AI to lower the technical bar for affiliates and its ties to hacktivist-style publicity. Brandefense counts 159 confirmed victims and GalaxyWarden 170 attributed incidents, with technology, government and professional services the leading sectors. Posting stopped in mid-2025 and the operation has been dormant for more than a year.",
+    "notable": [
+      "Leak site launched in December 2024 and claimed more than 85 victims in its first month",
+      "Check Point and Bitdefender documented heavy use of AI tooling and unusually low ransom demands",
+      "Technology (26 percent), government (15 percent) and professional services (13 percent) are the main sectors",
+      "GalaxyWarden records 170 incidents; Brandefense counts 159 confirmed victims",
+      "No leak-site activity since June 2025; dormant for more than a year"
+    ],
+    "lastSeen": "Jun 2025",
+    "lastSeenPrecision": "verified",
+    "sources": [
+      "https://www.galaxywarden.com/blog/threat/funksec",
+      "https://www.ransomware.live/group/funksec",
+      "https://atlas.brandefense.io/ransomware-intelligence/groups/funksec",
+      "https://research.checkpoint.com/2025/funksec-alleged-top-ransomware-group-powered-by-ai/",
+      "https://www.bitdefender.com/en-us/blog/businessinsights/funksec-an-ai-centric-and-affiliate-powered-ransomware-group"
+    ]
+  },
+  {
+    "id": "Genesis-823",
+    "name": "Genesis",
+    "aliases": [
+      "Genesis",
+      "Genesis Ransomware"
+    ],
+    "origin": "Unknown",
+    "type": "Ransomware Gang",
+    "sophistication": "Mid",
+    "incidents": 147,
+    "status": "Active",
+    "firstSeen": "Sep 2025",
+    "targets": "Healthcare, professional services, manufacturing, technology and financial services; United States-heavy",
+    "summary": "Emerging ransomware group first observed in late 2025 that targets small and mid-sized US organisations with double-extortion tactics centred on data exfiltration and public leaking. Brandefense counts 140 confirmed victims and GalaxyWarden 147 attributed incidents, with the United States accounting for more than 80 percent and healthcare, professional services and manufacturing the leading sectors. Posting remained current in mid-December 2026, with the last recorded leak-site activity on 17 December.",
+    "notable": [
+      "First observed in late 2025; 140 confirmed victims on Brandefense as of 18 December 2026",
+      "Targets small and mid-sized US organisations with double-extortion data theft and leak-site pressure",
+      "Healthcare (about 20 percent), professional services (24 percent) and manufacturing (14 percent) lead",
+      "The United States accounts for more than 80 percent of victims, with a small tail in Europe and Asia",
+      "Last leak-site activity 17 December 2026; 147 incidents recorded on GalaxyWarden"
+    ],
+    "lastSeen": "Dec 2026",
+    "lastSeenPrecision": "verified",
+    "sources": [
+      "https://www.galaxywarden.com/blog/threat/genesis",
+      "https://www.ransomware.live/group/genesis",
+      "https://atlas.brandefense.io/ransomware-intelligence/groups/genesis"
+    ]
+  },
+  {
+    "id": "Malas-824",
+    "name": "Malas",
+    "aliases": [
+      "Malas",
+      "Malas Ransomware"
+    ],
+    "origin": "Unknown",
+    "type": "Ransomware Gang",
+    "sophistication": "Mid",
+    "incidents": 144,
+    "status": "Dormant",
+    "firstSeen": "Apr 2023",
+    "targets": "Professional services, manufacturing, technology and retail; limited victim geography",
+    "summary": "Little-documented ransomware operation that surfaced in April 2023 and ran a short campaign before going quiet within weeks. GalaxyWarden records 144 attributed incidents and Brandefense 123, overwhelmingly concentrated in professional services, manufacturing and technology, yet public reporting on its tooling, operators and victims remains thin. The last recorded leak-site activity was in April 2023, making Malas one of the shorter-lived brands in the dataset rather than an established operation.",
+    "notable": [
+      "First recorded in April 2023 and inactive within weeks",
+      "GalaxyWarden records 144 attributed incidents; Brandefense counts 123",
+      "Professional services (31 percent), manufacturing (21 percent) and technology (18 percent) dominate the victim profile",
+      "Public reporting on its tooling, members and affiliation is scarce",
+      "No leak-site activity since April 2023"
+    ],
+    "lastSeen": "Apr 2023",
+    "lastSeenPrecision": "verified",
+    "sources": [
+      "https://www.galaxywarden.com/blog/threat/malas",
+      "https://www.ransomware.live/group/malas",
+      "https://atlas.brandefense.io/ransomware-intelligence/groups/malas"
+    ]
+  },
+  {
+    "id": "MedusaLocker-825",
+    "name": "MedusaLocker",
+    "aliases": [
+      "MedusaLocker",
+      "Medusalocker",
+      "Meduzalocker",
+      "Medusa Locker"
+    ],
+    "origin": "Unknown",
+    "type": "Ransomware Gang",
+    "sophistication": "Mid",
+    "incidents": 267,
+    "status": "Active",
+    "firstSeen": "2019",
+    "targets": "Manufacturing, technology, professional services, education, financial services and healthcare; United States and Europe",
+    "summary": "Ransomware family active since 2019 and run as a ransomware-as-a-service operation that typically gains access through internet-exposed Remote Desktop Protocol services. GalaxyWarden records 267 attributed incidents with activity to 18 December 2026. The brand staged an unusually large surge in December 2026: ransomware.live logged 223 MedusaLocker victims in seven days and stopped displaying the new postings, while ExposureDrift counted 258 listings in 90 days against 26 in the preceding period. Manufacturing, technology and professional services are its main target sectors.",
+    "notable": [
+      "Active since 2019 as a ransomware-as-a-service operation, most often entering through exposed RDP",
+      "267 attributed incidents recorded on GalaxyWarden, with activity to 18 December 2026",
+      "December 2026 surge: ransomware.live logged 223 victims in seven days and temporarily stopped publishing new postings",
+      "ExposureDrift recorded 258 listings in the last 90 days against 26 in the prior 90-day window",
+      "Manufacturing (15 percent), technology (15 percent) and professional services (11 percent) lead the victim sectors",
+      "Not to be confused with the separate Medusa ransomware group"
+    ],
+    "lastSeen": "Dec 2026",
+    "lastSeenPrecision": "verified",
+    "sources": [
+      "https://www.galaxywarden.com/blog/threat/medusalocker",
+      "https://www.ransomware.live/group/medusalocker",
+      "https://atlas.brandefense.io/ransomware-intelligence/groups/medusalocker",
+      "https://tracker.exposuredrift.com/groups/medusalocker",
+      "https://offset7.com/en/ransomware-groups/medusalocker"
+    ]
+  },
+  {
+    "id": "Nova-826",
+    "name": "Nova",
+    "aliases": [
+      "Nova",
+      "RALord",
+      "Ralord",
+      "Nova Ransomware"
+    ],
+    "origin": "Unknown",
+    "type": "Ransomware Gang",
+    "sophistication": "Mid",
+    "incidents": 180,
+    "status": "Active",
+    "firstSeen": "Mar 2025",
+    "targets": "Technology, manufacturing, healthcare, education and professional services; United States, Brazil and France-weighted",
+    "summary": "Ransomware-as-a-service group that first appeared as RALord in March 2025 and rebranded to Nova, running double-extortion operations with encryptors and leak-site pressure. GalaxyWarden records 180 attributed incidents and Brandefense 171 confirmed victims, most recently active on 25 July 2026. Technology, manufacturing, healthcare and education account for about 64 percent of victims across 44 countries, with the United States, Brazil and France the most affected. No activity has been recorded since late July 2026.",
+    "notable": [
+      "Operated as RALord before rebranding to Nova",
+      "GalaxyWarden records 180 attributed incidents; Brandefense counts 171 confirmed victims",
+      "Technology (24 percent), manufacturing (19 percent), healthcare (11 percent) and education (10 percent) lead the victim profile",
+      "Victims spread across 44 countries, headed by the United States, Brazil and France",
+      "No leak-site activity since 25 July 2026"
+    ],
+    "lastSeen": "Jul 2026",
+    "lastSeenPrecision": "verified",
+    "sources": [
+      "https://www.galaxywarden.com/blog/threat/nova",
+      "https://www.ransomware.live/group/nova",
+      "https://atlas.brandefense.io/ransomware-intelligence/groups/nova"
+    ]
+  },
+  {
+    "id": "PayoutsKing-827",
+    "name": "PayoutsKing",
+    "aliases": [
+      "PayoutsKing",
+      "Payoutsking",
+      "Payouts King",
+      "PayoutsKing Ransomware"
+    ],
+    "origin": "Unknown",
+    "type": "Ransomware Gang",
+    "sophistication": "Mid",
+    "incidents": 138,
+    "status": "Active",
+    "firstSeen": "Jun 2025",
+    "targets": "Manufacturing, professional services, technology and healthcare; United States-heavy with Germany and the United Kingdom",
+    "summary": "Ransomware group tracked since mid-2025 that uses standard double-extortion tactics against a broad industrial and services base. Named victims include Del Monte Foods and V. FRAAS. GalaxyWarden records 138 attributed incidents with activity to 18 December 2026, while Brandefense counts 87 confirmed victims, reflecting how trackers differ on the same leak site. Manufacturing is the top sector at about 23 percent and the United States accounts for roughly two thirds of victims, followed by Germany, the United Kingdom and Italy.",
+    "notable": [
+      "Tracked since June 2025; victims span the US, UK, Germany, Italy and Ireland",
+      "Named victims include Del Monte Foods and V. FRAAS",
+      "GalaxyWarden records 138 incidents with activity to 18 December 2026; Brandefense counts 87",
+      "Manufacturing (23 percent) and professional services (9 percent) are the leading sectors",
+      "Standard double extortion through a public leak site"
+    ],
+    "lastSeen": "Dec 2026",
+    "lastSeenPrecision": "verified",
+    "sources": [
+      "https://www.galaxywarden.com/blog/threat/payoutsking",
+      "https://www.ransomware.live/group/payoutsking",
+      "https://atlas.brandefense.io/ransomware-intelligence/groups/payoutsking",
+      "https://ransom.privtools.eu/group/payoutsking/"
+    ]
+  },
+  {
+    "id": "Pear-828",
+    "name": "Pear",
+    "aliases": [
+      "Pear",
+      "PEAR",
+      "Pure Extraction And Ransom",
+      "Pear Ransomware"
+    ],
+    "origin": "Unknown",
+    "type": "Ransomware Gang",
+    "sophistication": "Mid",
+    "incidents": 163,
+    "status": "Active",
+    "firstSeen": "May 2025",
+    "targets": "Healthcare, professional services, manufacturing and technology; United States-heavy",
+    "summary": "Private extortion team that calls itself Pure Extraction And Ransom (PEAR) and has operated since 2025, specialising in large-scale data theft followed by leak-site publication. The Jamaica Cyber Incident Response Team issued a national advisory on PEAR in September 2026. GalaxyWarden records 163 attributed incidents with activity to 17 December 2026 and Brandefense 162, with healthcare the leading sector and the United States accounting for roughly nine in ten victims. Canada, Jamaica and a small number of European and Asian countries make up the rest.",
+    "notable": [
+      "Calls itself Pure Extraction And Ransom (PEAR) and describes itself as a private team",
+      "Jamaica's national CIRT published an advisory on PEAR in September 2026",
+      "GalaxyWarden records 163 incidents with activity to 17 December 2026; Brandefense counts 162",
+      "Healthcare (22 percent) and professional services (26 percent) are the leading target sectors",
+      "About 91 percent of victims are in the United States"
+    ],
+    "lastSeen": "Dec 2026",
+    "lastSeenPrecision": "verified",
+    "sources": [
+      "https://www.galaxywarden.com/blog/threat/pear",
+      "https://www.ransomware.live/group/pear",
+      "https://atlas.brandefense.io/ransomware-intelligence/groups/pear",
+      "https://www.cirt.gov.jm/advisory/pear-data-extortion-threat-what-organizations-and-public-need-know"
+    ]
+  },
+  {
+    "id": "Pysa-829",
+    "name": "Pysa",
+    "aliases": [
+      "Pysa",
+      "Mespinoza",
+      "Pysa Ransomware"
+    ],
+    "origin": "Unknown",
+    "type": "Ransomware Gang",
+    "sophistication": "Mid",
+    "incidents": 308,
+    "status": "Dormant",
+    "firstSeen": "Jul 2020",
+    "targets": "Education, professional services, manufacturing, healthcare and technology; North America and Europe",
+    "summary": "Ransomware operation also known as Mespinoza that launched in 2020 and encrypts files with an asymmetric scheme and the .pysa extension. Education was its signature target, accounting for roughly one in six claims, ahead of professional services, manufacturing and healthcare. GalaxyWarden records 308 attributed incidents and Brandefense 299, with leak-site activity ending on 20 September 2022. The group has not been observed since and is treated as dormant, though its encryptor remains in circulation among copycats.",
+    "notable": [
+      "Also tracked as Mespinoza; encrypts files with an asymmetric scheme and the .pysa extension",
+      "Education is the most targeted sector (about 16 percent), followed by professional services and manufacturing",
+      "GalaxyWarden records 308 incidents; Brandefense counts 299",
+      "Last leak-site activity 20 September 2022",
+      "No activity in more than four years; treated as dormant"
+    ],
+    "lastSeen": "Sep 2022",
+    "lastSeenPrecision": "verified",
+    "sources": [
+      "https://www.galaxywarden.com/blog/threat/pysa",
+      "https://www.ransomware.live/group/pysa",
+      "https://atlas.brandefense.io/ransomware-intelligence/groups/pysa"
+    ]
+  },
+  {
+    "id": "RagnarLocker-830",
+    "name": "RagnarLocker",
+    "aliases": [
+      "RagnarLocker",
+      "Ragnar Locker",
+      "Ragnar Locker Team"
+    ],
+    "origin": "Russia",
+    "type": "Ransomware Gang",
+    "sophistication": "High",
+    "incidents": 128,
+    "status": "Disrupted",
+    "firstSeen": "Dec 2019",
+    "targets": "Large enterprises and critical infrastructure, including manufacturing, energy, gaming and food and beverage",
+    "summary": "Elite ransomware operation active from late 2019 until October 2023 that targeted large enterprises and critical infrastructure, including Capcom and Campari, and claimed at least 128 tracked incidents. RagnarLocker was an early adopter of data-leak extortion with a dedicated victim chat portal, and shipped Windows, Linux and ESXi payloads. A Europol-led operation across eleven countries seized its infrastructure and arrested a key suspect in Paris in October 2023, ending the group's operations.",
+    "notable": [
+      "Active from late 2019 to October 2023, targeting large enterprises and critical infrastructure",
+      "Known victims include Capcom and Campari",
+      "Early adopter of data-leak extortion with a dedicated victim chat portal",
+      "Europol-led takedown in October 2023 involved eleven countries, seized infrastructure and led to an arrest in Paris",
+      "GalaxyWarden records 128 attributed incidents, with the last activity on 11 October 2023"
+    ],
+    "lastSeen": "Oct 2023",
+    "lastSeenPrecision": "verified",
+    "sources": [
+      "https://www.galaxywarden.com/blog/threat/ragnarlocker",
+      "https://www.ransomware.live/group/ragnarlocker",
+      "https://atlas.brandefense.io/ransomware-intelligence/groups/ragnarlocker",
+      "https://www.europol.europa.eu/media-press/newsroom/news/ragnar-locker-ransomware-gang-taken-down-international-police-swoop",
+      "https://www.eurojust.europa.eu/news/major-international-operation-against-ragnar-locker-ransomware-group-eurojust-support",
+      "https://techcrunch.com/2023/10/20/ragnarlocker-ransomware-dark-web-portal-seized-in-international-sting/"
+    ]
+  },
+  {
+    "id": "Raworld-831",
+    "name": "Raworld",
+    "aliases": [
+      "Raworld",
+      "RA World",
+      "RA World Group",
+      "Ragroup",
+      "RA Group"
+    ],
+    "origin": "Unknown",
+    "type": "Ransomware Gang",
+    "sophistication": "Mid",
+    "incidents": 120,
+    "status": "Dormant",
+    "firstSeen": "Apr 2023",
+    "targets": "Manufacturing, technology, professional services and healthcare; United States and Germany-weighted",
+    "summary": "Ransomware group also tracked as RA World and Ragroup that first surfaced in April 2023 using a custom variant of the Babuk encryptor. It targeted mid-market organisations in manufacturing, technology, professional services and healthcare across 19 countries, with the United States and Germany the most affected. GalaxyWarden records 120 attributed incidents and Brandefense 114, with the last recorded leak-site activity on 28 December 2024. No activity has been observed since, and the brand is treated as dormant.",
+    "notable": [
+      "First surfaced in April 2023, also tracked as RA World and Ragroup",
+      "Uses a custom variant of the Babuk ransomware",
+      "Manufacturing (19 percent), technology (13 percent) and professional services (10 percent) lead the victim sectors",
+      "GalaxyWarden records 120 incidents; Brandefense counts 114",
+      "No leak-site activity since 28 December 2024"
+    ],
+    "lastSeen": "Dec 2024",
+    "lastSeenPrecision": "verified",
+    "sources": [
+      "https://www.galaxywarden.com/blog/threat/raworld",
+      "https://www.ransomware.live/group/raworld",
+      "https://atlas.brandefense.io/ransomware-intelligence/groups/raworld"
+    ]
+  },
+  {
+    "id": "Sarcoma-832",
+    "name": "Sarcoma",
+    "aliases": [
+      "Sarcoma",
+      "Sarcoma RaaS"
+    ],
+    "origin": "Unknown",
+    "type": "Ransomware Gang",
+    "sophistication": "Mid",
+    "incidents": 144,
+    "status": "Active",
+    "firstSeen": "Oct 2024",
+    "targets": "Manufacturing, professional services, agriculture and food production, retail and healthcare; United States and Europe",
+    "summary": "Ransomware-as-a-service group that debuted in October 2024 and immediately ranked among the three most active brands globally, claiming 116 documented victims by mid-2025. It targets mid-market companies in manufacturing, professional services, agriculture, retail and healthcare, with the United States, Italy, Canada and Germany the most affected. GalaxyWarden records 144 attributed incidents and Brandefense 137, with leak-site activity running to 31 October 2026.",
+    "notable": [
+      "Debuted in October 2024 and ranked among the top three most active groups at launch",
+      "Claimed 116 documented victims by mid-2025 and 144 incidents on GalaxyWarden by December 2026",
+      "Manufacturing (24 percent), professional services (26 percent) and agriculture (11 percent) lead the victim sectors",
+      "United States (22 percent), Italy (10 percent), Canada (9 percent) and Germany (8 percent) are most targeted",
+      "Last leak-site activity 31 October 2026"
+    ],
+    "lastSeen": "Oct 2026",
+    "lastSeenPrecision": "verified",
+    "sources": [
+      "https://www.galaxywarden.com/blog/threat/sarcoma",
+      "https://www.ransomware.live/group/sarcoma",
+      "https://atlas.brandefense.io/ransomware-intelligence/groups/sarcoma",
+      "https://ransomwarewire.com/articles/sarcoma-ransomware-group-profile-2026/"
+    ]
+  },
+  {
+    "id": "Snatch-833",
+    "name": "Snatch",
+    "aliases": [
+      "Snatch",
+      "Snatch Ransomware",
+      "Snatch Team"
+    ],
+    "origin": "Unknown",
+    "type": "Ransomware Gang",
+    "sophistication": "Mid",
+    "incidents": 142,
+    "status": "Dormant",
+    "firstSeen": "Nov 2021",
+    "targets": "Professional services, manufacturing, healthcare, education and financial services; United States and United Kingdom-weighted",
+    "summary": "Ransomware operation active from November 2021 that is best known for rebooting infected Windows machines into Safe Mode, where most endpoint security tools do not load, so the encryptor can run unimpeded. It also uses common packers such as UPX to conceal its payload. GalaxyWarden records 142 attributed incidents and Brandefense 138 across professional services, manufacturing, healthcare and education. The last recorded leak-site activity was in July 2024 and the brand has been quiet since.",
+    "notable": [
+      "Reboots victim PCs into Safe Mode so endpoint protections do not run during encryption",
+      "Packs its payload with common packers such as UPX",
+      "Active from November 2021, with victims across 20 countries",
+      "Professional services (20 percent), manufacturing (20 percent) and healthcare (11 percent) are the main sectors",
+      "GalaxyWarden records 142 incidents; no leak-site activity since July 2024"
+    ],
+    "lastSeen": "Jul 2024",
+    "lastSeenPrecision": "verified",
+    "sources": [
+      "https://www.galaxywarden.com/blog/threat/snatch",
+      "https://www.ransomware.live/group/snatch",
+      "https://atlas.brandefense.io/ransomware-intelligence/groups/snatch"
+    ]
+  },
+  {
+    "id": "Space Bears-834",
+    "name": "Space Bears",
+    "aliases": [
+      "Space Bears",
+      "SpaceBears",
+      "Spacebears"
+    ],
+    "origin": "Unknown",
+    "type": "Ransomware Gang",
+    "sophistication": "Mid",
+    "incidents": 173,
+    "status": "Active",
+    "firstSeen": "Apr 2024",
+    "targets": "Small and mid-sized organisations in manufacturing, technology, healthcare and professional services; United States and Europe",
+    "summary": "Double-extortion ransomware group that emerged in April 2024 and is notable for the professional, corporate-style presentation of its leak site and its use of Phobos ransomware-as-a-service infrastructure. It targets small and mid-sized organisations in manufacturing, technology, healthcare and professional services across the United States, Italy, Germany and Brazil. GalaxyWarden records 173 attributed incidents with activity to 14 December 2026, and Brandefense counts 179 confirmed victims.",
+    "notable": [
+      "Emerged in April 2024 with a corporate-style leak site",
+      "Builds on Phobos ransomware-as-a-service infrastructure",
+      "Targets small and mid-sized organisations in manufacturing, technology and healthcare",
+      "Victims recorded across 46 countries, led by the United States, Italy, Germany and Brazil",
+      "Last leak-site activity 14 December 2026; 173 incidents recorded on GalaxyWarden"
+    ],
+    "lastSeen": "Dec 2026",
+    "lastSeenPrecision": "verified",
+    "sources": [
+      "https://www.galaxywarden.com/blog/threat/spacebears",
+      "https://www.ransomware.live/group/spacebears",
+      "https://atlas.brandefense.io/ransomware-intelligence/groups/spacebears",
+      "https://socradar.io/free-tools/ransomware-intelligence/groups/spacebears"
+    ]
+  },
+  {
+    "id": "Storm-835",
+    "name": "Storm",
+    "aliases": [
+      "Storm",
+      "Storm RaaS",
+      "Storm Ransomware"
+    ],
+    "origin": "Unknown",
+    "type": "Ransomware Gang",
+    "sophistication": "Mid",
+    "incidents": 116,
+    "status": "Active",
+    "firstSeen": "Aug 2026",
+    "targets": "Manufacturing, financial services and healthcare; United States-heavy",
+    "summary": "Ransomware-as-a-service brand that appeared on leak-site trackers in August 2026 and posts under the generic name Storm, which is also used by unrelated actors and must not be confused with them. GalaxyWarden records 116 attributed incidents and ransomware.live 89, with activity running to 19 October 2026. Manufacturing, financial services and healthcare make up most of the victim list, and about 78 percent of victims are in the United States, with small numbers in Canada, Australia and Europe. Little technical reporting exists on its encryptor or operators.",
+    "notable": [
+      "First appeared on leak-site trackers in August 2026",
+      "GalaxyWarden records 116 incidents with activity to 19 October 2026",
+      "Manufacturing (20 percent), financial services (19 percent) and healthcare (17 percent) lead the victim sectors",
+      "About 78 percent of victims are in the United States, followed by Canada and Australia",
+      "Generic name; distinct from older actors and hacktivist collectives also called Storm"
+    ],
+    "lastSeen": "Oct 2026",
+    "lastSeenPrecision": "verified",
+    "sources": [
+      "https://www.galaxywarden.com/blog/threat/storm",
+      "https://www.ransomware.live/group/storm",
+      "https://atlas.brandefense.io/ransomware-intelligence/groups/storm"
+    ]
+  },
+  {
+    "id": "Stormous-836",
+    "name": "Stormous",
+    "aliases": [
+      "Stormous",
+      "StormouS-X",
+      "StormousX",
+      "Stormous Group"
+    ],
+    "origin": "Unknown",
+    "type": "Ransomware Gang",
+    "sophistication": "Mid",
+    "incidents": 191,
+    "status": "Defunct",
+    "firstSeen": "Mar 2022",
+    "targets": "Technology, professional services, manufacturing, hospitality, education and government across 44 countries",
+    "summary": "Arabic-speaking, pro-Russian ransomware and hacktivist group active since at least 2022 that mixed politically motivated leaks with extortion and collaborated with GhostSec on the GhostLocker 2.0 ransomware-as-a-service platform, inheriting GhostSec's RaaS operations in mid-2024. GalaxyWarden records 191 attributed incidents and Brandefense 189, with technology, professional services and manufacturing the leading sectors. On 1 July 2026 the group announced the end of its operations; a successor brand, Black-Eris, was added to leak-site trackers on 28 November 2026.",
+    "notable": [
+      "Arabic-speaking, pro-Russian ransomware and hacktivist group active since at least 2022",
+      "Collaborated with GhostSec on GhostLocker 2.0 and inherited its RaaS operations in mid-2024",
+      "Targets span technology, professional services, manufacturing and government across 44 countries",
+      "Announced the end of its operations on 1 July 2026",
+      "Successor brand Black-Eris appeared on trackers on 28 November 2026 with first victims in December",
+      "GalaxyWarden records 191 attributed incidents; Brandefense counts 189"
+    ],
+    "lastSeen": "Jul 2026",
+    "lastSeenPrecision": "verified",
+    "sources": [
+      "https://www.galaxywarden.com/blog/threat/stormous",
+      "https://www.ransomware.live/group/stormous",
+      "https://atlas.brandefense.io/ransomware-intelligence/groups/stormous",
+      "https://www.ransomware.live/group/Black-Eris"
+    ]
+  },
+  {
+    "id": "WhiteArmor-837",
+    "name": "WhiteArmor",
+    "aliases": [
+      "WhiteArmor",
+      "White Armor",
+      "WhiteArmor Ransomware"
+    ],
+    "origin": "Unknown",
+    "type": "Data Extortion",
+    "sophistication": "Mid",
+    "incidents": 24,
+    "status": "Active",
+    "firstSeen": "Oct 2026",
+    "targets": "Logistics and transportation, healthcare, technology, gambling and manufacturing; North and South America and claimed global brands",
+    "summary": "Ransomware and data-extortion group that emerged in October 2026 and rapidly claimed more than two dozen victims, including logistics giant Maersk and manufacturer Foxconn, with ransom demands reaching 20 million US dollars. CloudSEK obtained access to its private affiliate panel and documented a Rust encryptor with EDR-blinding and destructive behaviour that can leave files unrecoverable even after payment. Bitdefender reported combined demands above 35 million dollars and a 'Project Trojan' insider-recruitment programme. Its aggressive demands and rapid growth mark it as an opportunistic new entrant.",
+    "notable": [
+      "Emerged in October 2026 and claimed more than two dozen victims within two months",
+      "Claimed victims include Maersk and Foxconn; demands reached 20 million US dollars",
+      "CloudSEK accessed its affiliate panel, documenting a Rust encryptor with BYOVD EDR blinding and destructive encryption",
+      "Bitdefender reported combined ransom demands above 35 million dollars and a 'Project Trojan' insider-recruitment scheme",
+      "Early access often traced to stolen or weak passwords and legacy systems"
+    ],
+    "lastSeen": "Dec 2026",
+    "lastSeenPrecision": "verified",
+    "sources": [
+      "https://www.cloudsek.com/blog/whitearmor-ransomware-affiliate-panel-inside-extortion-operations",
+      "https://www.bitdefender.com/en-us/blog/businessinsights/bitdefender-threat-debrief-december-2026",
+      "https://www.techzine.eu/news/security/146654/whitearmor-ransomware-destroys-data-even-after-payment/",
+      "https://www.solicitorsjournal.com/sjarticle/ransomware-gang-demands-20-million"
+    ]
+  },
+  {
+    "id": "The Cabal-838",
+    "name": "The Cabal",
+    "aliases": [
+      "The Cabal",
+      "Cabal",
+      "TheCabal"
+    ],
+    "origin": "Unknown",
+    "type": "Data Extortion",
+    "sophistication": "Mid",
+    "incidents": 2,
+    "status": "Active",
+    "firstSeen": "Dec 2026",
+    "targets": "Food delivery and consumer services, food and beverage, and large enterprises with exposed identity directories",
+    "summary": "New extortion group that surfaced on 4 December 2026 claiming the DoorDash breach and publishing a sample of 6.9 million rows from a claimed corpus of more than 300 million consumer records. Have I Been Pwned verified 273.9 million unique email addresses in the data. Three days later The Cabal posted a 987,400-record Microsoft Entra ID directory allegedly stolen from Nestlé, overlapping with a separate claim on the same data by Emperador. Reporting says the DoorDash intrusion involved AI-assisted reconnaissance. The group has no confirmed encryptor and operates as a pure data-extortion brand.",
+    "notable": [
+      "Surfaced on 4 December 2026 claiming the DoorDash breach with a 6.9 million-row data sample",
+      "HIBP verified 273.9 million unique email addresses in the DoorDash dataset",
+      "Claimed a corpus of more than 300 million consumer records",
+      "On 7 December 2026 posted a 987,400-record Nestlé Microsoft Entra ID directory also claimed by Emperador",
+      "DoorDash said the intrusion involved threat actors using AI tools",
+      "Data extortion only; no encryption or ransomware note reported"
+    ],
+    "lastSeen": "Dec 2026",
+    "lastSeenPrecision": "verified",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+      "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+      "https://ppc.land/nestle-faces-80m-ransom-demand-after-hackers-reach-staff-and-consumer-data/",
+      "https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/"
+    ]
+  },
+  {
+    "id": "Emperador-839",
+    "name": "Emperador",
+    "aliases": [
+      "Emperador",
+      "Imperialis",
+      "Emperador Ransomware"
+    ],
+    "origin": "Unknown",
+    "type": "Ransomware Gang",
+    "sophistication": "Mid",
+    "incidents": 63,
+    "status": "Active",
+    "firstSeen": "Aug 2026",
+    "targets": "Financial services, manufacturing, food and beverage and other large enterprises; United States and Europe",
+    "summary": "Ransomware-as-a-service group active since at least August 2026 that runs a Rust-based Windows and Linux encryptor using ChaCha20 and a Microsoft-signed BYOVD tool called SystemKiller to disable security products from about 30 vendors. Symantec tracks the operator cluster as Imperialis and notes AI-consistent scripting. The leak site listed 63 victims by 9 December 2026 and its claims include Nestlé, where it demanded 80 million US dollars for 51 GB of data. Its encryptor excludes 12 CIS countries, pointing to a Russian-speaking origin.",
+    "notable": [
+      "Active since at least August 2026 and listed 63 victims by 9 December 2026",
+      "Uses a Rust-based ChaCha20 encryptor for Windows and Linux that excludes 12 CIS countries",
+      "SystemKiller BYOVD tool abuses Microsoft-signed KSLDriver.sys to disable security tools from about 30 vendors",
+      "Symantec tracks the operator cluster as Imperialis and notes AI-consistent scripting",
+      "Demanded 80 million US dollars from Nestlé in December 2026 for 51 GB of data",
+      "Leak-site claims include financial-services and manufacturing victims and remain unverified"
+    ],
+    "lastSeen": "Dec 2026",
+    "lastSeenPrecision": "verified",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+      "https://ppc.land/nestle-faces-80m-ransom-demand-after-hackers-reach-staff-and-consumer-data/",
+      "https://shieldworkz.com/blogs/the-nestl%C3%A9-data-breach-two-extortion-claims-and-the-battle-for-the-facts"
+    ]
+  },
+  {
+    "id": "Contracon-840",
+    "name": "Contracon",
+    "aliases": [
+      "Contracon",
+      "Contracon Ransomware"
+    ],
+    "origin": "Unknown",
+    "type": "Ransomware Gang",
+    "sophistication": "Mid",
+    "incidents": 1,
+    "status": "Active",
+    "firstSeen": "Oct 2026",
+    "targets": "Organisations with internet-exposed FortiGate firewalls and VMware ESXi estates in critical infrastructure and enterprise networks",
+    "summary": "Private ransomware brand used by an affiliate that SOCRadar linked to The Gentlemen and KryBit through modified encryptors and shared data-theft tooling. The operator exposed a staging server that held administrator sessions for 238 FortiGate firewalls across 27 countries, 60 exported firewall configurations and scripts to recover VPN and directory passwords. SOCRadar also tied the cluster to exploitation of the VMware Tools authentication bypass CVE-2023-20867 in ransomware attacks. The brand was first documented in October 2026 and appears to operate as a closed, single-affiliate operation.",
+    "notable": [
+      "Private affiliate brand using modified The Gentlemen encryptors and KryBit data-theft tools",
+      "An exposed staging server revealed admin sessions for 238 FortiGate firewalls in 27 countries",
+      "Configurations from 59 devices were exported, 34 using planted backdoor accounts",
+      "Deployed malicious FortiOS automation stitches on 18 of the recovered configurations",
+      "CISA says CVE-2023-20867 is now used in ransomware attacks; SOCRadar links that exploitation to Contracon affiliates",
+      "First documented in October 2026; closed, single-affiliate operation"
+    ],
+    "lastSeen": "Oct 2026",
+    "lastSeenPrecision": "verified",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+      "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+      "https://socradar.io/blog/contracon-ransomware-the-gentlemen-krybit/",
+      "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2023-20867"
+    ]
+  }
+]

@@ -1,0 +1,538 @@
+{
+ "8base": {
+  "name": "8base",
+  "incidents": 448,
+  "lastSeen": "Feb 2025",
+  "latestRaw": "February 01, 2025",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/8base"
+ },
+ "akira": {
+  "name": "Akira",
+  "incidents": 1681,
+  "lastSeen": "Nov 2026",
+  "latestRaw": "November 20, 2026",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/akira"
+ },
+ "alphv": {
+  "name": "Alphv",
+  "incidents": 727,
+  "lastSeen": "Jun 2025",
+  "latestRaw": "June 03, 2025",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/alphv"
+ },
+ "anubis": {
+  "name": "Anubis",
+  "incidents": 126,
+  "lastSeen": "Nov 2026",
+  "latestRaw": "November 26, 2026",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/anubis"
+ },
+ "aurora": {
+  "name": "Aurora",
+  "incidents": 77,
+  "lastSeen": "Nov 2026",
+  "latestRaw": "November 26, 2026",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/aurora"
+ },
+ "bianlian": {
+  "name": "Bianlian",
+  "incidents": 507,
+  "lastSeen": "Sep 2025",
+  "latestRaw": "September 19, 2025",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/bianlian"
+ },
+ "blackbasta": {
+  "name": "Blackbasta",
+  "incidents": 522,
+  "lastSeen": "Dec 2024",
+  "latestRaw": "December 17, 2024",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/blackbasta"
+ },
+ "blackbyte": {
+  "name": "Blackbyte",
+  "incidents": 147,
+  "lastSeen": "Sep 2025",
+  "latestRaw": "September 11, 2025",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/blackbyte"
+ },
+ "blacksuit": {
+  "name": "Blacksuit",
+  "incidents": 183,
+  "lastSeen": "May 2025",
+  "latestRaw": "May 29, 2025",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/blacksuit"
+ },
+ "braincipher": {
+  "name": "Brain Cipher",
+  "incidents": 119,
+  "lastSeen": "Nov 2026",
+  "latestRaw": "November 25, 2026",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/braincipher"
+ },
+ "cactus": {
+  "name": "Cactus",
+  "incidents": 247,
+  "lastSeen": "Mar 2025",
+  "latestRaw": "March 17, 2025",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/cactus"
+ },
+ "chaos": {
+  "name": "Chaos",
+  "incidents": 106,
+  "lastSeen": "Nov 2026",
+  "latestRaw": "November 16, 2026",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/chaos"
+ },
+ "cicada3301": {
+  "name": "Cicada3301",
+  "incidents": 75,
+  "lastSeen": "Aug 2025",
+  "latestRaw": "August 05, 2025",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/cicada3301"
+ },
+ "conti": {
+  "name": "Conti",
+  "incidents": 351,
+  "lastSeen": "Oct 2024",
+  "latestRaw": "October 24, 2024",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/conti"
+ },
+ "crypto24": {
+  "name": "Crypto24",
+  "incidents": 50,
+  "lastSeen": "Nov 2026",
+  "latestRaw": "November 19, 2026",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/crypto24"
+ },
+ "deadlock": {
+  "name": "Deadlock",
+  "incidents": 117,
+  "lastSeen": "Nov 2026",
+  "latestRaw": "November 19, 2026",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/deadlock"
+ },
+ "dragonforce": {
+  "name": "DragonForce",
+  "incidents": 673,
+  "lastSeen": "Oct 2026",
+  "latestRaw": "October 30, 2026",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/dragonforce"
+ },
+ "eldorado": {
+  "name": "ElDorado",
+  "incidents": 109,
+  "lastSeen": "Jan 2025",
+  "latestRaw": "January 22, 2025",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/eldorado"
+ },
+ "embargo": {
+  "name": "Embargo",
+  "incidents": 41,
+  "lastSeen": "Sep 2026",
+  "latestRaw": "September 09, 2026",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/embargo"
+ },
+ "everest": {
+  "name": "Everest",
+  "incidents": 453,
+  "lastSeen": "Nov 2026",
+  "latestRaw": "November 26, 2026",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/everest"
+ },
+ "gentlemen": {
+  "name": "The Gentlemen",
+  "incidents": 1231,
+  "lastSeen": "Nov 2026",
+  "latestRaw": "November 26, 2026",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/gentlemen"
+ },
+ "gunra": {
+  "name": "Gunra",
+  "incidents": 54,
+  "lastSeen": "Sep 2026",
+  "latestRaw": "September 04, 2026",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/gunra"
+ },
+ "gunraransomware": {
+  "name": "Gunra Ransomware",
+  "incidents": 1,
+  "lastSeen": "Apr 2025",
+  "latestRaw": "April 23, 2025",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/gunraransomware"
+ },
+ "icarus": {
+  "name": "Icarus",
+  "incidents": 11,
+  "lastSeen": "Jun 2026",
+  "latestRaw": "June 23, 2026",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/icarus"
+ },
+ "incransom": {
+  "name": "INC Ransom",
+  "incidents": 1105,
+  "lastSeen": "Nov 2026",
+  "latestRaw": "November 25, 2026",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/incransom"
+ },
+ "insomnia": {
+  "name": "Insomnia",
+  "incidents": 63,
+  "lastSeen": "Nov 2026",
+  "latestRaw": "November 23, 2026",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/insomnia"
+ },
+ "interlock": {
+  "name": "Interlock",
+  "incidents": 164,
+  "lastSeen": "Nov 2026",
+  "latestRaw": "November 25, 2026",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/interlock"
+ },
+ "krybit": {
+  "name": "Krybit",
+  "incidents": 184,
+  "lastSeen": "Nov 2026",
+  "latestRaw": "November 19, 2026",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/krybit"
+ },
+ "lapsus": {
+  "name": "Lapsus$",
+  "incidents": 25,
+  "lastSeen": "Jun 2026",
+  "latestRaw": "June 23, 2026",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/lapsus"
+ },
+ "lockbit": {
+  "name": "LockBit",
+  "incidents": 3443,
+  "lastSeen": "Nov 2026",
+  "latestRaw": "November 23, 2026",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/lockbit"
+ },
+ "lynx": {
+  "name": "Lynx",
+  "incidents": 415,
+  "lastSeen": "Aug 2026",
+  "latestRaw": "August 29, 2026",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/lynx"
+ },
+ "m3rx": {
+  "name": "M3rx",
+  "incidents": 44,
+  "lastSeen": "Sep 2026",
+  "latestRaw": "September 29, 2026",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/m3rx"
+ },
+ "maze": {
+  "name": "Maze",
+  "incidents": 51,
+  "lastSeen": "Sep 2020",
+  "latestRaw": "September 11, 2020",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/maze"
+ },
+ "medusa": {
+  "name": "Medusa",
+  "incidents": 514,
+  "lastSeen": "Feb 2026",
+  "latestRaw": "February 14, 2026",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/medusa"
+ },
+ "mosesstaff": {
+  "name": "Mosesstaff",
+  "incidents": 16,
+  "lastSeen": "Dec 2021",
+  "latestRaw": "December 18, 2021",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/mosesstaff"
+ },
+ "nightspire": {
+  "name": "NightSpire",
+  "incidents": 384,
+  "lastSeen": "Nov 2026",
+  "latestRaw": "November 07, 2026",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/nightspire"
+ },
+ "nitrogen": {
+  "name": "Nitrogen",
+  "incidents": 49,
+  "lastSeen": "Oct 2026",
+  "latestRaw": "October 19, 2026",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/nitrogen"
+ },
+ "noescape": {
+  "name": "Noescape",
+  "incidents": 124,
+  "lastSeen": "Aug 2025",
+  "latestRaw": "August 31, 2025",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/noescape"
+ },
+ "noname": {
+  "name": "Noname",
+  "incidents": 3,
+  "lastSeen": "Sep 2023",
+  "latestRaw": "September 12, 2023",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/noname"
+ },
+ "payload": {
+  "name": "Payload",
+  "incidents": 96,
+  "lastSeen": "Nov 2026",
+  "latestRaw": "November 17, 2026",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/payload"
+ },
+ "play": {
+  "name": "Play",
+  "incidents": 1359,
+  "lastSeen": "Nov 2026",
+  "latestRaw": "November 24, 2026",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/play"
+ },
+ "qilin": {
+  "name": "Qilin",
+  "incidents": 2561,
+  "lastSeen": "Nov 2026",
+  "latestRaw": "November 27, 2026",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/qilin"
+ },
+ "ransomexx": {
+  "name": "Ransomexx",
+  "incidents": 84,
+  "lastSeen": "Jun 2026",
+  "latestRaw": "June 20, 2026",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/ransomexx"
+ },
+ "ransomhouse": {
+  "name": "RansomHouse",
+  "incidents": 228,
+  "lastSeen": "Nov 2026",
+  "latestRaw": "November 19, 2026",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/ransomhouse"
+ },
+ "ransomhub": {
+  "name": "Ransomhub",
+  "incidents": 833,
+  "lastSeen": "Dec 2025",
+  "latestRaw": "December 31, 2025",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/ransomhub"
+ },
+ "raznatovic": {
+  "name": "Raznatovic",
+  "incidents": 5,
+  "lastSeen": "Jan 2024",
+  "latestRaw": "January 07, 2024",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/raznatovic"
+ },
+ "revil": {
+  "name": "Revil",
+  "incidents": 89,
+  "lastSeen": "Nov 2022",
+  "latestRaw": "November 28, 2022",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/revil"
+ },
+ "rhysida": {
+  "name": "Rhysida",
+  "incidents": 341,
+  "lastSeen": "Nov 2026",
+  "latestRaw": "November 27, 2026",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/rhysida"
+ },
+ "royal": {
+  "name": "Royal",
+  "incidents": 211,
+  "lastSeen": "Jul 2023",
+  "latestRaw": "July 19, 2023",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/royal"
+ },
+ "safepay": {
+  "name": "SafePay",
+  "incidents": 644,
+  "lastSeen": "Nov 2026",
+  "latestRaw": "November 24, 2026",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/safepay"
+ },
+ "settra": {
+  "name": "Settra",
+  "incidents": 171,
+  "lastSeen": "Nov 2026",
+  "latestRaw": "November 20, 2026",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/settra"
+ },
+ "shinyhunters": {
+  "name": "ShinyHunters",
+  "incidents": 169,
+  "lastSeen": "Oct 2026",
+  "latestRaw": "October 02, 2026",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/shinyhunters"
+ },
+ "threeam": {
+  "name": "Threeam",
+  "incidents": 101,
+  "lastSeen": "Oct 2026",
+  "latestRaw": "October 09, 2026",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/threeam"
+ },
+ "underground": {
+  "name": "Underground",
+  "incidents": 25,
+  "lastSeen": "Aug 2025",
+  "latestRaw": "August 15, 2025",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/underground"
+ },
+ "vicesociety": {
+  "name": "Vicesociety",
+  "incidents": 188,
+  "lastSeen": "Jun 2023",
+  "latestRaw": "June 20, 2023",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/vicesociety"
+ },
+ "warlock": {
+  "name": "Warlock",
+  "incidents": 78,
+  "lastSeen": "Nov 2025",
+  "latestRaw": "November 06, 2025",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/warlock"
+ },
+ "werewolves": {
+  "name": "Werewolves",
+  "incidents": 26,
+  "lastSeen": "Mar 2024",
+  "latestRaw": "March 04, 2024",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/werewolves"
+ },
+ "worldleaks": {
+  "name": "Worldleaks",
+  "incidents": 175,
+  "lastSeen": "Jul 2026",
+  "latestRaw": "July 21, 2026",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/worldleaks"
+ },
+ "n0n": {
+  "name": "N0n",
+  "incidents": 462,
+  "lastSeen": "Nov 2026",
+  "latestRaw": "November 25, 2026",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/n0n"
+ },
+ "pixelleaks": {
+  "name": "Pixelleaks",
+  "incidents": 43,
+  "lastSeen": "Nov 2026",
+  "latestRaw": "November 27, 2026",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/pixelleaks"
+ },
+ "killsec": {
+  "name": "KillSec",
+  "incidents": 285,
+  "lastSeen": "Sep 2026",
+  "latestRaw": "September 18, 2026",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/killsec"
+ },
+ "sinobi": {
+  "name": "Sinobi",
+  "incidents": 274,
+  "lastSeen": "May 2026",
+  "latestRaw": "May 08, 2026",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/sinobi"
+ },
+ "silentransomgroup": {
+  "name": "SilentRansomGroup",
+  "incidents": 216,
+  "lastSeen": "Nov 2026",
+  "latestRaw": "November 25, 2026",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/silentransomgroup"
+ },
+ "nokoyawa": {
+  "name": "Nokoyawa",
+  "incidents": 36,
+  "lastSeen": "Aug 2023",
+  "latestRaw": "August 04, 2023",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/nokoyawa"
+ },
+ "clop": {
+  "name": "Clop",
+  "incidents": 1369,
+  "lastSeen": "Oct 2026",
+  "latestRaw": "October 21, 2026",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/clop"
+ },
+ "hunters": {
+  "name": "Hunters",
+  "incidents": 305,
+  "lastSeen": "May 2025",
+  "latestRaw": "May 27, 2025",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/hunters"
+ },
+ "dispossessor": {
+  "name": "Dispossessor",
+  "incidents": 344,
+  "lastSeen": "Oct 2024",
+  "latestRaw": "October 27, 2024",
+  "type": "Ransomware / extortion",
+  "source": "https://www.galaxywarden.com/blog/threat/dispossessor"
+ }
+}

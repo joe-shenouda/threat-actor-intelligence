@@ -1,0 +1,645 @@
+{
+ "LockBit": {
+  "incidents": 3443,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/lockbit"
+  ],
+  "lastSeen": "Nov 2026",
+  "lastSeenPrecision": "verified",
+  "trackerBullet": "Public breach tracker records 3,443 attributed incidents for this operation; last recorded leak-site activity November 23, 2026.",
+  "reason": "Tracker-aligned: 3443 incidents, last activity November 23, 2026"
+ },
+ "Qilin": {
+  "incidents": 2561,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/qilin"
+  ],
+  "lastSeen": "Nov 2026",
+  "lastSeenPrecision": "verified",
+  "trackerBullet": "Public breach tracker records 2,561 attributed incidents for this operation; last recorded leak-site activity November 27, 2026.",
+  "reason": "Tracker-aligned: 2561 incidents, last activity November 27, 2026"
+ },
+ "Akira": {
+  "incidents": 1681,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/akira"
+  ],
+  "lastSeen": "Nov 2026",
+  "lastSeenPrecision": "verified",
+  "trackerBullet": "Public breach tracker records 1,681 attributed incidents for this operation; last recorded leak-site activity November 20, 2026.",
+  "reason": "Tracker-aligned: 1681 incidents, last activity November 20, 2026"
+ },
+ "Cl0p": {
+  "incidents": 1369,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/clop"
+  ],
+  "lastSeen": "Oct 2026",
+  "lastSeenPrecision": "verified",
+  "trackerBullet": "Public breach tracker records 1,369 attributed incidents for this operation; last recorded leak-site activity October 21, 2026.",
+  "reason": "Tracker-aligned: 1369 incidents, last activity October 21, 2026"
+ },
+ "Play": {
+  "incidents": 1359,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/play"
+  ],
+  "lastSeen": "Nov 2026",
+  "lastSeenPrecision": "verified",
+  "trackerBullet": "Public breach tracker records 1,359 attributed incidents for this operation; last recorded leak-site activity November 24, 2026.",
+  "reason": "Tracker-aligned: 1359 incidents, last activity November 24, 2026"
+ },
+ "The Gentlemen": {
+  "incidents": 1231,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/gentlemen"
+  ],
+  "lastSeen": "Nov 2026",
+  "lastSeenPrecision": "verified",
+  "trackerBullet": "Public breach tracker records 1,231 attributed incidents for this operation; last recorded leak-site activity November 26, 2026.",
+  "reason": "Tracker-aligned: 1231 incidents, last activity November 26, 2026"
+ },
+ "Inc Ransom": {
+  "incidents": 1105,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/incransom"
+  ],
+  "lastSeen": "Nov 2026",
+  "lastSeenPrecision": "verified",
+  "trackerBullet": "Public breach tracker records 1,105 attributed incidents for this operation; last recorded leak-site activity November 25, 2026.",
+  "reason": "Tracker-aligned: 1105 incidents, last activity November 25, 2026"
+ },
+ "RansomHub": {
+  "incidents": 833,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/ransomhub"
+  ],
+  "lastSeen": "Dec 2025",
+  "lastSeenPrecision": "verified",
+  "trackerBullet": "Public breach tracker records 833 attributed incidents for this operation; last recorded leak-site activity December 31, 2025.",
+  "reason": "Tracker-aligned: 833 incidents, last activity December 31, 2025"
+ },
+ "ALPHV": {
+  "incidents": 727,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/alphv"
+  ],
+  "lastSeen": "Jun 2025",
+  "lastSeenPrecision": "verified",
+  "trackerBullet": "Public breach tracker records 727 attributed incidents for this operation; last recorded leak-site activity June 03, 2025.",
+  "reason": "Tracker-aligned: 727 incidents, last activity June 03, 2025"
+ },
+ "DragonForce": {
+  "incidents": 673,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/dragonforce"
+  ],
+  "lastSeen": "Oct 2026",
+  "lastSeenPrecision": "verified",
+  "trackerBullet": "Public breach tracker records 673 attributed incidents for this operation; last recorded leak-site activity October 30, 2026.",
+  "reason": "Tracker-aligned: 673 incidents, last activity October 30, 2026"
+ },
+ "SafePay": {
+  "incidents": 644,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/safepay"
+  ],
+  "lastSeen": "Nov 2026",
+  "lastSeenPrecision": "verified",
+  "trackerBullet": "Public breach tracker records 644 attributed incidents for this operation; last recorded leak-site activity November 24, 2026.",
+  "reason": "Tracker-aligned: 644 incidents, last activity November 24, 2026"
+ },
+ "Black Basta": {
+  "incidents": 522,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/blackbasta"
+  ],
+  "lastSeen": "Dec 2024",
+  "lastSeenPrecision": "verified",
+  "trackerBullet": "Public breach tracker records 522 attributed incidents for this operation; last recorded leak-site activity December 17, 2024.",
+  "reason": "Tracker-aligned: 522 incidents, last activity December 17, 2024"
+ },
+ "Medusa": {
+  "incidents": 514,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/medusa"
+  ],
+  "lastSeen": "Feb 2026",
+  "lastSeenPrecision": "verified",
+  "trackerBullet": "Public breach tracker records 514 attributed incidents for this operation; last recorded leak-site activity February 14, 2026.",
+  "reason": "Tracker-aligned: 514 incidents, last activity February 14, 2026"
+ },
+ "BianLian": {
+  "incidents": 507,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/bianlian"
+  ],
+  "lastSeen": "Sep 2025",
+  "lastSeenPrecision": "verified",
+  "trackerBullet": "Public breach tracker records 507 attributed incidents for this operation; last recorded leak-site activity September 19, 2025.",
+  "reason": "Tracker-aligned: 507 incidents, last activity September 19, 2025"
+ },
+ "N0n": {
+  "incidents": 462,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/n0n"
+  ],
+  "lastSeen": "Nov 2026",
+  "lastSeenPrecision": "verified",
+  "trackerBullet": "Public breach tracker records 462 attributed incidents for this operation; last recorded leak-site activity November 25, 2026.",
+  "reason": "Tracker-aligned: 462 incidents, last activity November 25, 2026"
+ },
+ "Everest": {
+  "incidents": 453,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/everest"
+  ],
+  "lastSeen": "Nov 2026",
+  "lastSeenPrecision": "verified",
+  "trackerBullet": "Public breach tracker records 453 attributed incidents for this operation; last recorded leak-site activity November 26, 2026.",
+  "reason": "Tracker-aligned: 453 incidents, last activity November 26, 2026"
+ },
+ "8BASE": {
+  "incidents": 448,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/8base"
+  ],
+  "lastSeen": "Feb 2025",
+  "lastSeenPrecision": "verified",
+  "trackerBullet": "Public breach tracker records 448 attributed incidents for this operation; last recorded leak-site activity February 01, 2025.",
+  "reason": "Tracker-aligned: 448 incidents, last activity February 01, 2025"
+ },
+ "Lynx": {
+  "incidents": 415,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/lynx"
+  ],
+  "lastSeen": "Aug 2026",
+  "lastSeenPrecision": "verified",
+  "trackerBullet": "Public breach tracker records 415 attributed incidents for this operation; last recorded leak-site activity August 29, 2026.",
+  "reason": "Tracker-aligned: 415 incidents, last activity August 29, 2026"
+ },
+ "NightSpire": {
+  "incidents": 384,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/nightspire"
+  ],
+  "lastSeen": "Nov 2026",
+  "lastSeenPrecision": "verified",
+  "trackerBullet": "Public breach tracker records 384 attributed incidents for this operation; last recorded leak-site activity November 07, 2026.",
+  "reason": "Tracker-aligned: 384 incidents, last activity November 07, 2026"
+ },
+ "Conti": {
+  "incidents": 351,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/conti"
+  ],
+  "lastSeen": "Oct 2024",
+  "lastSeenPrecision": "verified",
+  "trackerBullet": "Public breach tracker records 351 attributed incidents for this operation; last recorded leak-site activity October 24, 2024.",
+  "reason": "Tracker-aligned: 351 incidents, last activity October 24, 2024"
+ },
+ "Brain Spider": {
+  "incidents": 344,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/dispossessor"
+  ],
+  "trackerBullet": "Public breach tracker records 344 attributed incidents for this operation; last recorded leak-site activity October 27, 2024.",
+  "reason": "Tracker-aligned: 344 incidents, last activity October 27, 2024"
+ },
+ "Rhysida": {
+  "incidents": 341,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/rhysida"
+  ],
+  "lastSeen": "Nov 2026",
+  "lastSeenPrecision": "verified",
+  "trackerBullet": "Public breach tracker records 341 attributed incidents for this operation; last recorded leak-site activity November 27, 2026.",
+  "reason": "Tracker-aligned: 341 incidents, last activity November 27, 2026"
+ },
+ "Hunters International": {
+  "incidents": 305,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/hunters"
+  ],
+  "lastSeen": "May 2025",
+  "lastSeenPrecision": "verified",
+  "trackerBullet": "Public breach tracker records 305 attributed incidents for this operation; last recorded leak-site activity May 27, 2025.",
+  "reason": "Tracker-aligned: 305 incidents, last activity May 27, 2025"
+ },
+ "KillSec": {
+  "incidents": 285,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/killsec"
+  ],
+  "lastSeen": "Sep 2026",
+  "lastSeenPrecision": "verified",
+  "trackerBullet": "Public breach tracker records 285 attributed incidents for this operation; last recorded leak-site activity September 18, 2026.",
+  "reason": "Tracker-aligned: 285 incidents, last activity September 18, 2026"
+ },
+ "Sinobi": {
+  "incidents": 274,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/sinobi"
+  ],
+  "lastSeen": "May 2026",
+  "lastSeenPrecision": "verified",
+  "trackerBullet": "Public breach tracker records 274 attributed incidents for this operation; last recorded leak-site activity May 08, 2026.",
+  "reason": "Tracker-aligned: 274 incidents, last activity May 08, 2026"
+ },
+ "Cactus": {
+  "incidents": 247,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/cactus"
+  ],
+  "lastSeen": "Mar 2025",
+  "lastSeenPrecision": "verified",
+  "trackerBullet": "Public breach tracker records 247 attributed incidents for this operation; last recorded leak-site activity March 17, 2025.",
+  "reason": "Tracker-aligned: 247 incidents, last activity March 17, 2025"
+ },
+ "RansomHouse": {
+  "incidents": 228,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/ransomhouse"
+  ],
+  "lastSeen": "Nov 2026",
+  "lastSeenPrecision": "verified",
+  "trackerBullet": "Public breach tracker records 228 attributed incidents for this operation; last recorded leak-site activity November 19, 2026.",
+  "reason": "Tracker-aligned: 228 incidents, last activity November 19, 2026"
+ },
+ "SilentRansomGroup": {
+  "incidents": 216,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/silentransomgroup"
+  ],
+  "lastSeen": "Nov 2026",
+  "lastSeenPrecision": "verified",
+  "trackerBullet": "Public breach tracker records 216 attributed incidents for this operation; last recorded leak-site activity November 25, 2026.",
+  "reason": "Tracker-aligned: 216 incidents, last activity November 25, 2026"
+ },
+ "Royal": {
+  "incidents": 211,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/royal"
+  ],
+  "lastSeen": "Jul 2023",
+  "lastSeenPrecision": "verified",
+  "trackerBullet": "Public breach tracker records 211 attributed incidents for this operation; last recorded leak-site activity July 19, 2023.",
+  "reason": "Tracker-aligned: 211 incidents, last activity July 19, 2023"
+ },
+ "Vice Society": {
+  "incidents": 188,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/vicesociety"
+  ],
+  "lastSeen": "Jun 2023",
+  "lastSeenPrecision": "verified",
+  "trackerBullet": "Public breach tracker records 188 attributed incidents for this operation; last recorded leak-site activity June 20, 2023.",
+  "reason": "Tracker-aligned: 188 incidents, last activity June 20, 2023"
+ },
+ "KryBit": {
+  "incidents": 184,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/krybit"
+  ],
+  "lastSeen": "Nov 2026",
+  "lastSeenPrecision": "verified",
+  "trackerBullet": "Public breach tracker records 184 attributed incidents for this operation; last recorded leak-site activity November 19, 2026.",
+  "reason": "Tracker-aligned: 184 incidents, last activity November 19, 2026"
+ },
+ "BlackSuit": {
+  "incidents": 183,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/blacksuit"
+  ],
+  "lastSeen": "May 2025",
+  "lastSeenPrecision": "verified",
+  "trackerBullet": "Public breach tracker records 183 attributed incidents for this operation; last recorded leak-site activity May 29, 2025.",
+  "reason": "Tracker-aligned: 183 incidents, last activity May 29, 2025"
+ },
+ "World Leaks": {
+  "incidents": 175,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/worldleaks"
+  ],
+  "lastSeen": "Jul 2026",
+  "lastSeenPrecision": "verified",
+  "trackerBullet": "Public breach tracker records 175 attributed incidents for this operation; last recorded leak-site activity July 21, 2026.",
+  "reason": "Tracker-aligned: 175 incidents, last activity July 21, 2026"
+ },
+ "Settra": {
+  "incidents": 171,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/settra"
+  ],
+  "lastSeen": "Nov 2026",
+  "lastSeenPrecision": "verified",
+  "trackerBullet": "Public breach tracker records 171 attributed incidents for this operation; last recorded leak-site activity November 20, 2026.",
+  "reason": "Tracker-aligned: 171 incidents, last activity November 20, 2026"
+ },
+ "ShinyHunters": {
+  "incidents": 169,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/shinyhunters"
+  ],
+  "lastSeen": "Oct 2026",
+  "lastSeenPrecision": "verified",
+  "trackerBullet": "Public breach tracker records 169 attributed incidents for this operation; last recorded leak-site activity October 02, 2026.",
+  "reason": "Tracker-aligned: 169 incidents, last activity October 02, 2026"
+ },
+ "Interlock": {
+  "incidents": 164,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/interlock"
+  ],
+  "lastSeen": "Nov 2026",
+  "lastSeenPrecision": "verified",
+  "trackerBullet": "Public breach tracker records 164 attributed incidents for this operation; last recorded leak-site activity November 25, 2026.",
+  "reason": "Tracker-aligned: 164 incidents, last activity November 25, 2026"
+ },
+ "BlackByte": {
+  "incidents": 147,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/blackbyte"
+  ],
+  "lastSeen": "Sep 2025",
+  "lastSeenPrecision": "verified",
+  "trackerBullet": "Public breach tracker records 147 attributed incidents for this operation; last recorded leak-site activity September 11, 2025.",
+  "reason": "Tracker-aligned: 147 incidents, last activity September 11, 2025"
+ },
+ "Anubis": {
+  "incidents": 126,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/anubis"
+  ],
+  "lastSeen": "Nov 2026",
+  "lastSeenPrecision": "verified",
+  "trackerBullet": "Public breach tracker records 126 attributed incidents for this operation; last recorded leak-site activity November 26, 2026.",
+  "reason": "Tracker-aligned: 126 incidents, last activity November 26, 2026"
+ },
+ "NoEscape": {
+  "incidents": 124,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/noescape"
+  ],
+  "lastSeen": "Aug 2025",
+  "lastSeenPrecision": "verified",
+  "trackerBullet": "Public breach tracker records 124 attributed incidents for this operation; last recorded leak-site activity August 31, 2025.",
+  "reason": "Tracker-aligned: 124 incidents, last activity August 31, 2025"
+ },
+ "Brain Cipher": {
+  "incidents": 119,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/braincipher"
+  ],
+  "lastSeen": "Nov 2026",
+  "lastSeenPrecision": "verified",
+  "trackerBullet": "Public breach tracker records 119 attributed incidents for this operation; last recorded leak-site activity November 25, 2026.",
+  "reason": "Tracker-aligned: 119 incidents, last activity November 25, 2026"
+ },
+ "DeadLock": {
+  "incidents": 117,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/deadlock"
+  ],
+  "lastSeen": "Nov 2026",
+  "lastSeenPrecision": "verified",
+  "trackerBullet": "Public breach tracker records 117 attributed incidents for this operation; last recorded leak-site activity November 19, 2026.",
+  "reason": "Tracker-aligned: 117 incidents, last activity November 19, 2026"
+ },
+ "Eldorado": {
+  "incidents": 109,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/eldorado"
+  ],
+  "trackerBullet": "Public breach tracker records 109 attributed incidents for this operation; last recorded leak-site activity January 22, 2025.",
+  "reason": "Tracker-aligned: 109 incidents, last activity January 22, 2025"
+ },
+ "Chaos": {
+  "incidents": 106,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/chaos"
+  ],
+  "lastSeen": "Nov 2026",
+  "lastSeenPrecision": "verified",
+  "trackerBullet": "Public breach tracker records 106 attributed incidents for this operation; last recorded leak-site activity November 16, 2026.",
+  "reason": "Tracker-aligned: 106 incidents, last activity November 16, 2026"
+ },
+ "3AM": {
+  "incidents": 101,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/threeam"
+  ],
+  "lastSeen": "Oct 2026",
+  "lastSeenPrecision": "verified",
+  "trackerBullet": "Public breach tracker records 101 attributed incidents for this operation; last recorded leak-site activity October 09, 2026.",
+  "reason": "Tracker-aligned: 101 incidents, last activity October 09, 2026"
+ },
+ "Payload": {
+  "incidents": 96,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/payload"
+  ],
+  "lastSeen": "Nov 2026",
+  "lastSeenPrecision": "verified",
+  "trackerBullet": "Public breach tracker records 96 attributed incidents for this operation; last recorded leak-site activity November 17, 2026.",
+  "reason": "Tracker-aligned: 96 incidents, last activity November 17, 2026"
+ },
+ "REvil": {
+  "incidents": 89,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/revil"
+  ],
+  "lastSeen": "Nov 2022",
+  "lastSeenPrecision": "verified",
+  "trackerBullet": "Public breach tracker records 89 attributed incidents for this operation; last recorded leak-site activity November 28, 2022.",
+  "reason": "Tracker-aligned: 89 incidents, last activity November 28, 2022"
+ },
+ "Gold Dupont": {
+  "incidents": 84,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/ransomexx"
+  ],
+  "trackerBullet": "Public breach tracker records 84 attributed incidents for this operation; last recorded leak-site activity June 20, 2026.",
+  "reason": "Tracker-aligned: 84 incidents, last activity June 20, 2026"
+ },
+ "Warlock": {
+  "incidents": 78,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/warlock"
+  ],
+  "trackerBullet": "Public breach tracker records 78 attributed incidents for this operation; last recorded leak-site activity November 06, 2025.",
+  "reason": "Tracker-aligned: 78 incidents, last activity November 06, 2025"
+ },
+ "Aurora": {
+  "incidents": 77,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/aurora"
+  ],
+  "lastSeen": "Nov 2026",
+  "lastSeenPrecision": "verified",
+  "trackerBullet": "Public breach tracker records 77 attributed incidents for this operation; last recorded leak-site activity November 26, 2026.",
+  "reason": "Tracker-aligned: 77 incidents, last activity November 26, 2026"
+ },
+ "Cicada3301": {
+  "incidents": 75,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/cicada3301"
+  ],
+  "trackerBullet": "Public breach tracker records 75 attributed incidents for this operation; last recorded leak-site activity August 05, 2025.",
+  "reason": "Tracker-aligned: 75 incidents, last activity August 05, 2025"
+ },
+ "Insomnia": {
+  "incidents": 63,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/insomnia"
+  ],
+  "lastSeen": "Nov 2026",
+  "lastSeenPrecision": "verified",
+  "trackerBullet": "Public breach tracker records 63 attributed incidents for this operation; last recorded leak-site activity November 23, 2026.",
+  "reason": "Tracker-aligned: 63 incidents, last activity November 23, 2026"
+ },
+ "Gunra": {
+  "incidents": 54,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/gunra"
+  ],
+  "lastSeen": "Sep 2026",
+  "lastSeenPrecision": "verified",
+  "trackerBullet": "Public breach tracker records 54 attributed incidents for this operation; last recorded leak-site activity September 04, 2026.",
+  "reason": "Tracker-aligned: 54 incidents, last activity September 04, 2026"
+ },
+ "Maze": {
+  "incidents": 51,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/maze"
+  ],
+  "trackerBullet": "Public breach tracker records 51 attributed incidents for this operation; last recorded leak-site activity September 11, 2020.",
+  "reason": "Tracker-aligned: 51 incidents, last activity September 11, 2020"
+ },
+ "Crypto24": {
+  "incidents": 50,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/crypto24"
+  ],
+  "lastSeen": "Nov 2026",
+  "lastSeenPrecision": "verified",
+  "trackerBullet": "Public breach tracker records 50 attributed incidents for this operation; last recorded leak-site activity November 19, 2026.",
+  "reason": "Tracker-aligned: 50 incidents, last activity November 19, 2026"
+ },
+ "Nitrogen": {
+  "incidents": 49,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/nitrogen"
+  ],
+  "lastSeen": "Oct 2026",
+  "lastSeenPrecision": "verified",
+  "trackerBullet": "Public breach tracker records 49 attributed incidents for this operation; last recorded leak-site activity October 19, 2026.",
+  "reason": "Tracker-aligned: 49 incidents, last activity October 19, 2026"
+ },
+ "M3Rx": {
+  "incidents": 44,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/m3rx"
+  ],
+  "lastSeen": "Sep 2026",
+  "lastSeenPrecision": "verified",
+  "trackerBullet": "Public breach tracker records 44 attributed incidents for this operation; last recorded leak-site activity September 29, 2026.",
+  "reason": "Tracker-aligned: 44 incidents, last activity September 29, 2026"
+ },
+ "PixelLeaks": {
+  "incidents": 43,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/pixelleaks"
+  ],
+  "lastSeen": "Nov 2026",
+  "lastSeenPrecision": "verified",
+  "trackerBullet": "Public breach tracker records 43 attributed incidents for this operation; last recorded leak-site activity November 27, 2026.",
+  "reason": "Tracker-aligned: 43 incidents, last activity November 27, 2026"
+ },
+ "Embargo": {
+  "incidents": 41,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/embargo"
+  ],
+  "lastSeen": "Sep 2026",
+  "lastSeenPrecision": "verified",
+  "trackerBullet": "Public breach tracker records 41 attributed incidents for this operation; last recorded leak-site activity September 09, 2026.",
+  "reason": "Tracker-aligned: 41 incidents, last activity September 09, 2026"
+ },
+ "Nokoyawa": {
+  "incidents": 36,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/nokoyawa"
+  ],
+  "lastSeen": "Aug 2023",
+  "lastSeenPrecision": "verified",
+  "trackerBullet": "Public breach tracker records 36 attributed incidents for this operation; last recorded leak-site activity August 04, 2023.",
+  "reason": "Tracker-aligned: 36 incidents, last activity August 04, 2023"
+ },
+ "Werewolves": {
+  "incidents": 26,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/werewolves"
+  ],
+  "trackerBullet": "Public breach tracker records 26 attributed incidents for this operation; last recorded leak-site activity March 04, 2024.",
+  "reason": "Tracker-aligned: 26 incidents, last activity March 04, 2024"
+ },
+ "LAPSUS$": {
+  "incidents": 25,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/lapsus"
+  ],
+  "lastSeen": "Jun 2026",
+  "lastSeenPrecision": "verified",
+  "trackerBullet": "Public breach tracker records 25 attributed incidents for this operation; last recorded leak-site activity June 23, 2026.",
+  "reason": "Tracker-aligned: 25 incidents, last activity June 23, 2026"
+ },
+ "Underground": {
+  "incidents": 25,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/underground"
+  ],
+  "lastSeen": "Aug 2025",
+  "lastSeenPrecision": "verified",
+  "trackerBullet": "Public breach tracker records 25 attributed incidents for this operation; last recorded leak-site activity August 15, 2025.",
+  "reason": "Tracker-aligned: 25 incidents, last activity August 15, 2025"
+ },
+ "Moses Staff": {
+  "incidents": 16,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/mosesstaff"
+  ],
+  "trackerBullet": "Public breach tracker records 16 attributed incidents for this operation; last recorded leak-site activity December 18, 2021.",
+  "reason": "Tracker-aligned: 16 incidents, last activity December 18, 2021"
+ },
+ "Icarus": {
+  "incidents": 11,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/icarus"
+  ],
+  "lastSeen": "Jun 2026",
+  "lastSeenPrecision": "verified",
+  "trackerBullet": "Public breach tracker records 11 attributed incidents for this operation; last recorded leak-site activity June 23, 2026.",
+  "reason": "Tracker-aligned: 11 incidents, last activity June 23, 2026"
+ },
+ "Ransomed.vc": {
+  "incidents": 5,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/raznatovic"
+  ],
+  "lastSeen": "Jan 2024",
+  "lastSeenPrecision": "verified",
+  "status": "Dormant",
+  "trackerBullet": "Public breach tracker records 5 attributed incidents for this operation; last recorded leak-site activity January 07, 2024.",
+  "reason": "Tracker-aligned: 5 incidents, last activity January 07, 2024"
+ },
+ "NoName": {
+  "incidents": 3,
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/noname"
+  ],
+  "trackerBullet": "Public breach tracker records 3 attributed incidents for this operation; last recorded leak-site activity September 12, 2023.",
+  "reason": "Tracker-aligned: 3 incidents, last activity September 12, 2023"
+ }
+}

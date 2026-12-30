@@ -1,0 +1,21 @@
+{OPENING}
+
+{N} threat actors tracked - nation-state APTs, ransomware operations, hacktivists, mercenaries and e-crime crews - across {TYPES} actor types, {ORIGINS} origin countries and {INC} logged incidents. Every profile now links the reporting it was built from.
+
+What changed this month:
+{REWRITE_LINE}
+- {ADDED_N} operations that were missing entirely were added: {ADDED}. N0n is one of the fastest-rising ransomware brands of 2026 and leads Brandefense's ATLAS tracker for confirmed victims over the trailing 30 days.
+- Clop - the mass-exploitation operation behind MOVEit, GoAnywhere and Oracle E-Business Suite - sat in the database with four incidents and an unknown origin. It now carries its documented {CLOP} incidents and a real profile.
+- Ransomware incident counts were re-based on one public breach tracker, so every ransomware row now means the same thing. LockBit was listed at {LOCKBIT_OLD} incidents against a tracked {LOCKBIT}. The logged-incident total moved from 5,851 to {INC} because it is finally a figure you can compare across rows.
+- {MERGED_N} duplicate profiles were merged. Four of them were the same operation tracked twice under two vendor names: Gold Sahara and Akira, Recess Spider and Play, Dispossessor and Brain Spider, and DEV-0569 and BlackSuit. Their incident counts were being added twice, which is why the logged-incident total came down as the duplicates went.
+- {VER} actors now carry a verified last-seen date and {TARGETED} carry their target sectors - most of them had neither before.
+
+The viewer changed too. Profiles now show their own research sources, there are new filters for last-seen year and last-seen precision, and the "Active in 2026" chip actually filters now instead of only re-sorting. The accessibility pass also restored the focus ring that a stray CSS property had silently removed.
+
+{EXPORT_LINE}
+
+Free and continuously updated: shenouda.nl/threat-actor
+
+Joseph Shenouda
+
+#ThreatIntelligence #Cybersecurity #Ransomware #APT #CTF #InfoSec

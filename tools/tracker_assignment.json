@@ -1,0 +1,407 @@
+{
+ "assignment": {
+  "LockBit": "lockbit",
+  "Qilin": "qilin",
+  "Akira": "akira",
+  "Cl0p": "clop",
+  "Play": "play",
+  "The Gentlemen": "gentlemen",
+  "Inc Ransom": "incransom",
+  "RansomHub": "ransomhub",
+  "ALPHV": "alphv",
+  "DragonForce": "dragonforce",
+  "SafePay": "safepay",
+  "Black Basta": "blackbasta",
+  "Medusa": "medusa",
+  "BianLian": "bianlian",
+  "N0n": "n0n",
+  "Everest": "everest",
+  "8BASE": "8base",
+  "Lynx": "lynx",
+  "NightSpire": "nightspire",
+  "Conti": "conti",
+  "Brain Spider": "dispossessor",
+  "Rhysida": "rhysida",
+  "Hunters International": "hunters",
+  "KillSec": "killsec",
+  "Sinobi": "sinobi",
+  "Cactus": "cactus",
+  "RansomHouse": "ransomhouse",
+  "SilentRansomGroup": "silentransomgroup",
+  "Royal": "royal",
+  "Vice Society": "vicesociety",
+  "KryBit": "krybit",
+  "BlackSuit": "blacksuit",
+  "World Leaks": "worldleaks",
+  "Settra": "settra",
+  "ShinyHunters": "shinyhunters",
+  "Interlock": "interlock",
+  "BlackByte": "blackbyte",
+  "Anubis": "anubis",
+  "NoEscape": "noescape",
+  "Brain Cipher": "braincipher",
+  "DeadLock": "deadlock",
+  "Eldorado": "eldorado",
+  "Chaos": "chaos",
+  "3AM": "threeam",
+  "Payload": "payload",
+  "REvil": "revil",
+  "Gold Dupont": "ransomexx",
+  "Warlock": "warlock",
+  "Aurora": "aurora",
+  "Cicada3301": "cicada3301",
+  "Insomnia": "insomnia",
+  "Gunra": "gunra",
+  "Maze": "maze",
+  "Crypto24": "crypto24",
+  "Nitrogen": "nitrogen",
+  "M3Rx": "m3rx",
+  "PixelLeaks": "pixelleaks",
+  "Embargo": "embargo",
+  "Nokoyawa": "nokoyawa",
+  "Werewolves": "werewolves",
+  "LAPSUS$": "lapsus",
+  "Underground": "underground",
+  "Moses Staff": "mosesstaff",
+  "Icarus": "icarus",
+  "Ransomed.vc": "raznatovic",
+  "NoName": "noname"
+ },
+ "rows": {
+  "8base": {
+   "name": "8base",
+   "incidents": 448,
+   "record": null
+  },
+  "akira": {
+   "name": "Akira",
+   "incidents": 1681,
+   "record": null
+  },
+  "alphv": {
+   "name": "Alphv",
+   "incidents": 727,
+   "record": null
+  },
+  "anubis": {
+   "name": "Anubis",
+   "incidents": 126,
+   "record": null
+  },
+  "aurora": {
+   "name": "Aurora",
+   "incidents": 77,
+   "record": null
+  },
+  "bianlian": {
+   "name": "Bianlian",
+   "incidents": 507,
+   "record": null
+  },
+  "blackbasta": {
+   "name": "Blackbasta",
+   "incidents": 522,
+   "record": null
+  },
+  "blackbyte": {
+   "name": "Blackbyte",
+   "incidents": 147,
+   "record": null
+  },
+  "blacksuit": {
+   "name": "Blacksuit",
+   "incidents": 183,
+   "record": null
+  },
+  "braincipher": {
+   "name": "Brain Cipher",
+   "incidents": 119,
+   "record": null
+  },
+  "cactus": {
+   "name": "Cactus",
+   "incidents": 247,
+   "record": null
+  },
+  "chaos": {
+   "name": "Chaos",
+   "incidents": 106,
+   "record": null
+  },
+  "cicada3301": {
+   "name": "Cicada3301",
+   "incidents": 75,
+   "record": null
+  },
+  "conti": {
+   "name": "Conti",
+   "incidents": 351,
+   "record": null
+  },
+  "crypto24": {
+   "name": "Crypto24",
+   "incidents": 50,
+   "record": null
+  },
+  "deadlock": {
+   "name": "Deadlock",
+   "incidents": 117,
+   "record": null
+  },
+  "dragonforce": {
+   "name": "DragonForce",
+   "incidents": 673,
+   "record": null
+  },
+  "eldorado": {
+   "name": "ElDorado",
+   "incidents": 109,
+   "record": null
+  },
+  "embargo": {
+   "name": "Embargo",
+   "incidents": 41,
+   "record": null
+  },
+  "everest": {
+   "name": "Everest",
+   "incidents": 453,
+   "record": null
+  },
+  "gentlemen": {
+   "name": "The Gentlemen",
+   "incidents": 1231,
+   "record": null
+  },
+  "gunra": {
+   "name": "Gunra",
+   "incidents": 54,
+   "record": null
+  },
+  "gunraransomware": {
+   "name": "Gunra Ransomware",
+   "incidents": 1,
+   "record": null
+  },
+  "icarus": {
+   "name": "Icarus",
+   "incidents": 11,
+   "record": null
+  },
+  "incransom": {
+   "name": "INC Ransom",
+   "incidents": 1105,
+   "record": null
+  },
+  "insomnia": {
+   "name": "Insomnia",
+   "incidents": 63,
+   "record": null
+  },
+  "interlock": {
+   "name": "Interlock",
+   "incidents": 164,
+   "record": null
+  },
+  "krybit": {
+   "name": "Krybit",
+   "incidents": 184,
+   "record": null
+  },
+  "lapsus": {
+   "name": "Lapsus$",
+   "incidents": 25,
+   "record": null
+  },
+  "lockbit": {
+   "name": "LockBit",
+   "incidents": 3443,
+   "record": null
+  },
+  "lynx": {
+   "name": "Lynx",
+   "incidents": 415,
+   "record": null
+  },
+  "m3rx": {
+   "name": "M3rx",
+   "incidents": 44,
+   "record": null
+  },
+  "maze": {
+   "name": "Maze",
+   "incidents": 51,
+   "record": null
+  },
+  "medusa": {
+   "name": "Medusa",
+   "incidents": 514,
+   "record": null
+  },
+  "mosesstaff": {
+   "name": "Mosesstaff",
+   "incidents": 16,
+   "record": null
+  },
+  "nightspire": {
+   "name": "NightSpire",
+   "incidents": 384,
+   "record": null
+  },
+  "nitrogen": {
+   "name": "Nitrogen",
+   "incidents": 49,
+   "record": null
+  },
+  "noescape": {
+   "name": "Noescape",
+   "incidents": 124,
+   "record": null
+  },
+  "noname": {
+   "name": "Noname",
+   "incidents": 3,
+   "record": null
+  },
+  "payload": {
+   "name": "Payload",
+   "incidents": 96,
+   "record": null
+  },
+  "play": {
+   "name": "Play",
+   "incidents": 1359,
+   "record": null
+  },
+  "qilin": {
+   "name": "Qilin",
+   "incidents": 2561,
+   "record": null
+  },
+  "ransomexx": {
+   "name": "Ransomexx",
+   "incidents": 84,
+   "record": null
+  },
+  "ransomhouse": {
+   "name": "RansomHouse",
+   "incidents": 228,
+   "record": null
+  },
+  "ransomhub": {
+   "name": "Ransomhub",
+   "incidents": 833,
+   "record": null
+  },
+  "raznatovic": {
+   "name": "Raznatovic",
+   "incidents": 5,
+   "record": null
+  },
+  "revil": {
+   "name": "Revil",
+   "incidents": 89,
+   "record": null
+  },
+  "rhysida": {
+   "name": "Rhysida",
+   "incidents": 341,
+   "record": null
+  },
+  "royal": {
+   "name": "Royal",
+   "incidents": 211,
+   "record": null
+  },
+  "safepay": {
+   "name": "SafePay",
+   "incidents": 644,
+   "record": null
+  },
+  "settra": {
+   "name": "Settra",
+   "incidents": 171,
+   "record": null
+  },
+  "shinyhunters": {
+   "name": "ShinyHunters",
+   "incidents": 169,
+   "record": null
+  },
+  "threeam": {
+   "name": "Threeam",
+   "incidents": 101,
+   "record": null
+  },
+  "underground": {
+   "name": "Underground",
+   "incidents": 25,
+   "record": null
+  },
+  "vicesociety": {
+   "name": "Vicesociety",
+   "incidents": 188,
+   "record": null
+  },
+  "warlock": {
+   "name": "Warlock",
+   "incidents": 78,
+   "record": null
+  },
+  "werewolves": {
+   "name": "Werewolves",
+   "incidents": 26,
+   "record": null
+  },
+  "worldleaks": {
+   "name": "Worldleaks",
+   "incidents": 175,
+   "record": null
+  },
+  "n0n": {
+   "name": "N0n",
+   "incidents": 462,
+   "record": null
+  },
+  "pixelleaks": {
+   "name": "Pixelleaks",
+   "incidents": 43,
+   "record": null
+  },
+  "killsec": {
+   "name": "KillSec",
+   "incidents": 285,
+   "record": null
+  },
+  "sinobi": {
+   "name": "Sinobi",
+   "incidents": 274,
+   "record": null
+  },
+  "silentransomgroup": {
+   "name": "SilentRansomGroup",
+   "incidents": 216,
+   "record": null
+  },
+  "nokoyawa": {
+   "name": "Nokoyawa",
+   "incidents": 36,
+   "record": null
+  },
+  "clop": {
+   "name": "Clop",
+   "incidents": 1369,
+   "record": null
+  },
+  "hunters": {
+   "name": "Hunters",
+   "incidents": 305,
+   "record": null
+  },
+  "dispossessor": {
+   "name": "Dispossessor",
+   "incidents": 344,
+   "record": null
+  }
+ }
+}

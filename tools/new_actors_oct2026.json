@@ -1,0 +1,306 @@
+[
+  {
+    "id": "Integrity Technology Group-796",
+    "name": "Integrity Technology Group",
+    "aliases": [
+      "Integrity Technology Group",
+      "Integrity Tech",
+      "Integrity Technology"
+    ],
+    "origin": "China",
+    "type": "Access Broker",
+    "sophistication": "High",
+    "incidents": 1,
+    "status": "Active",
+    "firstSeen": "2021",
+    "targets": "Government, critical manufacturing, healthcare, IT, education, religious organisations (US and allied governments; also Southeast Asia and Africa)",
+    "summary": "China-based for-profit company publicly identified on 8 October 2026 by CISA, the FBI, the NSA and nine international partners as a government-linked enabler for China-aligned threat actors. Rather than operating its own intrusion campaigns, Integrity Technology Group supplies a shared exploitation service: a large commercial scanning and vulnerability-research toolset (MicroScan, EBurst, dirsearch, Fscan, ksubdomain, masscan, sqlmap, wpscan and others) sold to customers who then carry out the intrusion, giving the group the access broker economics of scale. Partners have pivoted through VPN appliances, ECP/SMB/RPC, IIS, GitLab and ONLYOFFICE, and Microsoft assessed with high confidence that Integrity Technology Group supplied capabilities to threat actors consistent with Flax Typhoon, Ethereal Panda and Red Juliett.",
+    "notable": [
+      "Joint advisory AA26-281A issued 8 October 2026 by CISA, FBI, NSA, NCSC-UK, ASD ACSC, Canadian Centre for Cyber Security, Japan NPA/NCO, NZ NCSC and Spain CNI",
+      "Commercial service model: sells a shared exploitation toolset to many customers instead of operating its own intrusion campaigns",
+      "MicroScan scanning suite contained more than 1,300 penetration-testing scripts, in use since 2017",
+      "EBurst credential tool sprays passwords against Exchange and Microsoft 365 via ECP, EWS, OAB, OWA, RPC, API, MAPI, PowerShell, Autodiscover and ActiveSync",
+      "Partners weaponise aged but unpatched edge devices: CVE-2014-6278 Shellshock, CVE-2015-3306, CVE-2015-5477, CVE-2016-3081 Struts, CVE-2019-11510 Pulse Secure, CVE-2021-22205 GitLab, CVE-2021-3199 ONLYOFFICE, CVE-2023-22894 Strapi",
+      "Maintains SoftEther VPN persistence by running conhost.exe and dllhost.exe side-by-side so the binary blends into a normal System32 directory",
+      "curlc4.txt PHP implant steals Exchange mail and decrypts with RC4/AES-128-CBC, resolving command-and-control through natcloudservice[.]com",
+      "office-cli and DC.exe used for Microsoft 365 exfiltration and DCSync Active Directory credential theft",
+      "live700_v1.exe and DiagTrack.exe harvest credentials through injected JavaScript and beacon out over DNS to dns.studiocloud[.]xyz",
+      "Active since at least mid-January 2021",
+      "FBI seized multiple domains attributed to the group in connection with the 2026 advisory",
+      "Microsoft assessed with high confidence the group supplied capabilities to threat actors consistent with Flax Typhoon, Ethereal Panda and Red Juliett"
+    ],
+    "lastSeen": "Oct 2026",
+    "lastSeenPrecision": "verified"
+  },
+  {
+    "id": "KryBit-797",
+    "name": "KryBit",
+    "aliases": [
+      "KryBit",
+      "Krybit"
+    ],
+    "origin": "Russia",
+    "type": "Ransomware Gang",
+    "sophistication": "Mid",
+    "incidents": 20,
+    "status": "Active",
+    "firstSeen": "Mar 2026",
+    "targets": "Manufacturing, industrial, healthcare, cross-sector SMB and mid-market",
+    "summary": "Ransomware-as-a-service brand launched around March 2026 and one of the fastest-rising new entrants of the year, claiming more than 36 victims in its first months. It stands out for genuine cross-platform capability, shipping native encryptors for Windows, Linux, ESXi and NAS appliances in a single RaaS offering. KryBit is a fixture of 2026 industrial-sector reporting, where it was the single most active new brand of the second quarter.",
+    "notable": [
+      "Launched around March 2026 and claimed 36+ victims within its first few months",
+      "20 industrial-sector claims recorded in Q2 2026 - the highest tally for any brand new to the scene that quarter",
+      "Cross-platform encryptors covering Windows, Linux, ESXi and NAS appliances",
+      "Leak site and RaaS panel were breached by fellow RaaS operator 0APT on 13 April 2026, exposing affiliate and victim data",
+      "0APT responded by leaking KryBit's internal chats, with KryBit counter-leaking 0APT's own data",
+      "Concentrated targeting of manufacturing and industrial environments"
+    ],
+    "lastSeen": "Sept 2026",
+    "lastSeenPrecision": "verified"
+  },
+  {
+    "id": "0APT-798",
+    "name": "0APT",
+    "aliases": [
+      "0APT",
+      "Zero APT"
+    ],
+    "origin": "Unknown",
+    "type": "Ransomware Gang",
+    "sophistication": "Mid",
+    "incidents": 2,
+    "status": "Active",
+    "firstSeen": "2026",
+    "targets": "Ransomware-as-a-service affiliates and downstream leak sites",
+    "summary": "Emerging ransomware-as-a-service brand from 2026 that made its name by inverting the usual power balance and attacking other criminal operations rather than enterprises. On 13 April 2026 it compromised the KryBit RaaS panel and leak site, and the two groups then traded reciprocal leaks of each other's internal material. The episode is a clear signal that RaaS platforms are now treated as intelligence targets by their own peers.",
+    "notable": [
+      "Breached the KryBit RaaS panel and leak site on 13 April 2026",
+      "Exposed KryBit affiliate and victim data in the intrusion",
+      "KryBit counter-leaked 0APT internal data in retaliation, exposing the feud publicly",
+      "One of the most visible examples of intra-crime RaaS-on-RaaS conflict in 2026",
+      "Demonstrates that RaaS panels are high-value intelligence targets for peer criminal groups"
+    ],
+    "lastSeen": "Apr 2026",
+    "lastSeenPrecision": "verified"
+  },
+  {
+    "id": "Insomnia-799",
+    "name": "Insomnia",
+    "aliases": [
+      "Insomnia",
+      "Insomnia Ransomware"
+    ],
+    "origin": "Worldwide",
+    "type": "Data Extortion",
+    "sophistication": "Mid",
+    "incidents": 3,
+    "status": "Active",
+    "firstSeen": "2025",
+    "targets": "Healthcare and health insurance (US-first), small and mid-market enterprises",
+    "summary": "Data-theft extortion operation that concentrates almost exclusively on the US healthcare and health-insurance sector, using stolen credentials as its primary entry point rather than exploiting infrastructure. Rather than encrypt systems, the group exfiltrates data and extorts victims with the threat of publication, which has driven a multi-state regulatory and breach-notification response.",
+    "notable": [
+      "Data-theft extortion model with no encryption component",
+      "Focus on US healthcare and health insurance providers",
+      "Relies primarily on stolen credentials for initial access",
+      "Breach notifications implicated more than 160,000 individuals in a single reported case",
+      "Cited alongside KryBit in 2026 reporting on the year's new ransomware entrants",
+      "Multiple cases have progressed to state-level breach notification"
+    ],
+    "lastSeen": "2026",
+    "lastSeenPrecision": "verified"
+  },
+  {
+    "id": "Settra-800",
+    "name": "Settra",
+    "aliases": [
+      "Settra"
+    ],
+    "origin": "Unknown",
+    "type": "Data Extortion",
+    "sophistication": "Low",
+    "incidents": 13,
+    "status": "Active",
+    "firstSeen": "Jun 2026",
+    "targets": "VPN and remote-access credentials, cross-sector SMB",
+    "summary": "Newly emerged pure data-theft extortion operation first observed in June 2026 that quickly built a meaningful industrial-sector victim count. Settra never deploys an encryptor; its playbook is to obtain VPN credentials, pivot to internal data, and threaten publication. It was one of five groups to appear from a standing start during the second quarter of 2026.",
+    "notable": [
+      "First observed in June 2026",
+      "13 industrial-sector claims in Q2 2026, up from none in Q1 2026",
+      "Pure data-theft extortion - no encryptor is used",
+      "Initial access centres on purchasing or stealing VPN and remote-access credentials",
+      "One of five new groups to emerge from nothing during Q2 2026"
+    ],
+    "lastSeen": "Sept 2026",
+    "lastSeenPrecision": "verified"
+  },
+  {
+    "id": "Aurora-801",
+    "name": "Aurora",
+    "aliases": [
+      "Aurora Ransomware"
+    ],
+    "origin": "Unknown",
+    "type": "Ransomware Gang",
+    "sophistication": "Mid",
+    "incidents": 13,
+    "status": "Active",
+    "firstSeen": "2026",
+    "targets": "Manufacturing, industrial and cross-sector mid-market",
+    "summary": "Ransomware operation that emerged during the second quarter of 2026 and immediately posted a double-digit claim count against industrial targets, making it one of the fastest-rising new groups of the year. Aurora's victim numbers arrived in a single steep quarter rather than a gradual ramp, suggesting a well-resourced operation from launch rather than a slow-burn affiliate brand.",
+    "notable": [
+      "Registered zero claims in Q1 2026 then 13 industrial claims in Q2 2026",
+      "Among the highest-velocity new entrants of 2026",
+      "Concentrated targeting of manufacturing and industrial environments",
+      "Rapid scaling characteristic of a well-resourced launch rather than organic affiliate growth"
+    ],
+    "lastSeen": "Sept 2026",
+    "lastSeenPrecision": "verified"
+  },
+  {
+    "id": "Bavacai-802",
+    "name": "Bavacai",
+    "aliases": [
+      "Bavacai"
+    ],
+    "origin": "Unknown",
+    "type": "Ransomware Gang",
+    "sophistication": "Mid",
+    "incidents": 12,
+    "status": "Active",
+    "firstSeen": "2026",
+    "targets": "Manufacturing, industrial, retail and logistics",
+    "summary": "Ransomware group that entered the scene during the second quarter of 2026 and built a double-digit industrial claim count in its debut period. Bavacai belongs to the cohort of new 2026 brands whose visibility came almost entirely from industrial-sector telemetry rather than consumer-facing leak-site posting.",
+    "notable": [
+      "Zero claims in Q1 2026 followed by 12 industrial claims in Q2 2026",
+      "Industrial and manufacturing concentration",
+      "Visibility driven by industrial telemetry rather than broad leak-site posting",
+      "Part of the five-group cohort of new Q2 2026 entrants"
+    ],
+    "lastSeen": "Sept 2026",
+    "lastSeenPrecision": "verified"
+  },
+  {
+    "id": "M3Rx-803",
+    "name": "M3Rx",
+    "aliases": [
+      "M3Rx",
+      "M3Rx Ransomware"
+    ],
+    "origin": "Unknown",
+    "type": "Ransomware Gang",
+    "sophistication": "Mid",
+    "incidents": 10,
+    "status": "Active",
+    "firstSeen": "2026",
+    "targets": "Manufacturing and industrial operators",
+    "summary": "New ransomware operation observed from the second quarter of 2026 that posted ten industrial claims in its first half-year of visibility. M3Rx is one of several 2026 entrants competing for the same manufacturing and industrial victim pool, a segment that saw heavy contesting between established brands and newcomers during the year.",
+    "notable": [
+      "Went from zero claims in Q1 2026 to 10 industrial claims in Q2 2026",
+      "Manufacturing and industrial focus",
+      "Entered a crowded 2026 manufacturing-targeting market",
+      "Recognised in Q2 2026 industrial ransomware reporting"
+    ],
+    "lastSeen": "Sept 2026",
+    "lastSeenPrecision": "verified"
+  },
+  {
+    "id": "3AM-804",
+    "name": "3AM",
+    "aliases": [
+      "3AM",
+      "3AM Ransomware",
+      "ThreeAM"
+    ],
+    "origin": "Unknown",
+    "type": "Ransomware Gang",
+    "sophistication": "Low",
+    "incidents": 9,
+    "status": "Active",
+    "firstSeen": "2026",
+    "targets": "Manufacturing, industrial and small-to-mid-market business",
+    "summary": "Ransomware operation that surfaced in the second quarter of 2026 with nine industrial-sector claims. Operating at the smaller end of the new-entrant cohort, 3AM has stayed deliberately low-profile compared with brands such as KryBit or Aurora, relying on volume over spectacle to build its victim base.",
+    "notable": [
+      "Nine industrial claims recorded in Q2 2026, from a standing start in Q1",
+      "Lower-volume, quieter operating profile than larger 2026 entrants",
+      "Targets manufacturing, industrial and small-to-mid-market business",
+      "Part of the five new groups to appear during Q2 2026"
+    ],
+    "lastSeen": "Sept 2026",
+    "lastSeenPrecision": "verified"
+  },
+  {
+    "id": "Icarus-805",
+    "name": "Icarus",
+    "aliases": [
+      "Icarus",
+      "Icarus Ransomware"
+    ],
+    "origin": "Unknown",
+    "type": "Ransomware Gang",
+    "sophistication": "Low",
+    "incidents": 1,
+    "status": "Tracked",
+    "firstSeen": "May 2026",
+    "targets": "Cross-sector, early-stage targeting",
+    "summary": "Newly observed ransomware operation first recorded in May 2026. Icarus remains at an early tracking stage with limited confirmed activity, and is included here because its emergence alongside KryBit and Settra marks the broader 2026 expansion of the ransomware ecosystem into fresh brands.",
+    "notable": [
+      "First observed in May 2026",
+      "Emerged in the same period as KryBit and Settra",
+      "Limited confirmed activity - tracked as an early-stage operation",
+      "Signals continued brand churn in the 2026 ransomware ecosystem"
+    ],
+    "lastSeen": "May 2026",
+    "lastSeenPrecision": "estimated"
+  },
+  {
+    "id": "Payload-806",
+    "name": "Payload",
+    "aliases": [
+      "Payload",
+      "Payload Ransomware"
+    ],
+    "origin": "Unknown",
+    "type": "Ransomware Gang",
+    "sophistication": "Mid",
+    "incidents": 2,
+    "status": "Active",
+    "firstSeen": "2026",
+    "targets": "Cross-sector SMB and mid-market",
+    "summary": "Ransomware brand that emerged during 2026 and is regularly grouped with the year's new wave of operators, including DeadLock and KryBit. Payload operates as a comparatively small brand that relies on affiliate capacity rather than bespoke tooling.",
+    "notable": [
+      "Emerged during 2026 and cited among the year's new ransomware entrants",
+      "Grouped with DeadLock and KryBit in 2026 new-brand reporting",
+      "Affiliate-dependent operating model",
+      "Active against SMB and mid-market targets"
+    ],
+    "lastSeen": "2026",
+    "lastSeenPrecision": "estimated"
+  },
+  {
+    "id": "Storm-2460-807",
+    "name": "Storm-2460",
+    "aliases": [
+      "Storm-2460",
+      "Storm-2460 cluster"
+    ],
+    "origin": "China",
+    "type": "APT",
+    "sophistication": "Mid",
+    "incidents": 2,
+    "status": "Active",
+    "firstSeen": "2023",
+    "targets": "Government, defence, IT and telecommunications (US, Latin America and others)",
+    "summary": "China-linked threat cluster tracked by Microsoft as Storm-2460 and previously associated with the UNC5221 umbrella, which Microsoft has been progressively splitting into distinct activity clusters as its visibility improves. Storm-2460 is best known for exploiting the zero-day in the Windows Common Log File System to deploy ransomware, a pivot from the espionage tooling that characterised earlier UNC5221 operations.",
+    "notable": [
+      "Exploited CVE-2024-38063, a zero-day in the Windows Common Log File System (CLFS)",
+      "Deployed ransomware rather than the espionage implants typical of earlier UNC5221 activity",
+      "Microsoft split the broad UNC5221 umbrella into discrete activity clusters, of which Storm-2460 is one",
+      "Tracked separately from Storm-1818, another Microsoft-named Storm cluster using PlugX",
+      "Attacked US and Latin American organisations alongside targeted industries",
+      "Reflects the Chinese tooling ecosystem including PlugX-family loaders",
+      "Cross-references the Hafnium record on this platform, which carries the wider UNC5221 / Silk Typhoon aliases"
+    ],
+    "lastSeen": "2026",
+    "lastSeenPrecision": "verified"
+  }
+]

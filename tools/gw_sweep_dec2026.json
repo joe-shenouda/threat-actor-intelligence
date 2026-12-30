@@ -1,0 +1,883 @@
+{
+ "2027dataleaks": {
+  "slug": "2027dataleaks",
+  "http": 200,
+  "incidents": 117,
+  "name": "2",
+  "latestRaw": "December 18, 2026",
+  "type": "Ransomware / extortion",
+  "title": "2027 Dataleaks Ransomware Breach Tracker (117 incidents) | GalaxyWarden"
+ },
+ "8base": {
+  "slug": "8base",
+  "http": 200,
+  "incidents": 448,
+  "name": "8",
+  "latestRaw": "February 01, 2025",
+  "type": "Ransomware / extortion",
+  "title": "8base Ransomware Breach Tracker (448 incidents) | GalaxyWarden"
+ },
+ "akira": {
+  "slug": "akira",
+  "http": 200,
+  "incidents": 1703,
+  "name": "A",
+  "latestRaw": "December 14, 2026",
+  "type": "Ransomware / extortion",
+  "title": "Akira Ransomware Breach Tracker (1703 incidents) | GalaxyWarden"
+ },
+ "alphv": {
+  "slug": "alphv",
+  "http": 200,
+  "incidents": 727,
+  "name": "A",
+  "latestRaw": "June 03, 2025",
+  "type": "Ransomware / extortion",
+  "title": "Alphv Ransomware Breach Tracker (727 incidents) | GalaxyWarden"
+ },
+ "anubis": {
+  "slug": "anubis",
+  "http": 200,
+  "incidents": 133,
+  "name": "A",
+  "latestRaw": "December 16, 2026",
+  "type": "Ransomware / extortion",
+  "title": "Anubis Ransomware Breach Tracker (133 incidents) | GalaxyWarden"
+ },
+ "apt73": {
+  "slug": "apt73",
+  "http": 200,
+  "incidents": 157,
+  "name": "A",
+  "latestRaw": "November 30, 2026",
+  "type": "Ransomware / extortion",
+  "title": "APT73 Ransomware Breach Tracker (157 incidents) | GalaxyWarden"
+ },
+ "arcusmedia": {
+  "slug": "arcusmedia",
+  "http": 200,
+  "incidents": 117,
+  "name": "A",
+  "latestRaw": "October 09, 2026",
+  "type": "Ransomware / extortion",
+  "title": "Arcus Media Ransomware Breach Tracker (117 incidents) | GalaxyWarden"
+ },
+ "aurora": {
+  "slug": "aurora",
+  "http": 200,
+  "incidents": 88,
+  "name": "A",
+  "latestRaw": "December 16, 2026",
+  "type": "Ransomware / extortion",
+  "title": "Aurora Ransomware Breach Tracker (88 incidents) | GalaxyWarden"
+ },
+ "avaddon": {
+  "slug": "avaddon",
+  "http": 200,
+  "incidents": 146,
+  "name": "A",
+  "latestRaw": "September 09, 2021",
+  "type": "Ransomware / extortion",
+  "title": "Avaddon Ransomware Breach Tracker (146 incidents) | GalaxyWarden"
+ },
+ "babuk2": {
+  "slug": "babuk2",
+  "http": 200,
+  "incidents": 178,
+  "name": "B",
+  "latestRaw": "April 06, 2025",
+  "type": "Ransomware / extortion",
+  "title": "Babuk2 Ransomware Breach Tracker (178 incidents) | GalaxyWarden"
+ },
+ "bavacai": {
+  "slug": "bavacai",
+  "http": 200,
+  "incidents": 292,
+  "name": "B",
+  "latestRaw": "December 19, 2026",
+  "type": "Ransomware / extortion",
+  "title": "Bavacai Ransomware Breach Tracker (292 incidents) | GalaxyWarden"
+ },
+ "bianlian": {
+  "slug": "bianlian",
+  "http": 200,
+  "incidents": 507,
+  "name": "B",
+  "latestRaw": "September 19, 2025",
+  "type": "Ransomware / extortion",
+  "title": "Bianlian Ransomware Breach Tracker (507 incidents) | GalaxyWarden"
+ },
+ "blackbasta": {
+  "slug": "blackbasta",
+  "http": 200,
+  "incidents": 522,
+  "name": "B",
+  "latestRaw": "December 17, 2024",
+  "type": "Ransomware / extortion",
+  "title": "Blackbasta Ransomware Breach Tracker (522 incidents) | GalaxyWarden"
+ },
+ "blackbyte": {
+  "slug": "blackbyte",
+  "http": 200,
+  "incidents": 147,
+  "name": "B",
+  "latestRaw": "September 11, 2025",
+  "type": "Ransomware / extortion",
+  "title": "Blackbyte Ransomware Breach Tracker (147 incidents) | GalaxyWarden"
+ },
+ "blacksuit": {
+  "slug": "blacksuit",
+  "http": 200,
+  "incidents": 183,
+  "name": "B",
+  "latestRaw": "May 29, 2025",
+  "type": "Ransomware / extortion",
+  "title": "Blacksuit Ransomware Breach Tracker (183 incidents) | GalaxyWarden"
+ },
+ "braincipher": {
+  "slug": "braincipher",
+  "http": 200,
+  "incidents": 164,
+  "name": "B",
+  "latestRaw": "December 15, 2026",
+  "type": "Ransomware / extortion",
+  "title": "Brain Cipher Ransomware Breach Tracker (164 incidents) | GalaxyWarden"
+ },
+ "cactus": {
+  "slug": "cactus",
+  "http": 200,
+  "incidents": 247,
+  "name": "C",
+  "latestRaw": "March 17, 2025",
+  "type": "Ransomware / extortion",
+  "title": "Cactus Ransomware Breach Tracker (247 incidents) | GalaxyWarden"
+ },
+ "chaos": {
+  "slug": "chaos",
+  "http": 200,
+  "incidents": 106,
+  "name": "C",
+  "latestRaw": "November 16, 2026",
+  "type": "Ransomware / extortion",
+  "title": "Chaos Ransomware Breach Tracker (106 incidents) | GalaxyWarden"
+ },
+ "cicada3301": {
+  "slug": "cicada3301",
+  "http": 200,
+  "incidents": 75,
+  "name": "C",
+  "latestRaw": "August 05, 2025",
+  "type": "Ransomware / extortion",
+  "title": "Cicada3301 Ransomware Breach Tracker (75 incidents) | GalaxyWarden"
+ },
+ "cloak": {
+  "slug": "cloak",
+  "http": 200,
+  "incidents": 175,
+  "name": "C",
+  "latestRaw": "November 19, 2026",
+  "type": "Ransomware / extortion",
+  "title": "Cloak Ransomware Breach Tracker (175 incidents) | GalaxyWarden"
+ },
+ "clop": {
+  "slug": "clop",
+  "http": 200,
+  "incidents": 1370,
+  "name": "C",
+  "latestRaw": "December 02, 2026",
+  "type": "Ransomware / extortion",
+  "title": "Clop Ransomware Breach Tracker (1370 incidents) | GalaxyWarden"
+ },
+ "coinbasecartel": {
+  "slug": "coinbasecartel",
+  "http": 200,
+  "incidents": 213,
+  "name": "C",
+  "latestRaw": "August 24, 2026",
+  "type": "Ransomware / extortion",
+  "title": "Coinbase Cartel Ransomware Breach Tracker (213 incidents) | GalaxyWarden"
+ },
+ "conti": {
+  "slug": "conti",
+  "http": 200,
+  "incidents": 351,
+  "name": "C",
+  "latestRaw": "October 24, 2024",
+  "type": "Ransomware / extortion",
+  "title": "Conti Ransomware Breach Tracker (351 incidents) | GalaxyWarden"
+ },
+ "crypto24": {
+  "slug": "crypto24",
+  "http": 200,
+  "incidents": 50,
+  "name": "C",
+  "latestRaw": "November 19, 2026",
+  "type": "Ransomware / extortion",
+  "title": "Crypto24 Ransomware Breach Tracker (50 incidents) | GalaxyWarden"
+ },
+ "deadlock": {
+  "slug": "deadlock",
+  "http": 200,
+  "incidents": 118,
+  "name": "D",
+  "latestRaw": "December 01, 2026",
+  "type": "Ransomware / extortion",
+  "title": "Deadlock Ransomware Breach Tracker (118 incidents) | GalaxyWarden"
+ },
+ "devman": {
+  "slug": "devman",
+  "http": 200,
+  "incidents": 183,
+  "name": "D",
+  "latestRaw": "March 03, 2026",
+  "type": "Ransomware / extortion",
+  "title": "Devman Ransomware Breach Tracker (183 incidents) | GalaxyWarden"
+ },
+ "direwolf": {
+  "slug": "direwolf",
+  "http": 200,
+  "incidents": 150,
+  "name": "D",
+  "latestRaw": "November 27, 2026",
+  "type": "Ransomware / extortion",
+  "title": "Direwolf Ransomware Breach Tracker (150 incidents) | GalaxyWarden"
+ },
+ "dispossessor": {
+  "slug": "dispossessor",
+  "http": 200,
+  "incidents": 344,
+  "name": "D",
+  "latestRaw": "October 27, 2024",
+  "type": "Ransomware / extortion",
+  "title": "Dispossessor Ransomware Breach Tracker (344 incidents) | GalaxyWarden"
+ },
+ "dragonforce": {
+  "slug": "dragonforce",
+  "http": 200,
+  "incidents": 673,
+  "name": "D",
+  "latestRaw": "October 30, 2026",
+  "type": "Ransomware / extortion",
+  "title": "DragonForce Ransomware Breach Tracker (673 incidents) | GalaxyWarden"
+ },
+ "eldorado": {
+  "slug": "eldorado",
+  "http": 200,
+  "incidents": 109,
+  "name": "E",
+  "latestRaw": "January 22, 2025",
+  "type": "Ransomware / extortion",
+  "title": "ElDorado Ransomware Breach Tracker (109 incidents) | GalaxyWarden"
+ },
+ "embargo": {
+  "slug": "embargo",
+  "http": 200,
+  "incidents": 41,
+  "name": "E",
+  "latestRaw": "September 09, 2026",
+  "type": "Ransomware / extortion",
+  "title": "Embargo Ransomware Breach Tracker (41 incidents) | GalaxyWarden"
+ },
+ "everest": {
+  "slug": "everest",
+  "http": 200,
+  "incidents": 461,
+  "name": "E",
+  "latestRaw": "December 11, 2026",
+  "type": "Ransomware / extortion",
+  "title": "Everest Ransomware Breach Tracker (461 incidents) | GalaxyWarden"
+ },
+ "fog": {
+  "slug": "fog",
+  "http": 200,
+  "incidents": 189,
+  "name": "F",
+  "latestRaw": "March 20, 2025",
+  "type": "Ransomware / extortion",
+  "title": "Fog Ransomware Breach Tracker (189 incidents) | GalaxyWarden"
+ },
+ "funksec": {
+  "slug": "funksec",
+  "http": 200,
+  "incidents": 170,
+  "name": "F",
+  "latestRaw": "June 05, 2025",
+  "type": "Ransomware / extortion",
+  "title": "Funksec Ransomware Breach Tracker (170 incidents) | GalaxyWarden"
+ },
+ "genesis": {
+  "slug": "genesis",
+  "http": 200,
+  "incidents": 147,
+  "name": "G",
+  "latestRaw": "December 17, 2026",
+  "type": "Ransomware / extortion",
+  "title": "Genesis Ransomware Breach Tracker (147 incidents) | GalaxyWarden"
+ },
+ "gentlemen": {
+  "slug": "gentlemen",
+  "http": 200,
+  "incidents": 1356,
+  "name": "T",
+  "latestRaw": "December 17, 2026",
+  "type": "Ransomware / extortion",
+  "title": "The Gentlemen Ransomware Breach Tracker (1356 incidents) | GalaxyWarden"
+ },
+ "gunra": {
+  "slug": "gunra",
+  "http": 200,
+  "incidents": 54,
+  "name": "G",
+  "latestRaw": "September 04, 2026",
+  "type": "Ransomware / extortion",
+  "title": "Gunra Ransomware Breach Tracker (54 incidents) | GalaxyWarden"
+ },
+ "gunraransomware": {
+  "slug": "gunraransomware",
+  "http": 200,
+  "incidents": 1,
+  "latestRaw": "April 23, 2025",
+  "type": "Ransomware / extortion",
+  "title": "Gunra Ransomware Ransomware Breach Tracker (1 incidents) | GalaxyWarden"
+ },
+ "handala": {
+  "slug": "handala",
+  "http": 200,
+  "incidents": 172,
+  "name": "H",
+  "latestRaw": "April 20, 2026",
+  "type": "Ransomware / extortion",
+  "title": "Handala Ransomware Breach Tracker (172 incidents) | GalaxyWarden"
+ },
+ "hive": {
+  "slug": "hive",
+  "http": 200,
+  "incidents": 208,
+  "name": "H",
+  "latestRaw": "January 16, 2023",
+  "type": "Ransomware / extortion",
+  "title": "Hive Ransomware Breach Tracker (208 incidents) | GalaxyWarden"
+ },
+ "hunters": {
+  "slug": "hunters",
+  "http": 200,
+  "incidents": 305,
+  "name": "H",
+  "latestRaw": "May 27, 2025",
+  "type": "Ransomware / extortion",
+  "title": "Hunters Ransomware Breach Tracker (305 incidents) | GalaxyWarden"
+ },
+ "icarus": {
+  "slug": "icarus",
+  "http": 200,
+  "incidents": 11,
+  "name": "I",
+  "latestRaw": "June 23, 2026",
+  "type": "Ransomware / extortion",
+  "title": "Icarus Ransomware Breach Tracker (11 incidents) | GalaxyWarden"
+ },
+ "incransom": {
+  "slug": "incransom",
+  "http": 200,
+  "incidents": 1149,
+  "name": "I",
+  "latestRaw": "December 18, 2026",
+  "type": "Ransomware / extortion",
+  "title": "INC Ransom Ransomware Breach Tracker (1149 incidents) | GalaxyWarden"
+ },
+ "insomnia": {
+  "slug": "insomnia",
+  "http": 200,
+  "incidents": 65,
+  "name": "I",
+  "latestRaw": "December 09, 2026",
+  "type": "Ransomware / extortion",
+  "title": "Insomnia Ransomware Breach Tracker (65 incidents) | GalaxyWarden"
+ },
+ "interlock": {
+  "slug": "interlock",
+  "http": 200,
+  "incidents": 175,
+  "name": "I",
+  "latestRaw": "December 12, 2026",
+  "type": "Ransomware / extortion",
+  "title": "Interlock Ransomware Breach Tracker (175 incidents) | GalaxyWarden"
+ },
+ "killsec": {
+  "slug": "killsec",
+  "http": 200,
+  "incidents": 285,
+  "name": "K",
+  "latestRaw": "September 18, 2026",
+  "type": "Ransomware / extortion",
+  "title": "KillSec Ransomware Breach Tracker (285 incidents) | GalaxyWarden"
+ },
+ "krybit": {
+  "slug": "krybit",
+  "http": 200,
+  "incidents": 184,
+  "name": "K",
+  "latestRaw": "November 19, 2026",
+  "type": "Ransomware / extortion",
+  "title": "Krybit Ransomware Breach Tracker (184 incidents) | GalaxyWarden"
+ },
+ "lapsus": {
+  "slug": "lapsus",
+  "http": 200,
+  "incidents": 25,
+  "name": "L",
+  "latestRaw": "June 23, 2026",
+  "type": "Ransomware / extortion",
+  "title": "Lapsus$ Ransomware Breach Tracker (25 incidents) | GalaxyWarden"
+ },
+ "leakeddata": {
+  "slug": "leakeddata",
+  "http": 200,
+  "incidents": 114,
+  "name": "L",
+  "latestRaw": "December 17, 2026",
+  "type": "Ransomware / extortion",
+  "title": "Leakeddata Ransomware Breach Tracker (114 incidents) | GalaxyWarden"
+ },
+ "lockbit": {
+  "slug": "lockbit",
+  "http": 200,
+  "incidents": 3457,
+  "name": "L",
+  "latestRaw": "December 17, 2026",
+  "type": "Ransomware / extortion",
+  "title": "LockBit Ransomware Breach Tracker (3457 incidents) | GalaxyWarden"
+ },
+ "lynx": {
+  "slug": "lynx",
+  "http": 200,
+  "incidents": 415,
+  "name": "L",
+  "latestRaw": "August 29, 2026",
+  "type": "Ransomware / extortion",
+  "title": "Lynx Ransomware Breach Tracker (415 incidents) | GalaxyWarden"
+ },
+ "m3rx": {
+  "slug": "m3rx",
+  "http": 200,
+  "incidents": 79,
+  "name": "M",
+  "latestRaw": "December 17, 2026",
+  "type": "Ransomware / extortion",
+  "title": "M3rx Ransomware Breach Tracker (79 incidents) | GalaxyWarden"
+ },
+ "malas": {
+  "slug": "malas",
+  "http": 200,
+  "incidents": 144,
+  "name": "M",
+  "latestRaw": "April 09, 2023",
+  "type": "Ransomware / extortion",
+  "title": "Malas Ransomware Breach Tracker (144 incidents) | GalaxyWarden"
+ },
+ "maze": {
+  "slug": "maze",
+  "http": 200,
+  "incidents": 51,
+  "name": "M",
+  "latestRaw": "September 11, 2020",
+  "type": "Ransomware / extortion",
+  "title": "Maze Ransomware Breach Tracker (51 incidents) | GalaxyWarden"
+ },
+ "medusa": {
+  "slug": "medusa",
+  "http": 200,
+  "incidents": 514,
+  "name": "M",
+  "latestRaw": "February 14, 2026",
+  "type": "Ransomware / extortion",
+  "title": "Medusa Ransomware Breach Tracker (514 incidents) | GalaxyWarden"
+ },
+ "medusalocker": {
+  "slug": "medusalocker",
+  "http": 200,
+  "incidents": 267,
+  "name": "M",
+  "latestRaw": "December 18, 2026",
+  "type": "Ransomware / extortion",
+  "title": "Medusalocker Ransomware Breach Tracker (267 incidents) | GalaxyWarden"
+ },
+ "meow": {
+  "slug": "meow",
+  "http": 200,
+  "incidents": 144,
+  "name": "M",
+  "latestRaw": "August 05, 2025",
+  "type": "Ransomware / extortion",
+  "title": "Meow Ransomware Breach Tracker (144 incidents) | GalaxyWarden"
+ },
+ "monti": {
+  "slug": "monti",
+  "http": 200,
+  "incidents": 110,
+  "name": "M",
+  "latestRaw": "May 03, 2025",
+  "type": "Ransomware / extortion",
+  "title": "Monti Ransomware Breach Tracker (110 incidents) | GalaxyWarden"
+ },
+ "mosesstaff": {
+  "slug": "mosesstaff",
+  "http": 200,
+  "incidents": 16,
+  "name": "M",
+  "latestRaw": "December 18, 2021",
+  "type": "Ransomware / extortion",
+  "title": "Mosesstaff Ransomware Breach Tracker (16 incidents) | GalaxyWarden"
+ },
+ "n0n": {
+  "slug": "n0n",
+  "http": 200,
+  "incidents": 762,
+  "name": "N",
+  "latestRaw": "December 17, 2026",
+  "type": "Ransomware / extortion",
+  "title": "N0n Ransomware Breach Tracker (762 incidents) | GalaxyWarden"
+ },
+ "nightspire": {
+  "slug": "nightspire",
+  "http": 200,
+  "incidents": 401,
+  "name": "N",
+  "latestRaw": "December 18, 2026",
+  "type": "Ransomware / extortion",
+  "title": "NightSpire Ransomware Breach Tracker (401 incidents) | GalaxyWarden"
+ },
+ "nitrogen": {
+  "slug": "nitrogen",
+  "http": 200,
+  "incidents": 49,
+  "name": "N",
+  "latestRaw": "October 19, 2026",
+  "type": "Ransomware / extortion",
+  "title": "Nitrogen Ransomware Breach Tracker (49 incidents) | GalaxyWarden"
+ },
+ "noescape": {
+  "slug": "noescape",
+  "http": 200,
+  "incidents": 124,
+  "name": "N",
+  "latestRaw": "August 31, 2025",
+  "type": "Ransomware / extortion",
+  "title": "Noescape Ransomware Breach Tracker (124 incidents) | GalaxyWarden"
+ },
+ "nokoyawa": {
+  "slug": "nokoyawa",
+  "http": 200,
+  "incidents": 36,
+  "name": "N",
+  "latestRaw": "August 04, 2023",
+  "type": "Ransomware / extortion",
+  "title": "Nokoyawa Ransomware Breach Tracker (36 incidents) | GalaxyWarden"
+ },
+ "noname": {
+  "slug": "noname",
+  "http": 200,
+  "incidents": 3,
+  "name": "N",
+  "latestRaw": "September 12, 2023",
+  "type": "Ransomware / extortion",
+  "title": "Noname Ransomware Breach Tracker (3 incidents) | GalaxyWarden"
+ },
+ "nova": {
+  "slug": "nova",
+  "http": 200,
+  "incidents": 180,
+  "name": "N",
+  "latestRaw": "July 25, 2026",
+  "type": "Ransomware / extortion",
+  "title": "Nova Ransomware Breach Tracker (180 incidents) | GalaxyWarden"
+ },
+ "payload": {
+  "slug": "payload",
+  "http": 200,
+  "incidents": 100,
+  "name": "P",
+  "latestRaw": "December 15, 2026",
+  "type": "Ransomware / extortion",
+  "title": "Payload Ransomware Breach Tracker (100 incidents) | GalaxyWarden"
+ },
+ "payoutsking": {
+  "slug": "payoutsking",
+  "http": 200,
+  "incidents": 138,
+  "name": "P",
+  "latestRaw": "December 18, 2026",
+  "type": "Ransomware / extortion",
+  "title": "Payoutsking Ransomware Breach Tracker (138 incidents) | GalaxyWarden"
+ },
+ "pear": {
+  "slug": "pear",
+  "http": 200,
+  "incidents": 163,
+  "name": "P",
+  "latestRaw": "December 17, 2026",
+  "type": "Ransomware / extortion",
+  "title": "Pear Ransomware Breach Tracker (163 incidents) | GalaxyWarden"
+ },
+ "pixelleaks": {
+  "slug": "pixelleaks",
+  "http": 200,
+  "incidents": 44,
+  "name": "P",
+  "latestRaw": "November 27, 2026",
+  "type": "Ransomware / extortion",
+  "title": "Pixelleaks Ransomware Breach Tracker (44 incidents) | GalaxyWarden"
+ },
+ "play": {
+  "slug": "play",
+  "http": 200,
+  "incidents": 1390,
+  "name": "P",
+  "latestRaw": "December 17, 2026",
+  "type": "Ransomware / extortion",
+  "title": "Play Ransomware Breach Tracker (1390 incidents) | GalaxyWarden"
+ },
+ "pysa": {
+  "slug": "pysa",
+  "http": 200,
+  "incidents": 308,
+  "name": "P",
+  "latestRaw": "September 20, 2022",
+  "type": "Ransomware / extortion",
+  "title": "Pysa Ransomware Breach Tracker (308 incidents) | GalaxyWarden"
+ },
+ "qilin": {
+  "slug": "qilin",
+  "http": 200,
+  "incidents": 2643,
+  "name": "Q",
+  "latestRaw": "December 17, 2026",
+  "type": "Ransomware / extortion",
+  "title": "Qilin Ransomware Breach Tracker (2643 incidents) | GalaxyWarden"
+ },
+ "ragnarlocker": {
+  "slug": "ragnarlocker",
+  "http": 200,
+  "incidents": 128,
+  "name": "R",
+  "latestRaw": "October 11, 2023",
+  "type": "Ransomware / extortion",
+  "title": "Ragnarlocker Ransomware Breach Tracker (128 incidents) | GalaxyWarden"
+ },
+ "ransomexx": {
+  "slug": "ransomexx",
+  "http": 200,
+  "incidents": 84,
+  "name": "R",
+  "latestRaw": "June 20, 2026",
+  "type": "Ransomware / extortion",
+  "title": "Ransomexx Ransomware Breach Tracker (84 incidents) | GalaxyWarden"
+ },
+ "ransomhouse": {
+  "slug": "ransomhouse",
+  "http": 200,
+  "incidents": 236,
+  "name": "R",
+  "latestRaw": "December 18, 2026",
+  "type": "Ransomware / extortion",
+  "title": "RansomHouse Ransomware Breach Tracker (236 incidents) | GalaxyWarden"
+ },
+ "ransomhub": {
+  "slug": "ransomhub",
+  "http": 200,
+  "incidents": 833,
+  "name": "R",
+  "latestRaw": "December 31, 2025",
+  "type": "Ransomware / extortion",
+  "title": "Ransomhub Ransomware Breach Tracker (833 incidents) | GalaxyWarden"
+ },
+ "raworld": {
+  "slug": "raworld",
+  "http": 200,
+  "incidents": 120,
+  "name": "R",
+  "latestRaw": "December 28, 2024",
+  "type": "Ransomware / extortion",
+  "title": "Raworld Ransomware Breach Tracker (120 incidents) | GalaxyWarden"
+ },
+ "raznatovic": {
+  "slug": "raznatovic",
+  "http": 200,
+  "incidents": 5,
+  "name": "R",
+  "latestRaw": "January 07, 2024",
+  "type": "Ransomware / extortion",
+  "title": "Raznatovic Ransomware Breach Tracker (5 incidents) | GalaxyWarden"
+ },
+ "revil": {
+  "slug": "revil",
+  "http": 200,
+  "incidents": 89,
+  "name": "R",
+  "latestRaw": "November 28, 2022",
+  "type": "Ransomware / extortion",
+  "title": "Revil Ransomware Breach Tracker (89 incidents) | GalaxyWarden"
+ },
+ "rhysida": {
+  "slug": "rhysida",
+  "http": 200,
+  "incidents": 370,
+  "name": "R",
+  "latestRaw": "December 18, 2026",
+  "type": "Ransomware / extortion",
+  "title": "Rhysida Ransomware Breach Tracker (370 incidents) | GalaxyWarden"
+ },
+ "royal": {
+  "slug": "royal",
+  "http": 200,
+  "incidents": 211,
+  "name": "R",
+  "latestRaw": "July 19, 2023",
+  "type": "Ransomware / extortion",
+  "title": "Royal Ransomware Breach Tracker (211 incidents) | GalaxyWarden"
+ },
+ "safepay": {
+  "slug": "safepay",
+  "http": 200,
+  "incidents": 654,
+  "name": "S",
+  "latestRaw": "December 14, 2026",
+  "type": "Ransomware / extortion",
+  "title": "SafePay Ransomware Breach Tracker (654 incidents) | GalaxyWarden"
+ },
+ "sarcoma": {
+  "slug": "sarcoma",
+  "http": 200,
+  "incidents": 144,
+  "name": "S",
+  "latestRaw": "October 31, 2026",
+  "type": "Ransomware / extortion",
+  "title": "Sarcoma Ransomware Breach Tracker (144 incidents) | GalaxyWarden"
+ },
+ "settra": {
+  "slug": "settra",
+  "http": 200,
+  "incidents": 171,
+  "name": "S",
+  "latestRaw": "November 20, 2026",
+  "type": "Ransomware / extortion",
+  "title": "Settra Ransomware Breach Tracker (171 incidents) | GalaxyWarden"
+ },
+ "shinyhunters": {
+  "slug": "shinyhunters",
+  "http": 200,
+  "incidents": 169,
+  "name": "S",
+  "latestRaw": "October 02, 2026",
+  "type": "Ransomware / extortion",
+  "title": "ShinyHunters Ransomware Breach Tracker (169 incidents) | GalaxyWarden"
+ },
+ "silentransomgroup": {
+  "slug": "silentransomgroup",
+  "http": 200,
+  "incidents": 233,
+  "name": "S",
+  "latestRaw": "December 17, 2026",
+  "type": "Ransomware / extortion",
+  "title": "SilentRansomGroup Ransomware Breach Tracker (233 incidents) | GalaxyWarden"
+ },
+ "sinobi": {
+  "slug": "sinobi",
+  "http": 200,
+  "incidents": 274,
+  "name": "S",
+  "latestRaw": "May 08, 2026",
+  "type": "Ransomware / extortion",
+  "title": "Sinobi Ransomware Breach Tracker (274 incidents) | GalaxyWarden"
+ },
+ "snatch": {
+  "slug": "snatch",
+  "http": 200,
+  "incidents": 142,
+  "name": "S",
+  "latestRaw": "July 02, 2024",
+  "type": "Ransomware / extortion",
+  "title": "Snatch Ransomware Breach Tracker (142 incidents) | GalaxyWarden"
+ },
+ "spacebears": {
+  "slug": "spacebears",
+  "http": 200,
+  "incidents": 173,
+  "name": "S",
+  "latestRaw": "December 14, 2026",
+  "type": "Ransomware / extortion",
+  "title": "Space Bears Ransomware Breach Tracker (173 incidents) | GalaxyWarden"
+ },
+ "storm": {
+  "slug": "storm",
+  "http": 200,
+  "incidents": 116,
+  "name": "S",
+  "latestRaw": "October 19, 2026",
+  "type": "Ransomware / extortion",
+  "title": "Storm Ransomware Breach Tracker (116 incidents) | GalaxyWarden"
+ },
+ "stormous": {
+  "slug": "stormous",
+  "http": 200,
+  "incidents": 191,
+  "name": "S",
+  "latestRaw": "July 01, 2026",
+  "type": "Ransomware / extortion",
+  "title": "Stormous Ransomware Breach Tracker (191 incidents) | GalaxyWarden"
+ },
+ "threeam": {
+  "slug": "threeam",
+  "http": 200,
+  "incidents": 101,
+  "name": "T",
+  "latestRaw": "October 09, 2026",
+  "type": "Ransomware / extortion",
+  "title": "Threeam Ransomware Breach Tracker (101 incidents) | GalaxyWarden"
+ },
+ "underground": {
+  "slug": "underground",
+  "http": 200,
+  "incidents": 25,
+  "name": "U",
+  "latestRaw": "August 15, 2025",
+  "type": "Ransomware / extortion",
+  "title": "Underground Ransomware Breach Tracker (25 incidents) | GalaxyWarden"
+ },
+ "vicesociety": {
+  "slug": "vicesociety",
+  "http": 200,
+  "incidents": 188,
+  "name": "V",
+  "latestRaw": "June 20, 2023",
+  "type": "Ransomware / extortion",
+  "title": "Vicesociety Ransomware Breach Tracker (188 incidents) | GalaxyWarden"
+ },
+ "warlock": {
+  "slug": "warlock",
+  "http": 200,
+  "incidents": 78,
+  "name": "W",
+  "latestRaw": "November 06, 2025",
+  "type": "Ransomware / extortion",
+  "title": "Warlock Ransomware Breach Tracker (78 incidents) | GalaxyWarden"
+ },
+ "werewolves": {
+  "slug": "werewolves",
+  "http": 200,
+  "incidents": 26,
+  "name": "W",
+  "latestRaw": "March 04, 2024",
+  "type": "Ransomware / extortion",
+  "title": "Werewolves Ransomware Breach Tracker (26 incidents) | GalaxyWarden"
+ },
+ "worldleaks": {
+  "slug": "worldleaks",
+  "http": 200,
+  "incidents": 175,
+  "name": "W",
+  "latestRaw": "July 21, 2026",
+  "type": "Ransomware / extortion",
+  "title": "Worldleaks Ransomware Breach Tracker (175 incidents) | GalaxyWarden"
+ }
+}

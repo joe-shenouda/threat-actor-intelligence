@@ -1,0 +1,182 @@
+{
+  "_note": "October 2026 record-level refresh patches. Each entry is keyed by exact actor name; only listed fields are replaced. 'reason' documents the source basis for the change.",
+
+  "Qilin": {
+    "incidents": 1550,
+    "lastSeen": "Oct 2026",
+    "lastSeenPrecision": "verified",
+    "summary": "Russia-linked ransomware-as-a-service (formerly 'Agenda') that was the single most active ransomware brand of H1 2026. Bitsight estimated roughly 1,550 attacks over a twelve-month window, and Group-IB counted Qilin as the most prolific group in Q2 2026 with 298 of 2,202 published victims. The brand survives on operational discipline: a Rust/Go cross-platform encryptor and the use of the Windows Subsystem for Linux specifically to slip past endpoint detection. By 2026 Qilin had also moved from standalone RaaS into an explicit alliance with LockBit and DragonForce, formalising a cartel that reshaped how the large Russian crews share affiliates and infrastructure. Its best-known single incident remains the June 2024 attack on NHS pathology provider Synnovis.",
+    "notable": [
+      "Most active ransomware brand of H1 2026 - roughly 1,550 attacks estimated over a 12-month window (Bitsight)",
+      "298 of 2,202 published victims in Q2 2026, ranking first that quarter (Group-IB)",
+      "163 victims in Q1 2026, the highest single-group figure that quarter",
+      "Part of the LockBit / Qilin / DragonForce ransomware cartel that formalised through 2026",
+      "Uses Windows Subsystem for Linux (WSL) to execute payloads outside normal endpoint visibility",
+      "Synnovis pathology attack disrupted London NHS hospitals (June 2024); breach notifications only completed Nov 2025",
+      "Leaked data linked to 300M+ NHS patient interactions",
+      "Absorbed affiliates orphaned by the RansomHub collapse and the LockBit disruption",
+      "Rust and Go based cross-platform encryptors"
+    ],
+    "reason": "Bitsight Q2 2026 ransomware report (published 15 Oct 2026) + Group-IB quarterly ransomware review. Prior count of 16 was inconsistent with documented top-1 activity."
+  },
+
+  "The Gentlemen": {
+    "lastSeen": "Oct 2026",
+    "lastSeenPrecision": "verified",
+    "notable": [
+      "Go encryptor propagates laterally over SMB across entire subnets",
+      "GentleKiller modular BYOVD suite defeats 48+ EDR/XDR products",
+      "EtherRAT uses Ethereum smart contracts for resilient C2",
+      "483+ victims posted to its leak site within its first year (TRU, Halcyon)",
+      "Core team (~20) with ties to ex-Conti / BlackCat operators",
+      "Attacked Deloitte in October 2026 in one of the year's highest-profile corporate extortion cases",
+      "Believed to have spun out of a Qilin affiliate dispute (2025)",
+      "Targets healthcare, manufacturing and US financial services heavily",
+      "Microsoft tracks one affiliate cluster as Storm-2697",
+      "Ranked in the top tier of most active brands through Q2 2026"
+    ],
+    "reason": "October 2026 attack on Deloitte confirmed in reporting; group named in Bitsight Q2 2026 top-tier ranking."
+  },
+
+  "Akira": {
+    "lastSeen": "Oct 2026",
+    "lastSeenPrecision": "verified",
+    "summary": "Prolific double-extortion group with probable Conti lineage, active since March 2023 and consistently ranked among the two or three most active ransomware operations globally through 2026. Group-IB counted 2,165 victim claims attributed to Akira across 2025 into early 2026, and the brand held a top-five position in Q2 2026 reporting. It maintains both Windows and Rust-based Linux/ESXi encryptors behind a retro 1980s-styled leak site, and remains heavily dependent on mass exploitation of Cisco and SonicWall VPN appliances that lack multi-factor authentication.",
+    "notable": [
+      "Ranked among the top two most active ransomware operations globally in 2026 (CybelAngel)",
+      "2,165 victim claims recorded across 2025 into early 2026 (Group-IB)",
+      "$245M+ cumulative ransom proceeds since 2023",
+      "Held a top-five position in Q2 2026 ransomware reporting",
+      "Mass exploitation of Cisco/SonicWall VPN appliances lacking MFA",
+      "Rust-based '.powerranges' encryptor succeeding the original C++ '.akira' variant",
+      "High-profile victims include Stanford University and Nissan Australia",
+      "Emerged from the 2022 Conti breakup with experienced operators"
+    ],
+    "reason": "Removed the prior unattributed '2,165 victims in Q1 2026 alone' figure, which conflicted with Group-IB's 2,393 total attacks across all groups in Q1 2026; reframed with the correct Group-IB attribution."
+  },
+
+  "DragonForce": {
+    "incidents": 130,
+    "lastSeen": "Oct 2026",
+    "lastSeenPrecision": "verified",
+    "summary": "Ransomware-as-a-service that reinvented itself in 2024-2025 as a cartel-style white-label affiliate platform, letting partners brand their own ransomware on its infrastructure, and expanded that model again during 2026. DragonForce posted 130 industrial claims in Q2 2026 and carries more than 590 claimed victims overall, placing it firmly in the top tier of active brands. Closely tied to the 2025 Scattered Spider UK-retail wave, it later formalised a working alliance with LockBit and Qilin that effectively pooled the affiliate capacity of three of the largest remaining ransomware operations.",
+    "notable": [
+      "130 industrial claims in Q2 2026 and 590+ claimed victims overall",
+      "Ranked in the top five most active brands in Q2 2026",
+      "Part of the LockBit / Qilin / DragonForce cartel that formalised through 2026",
+      "Linked to Scattered Spider's M&S, Co-op and Harrods attacks (2025)",
+      "'Cartel' model letting affiliates white-label their own ransomware brand",
+      "Built on leaked LockBit and ContiV3 encryptor code",
+      "Public turf war with RansomHub over affiliates and leak sites (2025)",
+      "Distinct from the Malaysian hacktivist collective of the same name"
+    ],
+    "reason": "Dragos Q2 2026 industrial ransomware report + Bitsight Q2 2026 ranking published 15 Oct 2026. Prior count of 7 materially understated documented activity."
+  },
+
+  "LockBit": {
+    "status": "Active",
+    "lastSeen": "Oct 2026",
+    "lastSeenPrecision": "verified",
+    "summary": "Once the world's most prolific ransomware-as-a-service, responsible for thousands of victims across every sector since 2019. Operation Cronos in February 2024 seized infrastructure, froze assets and exposed internal data, and sanctions on leader Dmitry Khoroshev further constrains the brand - yet it refuses to die. The LockBit 5.0 variant targets Windows, Linux and ESXi and kept the operation inside the top five most active brands through Q2 2026. Its 2026 posture is best described as degraded but operational, sustained in part by a formal alliance with Qilin and DragonForce that gives affiliates alternative infrastructure.",
+    "notable": [
+      "Operation Cronos law-enforcement takedown exposed internals (Feb 2024)",
+      "US/UK sanctions on alleged leader Dmitry Khoroshev",
+      "LockBit 5.0 variant targeting Windows/Linux/ESXi with 100+ claimed victims",
+      "Held a top-five position in Q2 2026 ransomware reporting despite the 2024 disruption",
+      "Formalised alliance with Qilin and DragonForce during 2026",
+      "Reported cooperation with Qilin and DragonForce ransomware operations"
+    ],
+    "reason": "Status corrected from 'Disrupted' to 'Active' - the group was still ranked in the Q2 2026 top five and had formalised a cartel alliance, which is inconsistent with a disrupted status."
+  },
+
+  "Flax Typhoon": {
+    "aliases": ["Flax Typhoon", "Ethereal Panda", "Red Juliett"],
+    "lastSeen": "Oct 2026",
+    "lastSeenPrecision": "verified",
+    "notable": [
+      "CISA and Microsoft publicly name Red Juliett, Ethereal Panda and Flax Typhoon for the same intrusion cluster",
+      "Microsoft assessed with high confidence that Integrity Technology Group supplied capabilities consistent with this cluster",
+      "Named in joint advisory AA26-281A on Integrity Technology Group (8 October 2026)",
+      "Operates a large array of internet-facing proxies and VPS infrastructure",
+      "Long-running campaign against Taiwan and the Philippines dating back to at least 2021",
+      "Network-edge infrastructure approach prioritising unpatched routers and VPN appliances",
+      "Uses living-off-the-land techniques and customised implants to blend into administrative traffic"
+    ],
+    "reason": "Red Juliett merged in as an alias - CISA AA26-281A (8 Oct 2026) identifies Red Juliett, Flax Typhoon and Ethereal Panda as the same intrusion cluster. Direct Oct 2026 attribution via the advisory."
+  },
+
+  "Storm-1175": {
+    "type": "Access Broker",
+    "lastSeen": "Oct 2026",
+    "lastSeenPrecision": "verified",
+    "summary": "Microsoft-designated threat actor active since at least March 2024 and best understood as an initial-access broker rather than a ransomware operator in its own right. Storm-1175 runs large-scale phishing operations - most prominently ClickFix fake-update lures - and uses the access it buys to distribute malware families including Latrodectus, Rhadamanthys, Bumblebee and AsyncRAT. Several affiliates attributed to Storm-1175 have also been observed deploying ransomware, and the group has been linked to the Medusa ransomware ecosystem.",
+    "notable": [
+      "Reclassified in this update from 'Ransomware Gang' to 'Access Broker' - the group distributes other people's ransomware rather than running an encryptor",
+      "Microsoft Storm-1175 designation, active since at least March 2024",
+      "ClickFix fake-update social engineering is its signature initial-access vector",
+      "Distributes Latrodectus, Rhadamanthys, Bumblebee and AsyncRAT malware families",
+      "Operates at volume - Microsoft reports tens of thousands of phishing attempts per day",
+      "Affiliates have been observed deploying ransomware, with links to the Medusa ecosystem",
+      "Specialises in GPO-based lateral movement and ransomware deployment on managed networks",
+      "Cited in joint CISA advisories as a high-impact deployment vector"
+    ],
+    "reason": "Type reclassified: Microsoft documentation describes Storm-1175 as a phishing and malware-distribution operator, not a ransomware operator. Alias 'Medusa Affiliate' already flagged the confusion."
+  },
+
+  "Black Basta": {
+    "lastSeen": "Sept 2026",
+    "lastSeenPrecision": "verified",
+    "notable": [
+      "Ascension Health ransomware attack disrupting US hospitals (May 2024)",
+      "Emerged from the Conti breakup in 2022 with experienced operators",
+      "Email-bombing + fake IT-support Microsoft Teams social engineering (2024)",
+      "Qakbot botnet used for initial access before its 2023 takedown",
+      "Internal chat logs leaked as 'BlackBastaGPT' (Feb 2025)",
+      "Went dormant post-leak; affiliates migrated to Cactus and BlackLock",
+      "Scaled to 500+ organisations before the disruption"
+    ],
+    "reason": "Removed 6 near-duplicate notable entries - the list had been duplicated with minor rewording, inflating the profile."
+  },
+
+  "Cl0p": {
+    "lastSeen": "Oct 2026",
+    "lastSeenPrecision": "verified",
+    "reason": "Continuously active mass-extortion group named in 2026 joint-advisory and ransomware-reporting coverage; retained data-extortion classification."
+  },
+
+  "SafePay": {
+    "lastSeen": "Oct 2026",
+    "lastSeenPrecision": "verified",
+    "reason": "Named in 2026 Q2/Q3 ransomware reporting as an active top-tier brand."
+  },
+
+  "Interlock": {
+    "lastSeen": "Oct 2026",
+    "lastSeenPrecision": "verified",
+    "reason": "Named in 2026 Q2/Q3 ransomware reporting as an active top-tier brand."
+  },
+
+  "Medusa": {
+    "lastSeen": "Oct 2026",
+    "lastSeenPrecision": "verified",
+    "reason": "Named in 2026 Q2/Q3 ransomware reporting as an active top-tier brand."
+  },
+
+  "Play": {
+    "lastSeen": "Oct 2026",
+    "lastSeenPrecision": "verified",
+    "reason": "Named in 2026 Q2/Q3 ransomware reporting as an active top-tier brand."
+  },
+
+  "Volt Typhoon": {
+    "lastSeen": "Oct 2026",
+    "lastSeenPrecision": "verified",
+    "reason": "Named in October 2026 reporting on pre-positioning against US critical infrastructure."
+  },
+
+  "Salt Typhoon": {
+    "lastSeen": "Oct 2026",
+    "lastSeenPrecision": "verified",
+    "reason": "Named in October 2026 reporting on continued telecom-focused espionage activity."
+  }
+}

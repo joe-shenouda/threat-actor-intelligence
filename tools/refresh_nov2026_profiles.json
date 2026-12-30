@@ -1,0 +1,29 @@
+{
+ "Cl0p": {
+  "aliases": [
+   "Clop",
+   "Clop Ransomware"
+  ],
+  "origin": "Russia",
+  "type": "Ransomware Gang",
+  "sophistication": "High",
+  "firstSeen": "Feb 2019",
+  "targets": "Managed file-transfer and enterprise software at scale (MOVEit, Accellion, GoAnywhere, Oracle E-Business Suite); healthcare, legal services and financial institutions",
+  "summary": "Russia-aligned extortion crew (overlaps TA505/FIN11) that abandoned traditional encryption in favor of mass data-theft via zero-days in managed file-transfer software. Responsible for the largest supply-chain extortion campaigns of the decade — MOVEit (2023, 2,700+ organisations and 90M+ individuals) and Cleo/LexiCom (Dec 2024). In 2025 it exploited a zero-day in Oracle E-Business Suite, extorting dozens of major enterprises. The operation has stayed active well beyond the recurring disruption claims, with leak-site activity recorded as recently as October 2026.",
+  "notable": [
+   "MOVEit Transfer zero-day (CVE-2023-34362) hitting 2,700+ orgs worldwide (2023)",
+   "GoAnywhere MFT zero-day mass-exploitation (early 2023)",
+   "Accellion FTA legacy campaign (2020-2021) established the MFT playbook",
+   "Cleo Harmony/VLTrader/LexiCom zero-day extortion wave (Dec 2024)",
+   "Oracle E-Business Suite zero-day extortion campaign (2025)",
+   "Names victims on a leak site rather than encrypting — pure data extortion",
+   "Public breach tracker records 1,369 attributed incidents for this operation; last recorded leak-site activity October 21, 2026."
+  ],
+  "sources": [
+   "https://www.galaxywarden.com/blog/threat/clop",
+   "https://www.ransomware.live/group/clop",
+   "https://ransomnews.com/clop-ransomware-profile-2026/"
+  ],
+  "reason": "Shell record corrected: 4 incidents and Unknown origin -> tracker-aligned 1,369 incidents, Russia attribution, Ransomware Gang type, and a spelled-out alias set including Clop."
+ }
+}

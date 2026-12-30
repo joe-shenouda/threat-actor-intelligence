@@ -1,0 +1,212 @@
+[
+  {
+    "name": "N0n",
+    "aliases": [
+      "N0n",
+      "n0n"
+    ],
+    "origin": "Russia",
+    "type": "Ransomware Gang",
+    "sophistication": "Mid",
+    "incidents": 462,
+    "status": "Highly Active",
+    "firstSeen": "Sep 2026",
+    "targets": "Technology and IT services, professional and business services, manufacturing; heaviest concentration in the United States, Canada and South Korea",
+    "summary": "A ransomware and digital-extortion collective that appeared on the dark web in September 2026 and reached top-tier activity within two months. N0n runs a long-running Tor leak site with a measured uptime of roughly 93 percent over the trailing 30 days, which is why it dominates current victim-share rankings even though the operation is only weeks old. Its playbook leans on stolen credentials and valid-account abuse alongside scripting and obfuscated payloads, and researchers describe a build pipeline in which AI tooling accelerates campaign development. Within weeks of its first leak-site post it had claimed several hundred victims, making it the fastest-rising ransomware brand of late 2026.",
+    "notable": [
+      "First victim dated 18 Sep 2026; roughly 93 percent average leak-site uptime over 30 days - one of the highest in the market",
+      "Ranked first among all tracked ransomware groups by confirmed victims over the trailing 30 days",
+      "TTPs centre on valid accounts, command-and-scripting interpreters and obfuscated payloads rather than novel exploits",
+      "Reported to have used AI-assisted tooling in its malware build pipeline",
+      "Most affected countries are the United States, Canada and South Korea; the most targeted sector is technology",
+      "Data-extortion component publishes stolen records directly, with named victims including a US national newspaper network"
+    ],
+    "lastSeen": "Nov 2026",
+    "lastSeenPrecision": "verified",
+    "sources": [
+      "https://www.galaxywarden.com/blog/threat/n0n",
+      "https://www.ransomware.live/group/n0n",
+      "https://atlas.brandefense.io/ransomware-intelligence/groups/n0n",
+      "https://www.zerofox.com/intelligence/profile-n0n/"
+    ],
+    "id": "N0n-809"
+  },
+  {
+    "name": "Dispossessor",
+    "aliases": [
+      "Dispossessor",
+      "Dispossessor ransomware"
+    ],
+    "origin": "Russia",
+    "type": "Organized Crime",
+    "sophistication": "Mid",
+    "incidents": 344,
+    "status": "Dormant",
+    "firstSeen": "May 2020",
+    "targets": "Retail, healthcare, education and financial services; large batches of bulk customer and employee records",
+    "summary": "Not a ransomware crew at all, but a data broker operation that became infamous for scraping enormous quantities of customer and staff data out of poorly secured retail, hospitality and healthcare servers and then selling it in bulk. Dispossessor trades on the same extortion economics as ransomware: the buyer of a stolen database can threaten the individuals inside it, which converts a corporate breach into a wave of targeted phishing and identity fraud. Several later ransomware crews adopted the Dispossessor name, which muddies attribution, and the original leak site has been offline since late 2024. The record is retained because the brand is still used to brand extorted data sets.",
+    "notable": [
+      "Originally a bulk data broker, not a ransomware operator - the name was later adopted by extortion crews",
+      "Known for large corporate-database leaks exposing customer and employee records rather than operational disruption",
+      "Leak site offline since Oct 2024; no credible activity recorded since",
+      "Stolen records are typically repackaged and resold to identity-fraud and phishing brokers"
+    ],
+    "lastSeen": "Oct 2024",
+    "lastSeenPrecision": "verified",
+    "sources": [
+      "https://www.galaxywarden.com/blog/threat/dispossessor",
+      "https://www.ransomware.live/group/dispossessor"
+    ],
+    "id": "Dispossessor-810"
+  },
+  {
+    "name": "KillSec",
+    "aliases": [
+      "KillSec",
+      "KillSec Ransomware"
+    ],
+    "origin": "Unknown",
+    "type": "Ransomware Gang",
+    "sophistication": "Mid",
+    "incidents": 285,
+    "status": "Active",
+    "firstSeen": "Oct 2023",
+    "targets": "Healthcare, financial services and government; scattered victims across Asia, Europe and Latin America",
+    "summary": "A hacktivist collective that began as an Anonymous-aligned group focused on defacement and political messaging, then pivoted into extortion. KillSec launched a ransomware-as-a-service platform in mid-2024 with an unusually generous 88 percent affiliate revenue share, and the affiliate-friendly economics pulled in operators who previously worked with more established brands. The crew is active but measured, posting to its leak site in bursts rather than continuously, with the last recorded claim in September 2026. Its targets skew toward healthcare and public-sector organisations, sectors where disruption pressure is highest.",
+    "notable": [
+      "Started as an Anonymous-aligned hacktivist group and pivoted to ransomware in Oct 2023",
+      "Launched a RaaS platform in June 2024 offering affiliates an 88 percent revenue split",
+      "Over 250 documented victims by late 2025",
+      "Leak-site posting is periodic rather than continuous; last claim recorded Sep 2026",
+      "Consistently targets healthcare, financial services and government entities"
+    ],
+    "lastSeen": "Sep 2026",
+    "lastSeenPrecision": "verified",
+    "sources": [
+      "https://www.galaxywarden.com/blog/threat/killsec",
+      "https://www.ransomware.live/group/killsec"
+    ],
+    "id": "KillSec-811"
+  },
+  {
+    "name": "Sinobi",
+    "aliases": [
+      "Sinobi",
+      "Sinobi Ransomware"
+    ],
+    "origin": "Russia",
+    "type": "Ransomware Gang",
+    "sophistication": "Mid",
+    "incidents": 274,
+    "status": "Dormant",
+    "firstSeen": "Jun 2025",
+    "targets": "Mid-market US organisations, with intrusions typically starting from compromised SonicWall VPN credentials",
+    "summary": "A private, vetted-affiliate ransomware operation that emerged in mid-2025 and is widely assessed as a rebrand of the Lynx / INC ransomware lineage rather than a genuinely new crew. Sinobi recruits only through vetted affiliate channels, which keeps its public footprint small but has still produced a meaningful victim list. Its most characteristic initial access is the exploitation of internet-facing SonicWall VPN appliances with weak or unpatched credentials. Claims peaked around the end of 2025, and no credible activity has been recorded on its leak site since May 2026.",
+    "notable": [
+      "Assessed as a rebrand of the Lynx / INC lineage with the same encrypted payload and negotiation style",
+      "Operates as a closed, vetted-affiliate RaaS rather than an open recruitment model",
+      "Initial access predominantly through compromised SonicWall VPN credentials",
+      "Claimed roughly 176 victims by the end of 2025 via double extortion",
+      "Target pattern concentrates on mid-market US organisations"
+    ],
+    "lastSeen": "May 2026",
+    "lastSeenPrecision": "verified",
+    "sources": [
+      "https://www.galaxywarden.com/blog/threat/sinobi",
+      "https://www.ransomware.live/group/sinobi"
+    ],
+    "id": "Sinobi-812"
+  },
+  {
+    "name": "SilentRansomGroup",
+    "aliases": [
+      "SilentRansomGroup",
+      "Luna Moth",
+      "Chatty Spider",
+      "UNC3753",
+      "Silent Ransomware Group"
+    ],
+    "origin": "Russia",
+    "type": "Ransomware Gang",
+    "sophistication": "Mid",
+    "incidents": 216,
+    "status": "Active",
+    "firstSeen": "Apr 2026",
+    "targets": "Law firms and legal services, professional services, healthcare; exfiltration-heavy attacks against cloud storage",
+    "summary": "A ransomware operation staffed by former Conti members, tracked by CrowdStrike as Chatty Spider and UNC3753 and known on the leak site as Luna Moth. SilentRansomGroup re-emerged as an independent brand in early 2026 after the Conti split and has quickly rebuilt a large victim list, driven less by mass exploitation than by targeted social engineering. Its signature technique is impersonating internal IT staff on phone calls to law firms, using the call itself to harvest credentials and reset MFA, then exfiltrating client and matter data from cloud storage before encrypting. Leaked internal chats analysed in November 2026 give unusually detailed insight into how the crew selects targets and negotiates.",
+    "notable": [
+      "Former Conti team operating under the Luna Moth / Chatty Spider / UNC3753 identifiers",
+      "Rebranded and reactivated independently in Apr 2026 after the Conti splinter",
+      "IC3 issued a May 2026 flash warning after the crew impersonated internal IT personnel by phone against law firms",
+      "Uses vishing and help-desk impersonation to reset MFA and harvest credentials before touching the endpoint",
+      "Exfiltrates documents from cloud storage and archives, then encrypts; USB exfiltration also observed",
+      "Internal chat logs circulated and analysed in Nov 2026, exposing its target selection and negotiation playbook"
+    ],
+    "lastSeen": "Nov 2026",
+    "lastSeenPrecision": "verified",
+    "sources": [
+      "https://www.galaxywarden.com/blog/threat/silentransomgroup",
+      "https://www.ransomware.live/group/SilentRansomGroup",
+      "https://www.ic3.gov/CSA/2026/260526.pdf",
+      "https://www.cybermaxx.com/resources/analysis-of-silentransomwaregroup-chat-leaks/"
+    ],
+    "id": "SilentRansomGroup-813"
+  },
+  {
+    "name": "PixelLeaks",
+    "aliases": [
+      "PixelLeaks",
+      "Pixelleaks"
+    ],
+    "origin": "Unknown",
+    "type": "Data Extortion",
+    "sophistication": "Mid",
+    "incidents": 43,
+    "status": "Active",
+    "firstSeen": "Nov 2026",
+    "targets": "Technology and professional-services firms whose networks were already compromised by commodity information stealers",
+    "summary": "A newly observed data-extortion operation that started publishing victim data in early November 2026 and has quickly built a consistent leak site. PixelLeaks is closely associated with Hudson Rock, a cybercrime intelligence vendor, which has positioned it as an infostealer-to-extortion pipeline: commodity information stealers quietly harvest browser credentials, session cookies and crypto wallets from unmanaged endpoints, and the resulting datasets are turned into extortion pressure against the infected organisation. Because the initial infection is opportunistic rather than targeted, PixelLeaks inherits the victim profile of the infostealer ecosystem, which is broad and skewed towards technology and professional services. As an emerging operation its claims should be treated as unconfirmed until independently verified.",
+    "notable": [
+      "First recorded victim post dated 5 Nov 2026; operation is new and its claims remain unverified",
+      "Associated with Hudson Rock and positioned as an infostealer-to-extortion pipeline",
+      "Extracts browser credentials, session cookies and cryptocurrency wallets from commodity info-stealer infections",
+      "Targets the employer of the infected employee rather than the endpoint itself",
+      "Leak site live since Nov 2026 with claims appearing in the financial and technology sectors"
+    ],
+    "lastSeen": "Nov 2026",
+    "lastSeenPrecision": "verified",
+    "sources": [
+      "https://www.galaxywarden.com/blog/threat/pixelleaks",
+      "https://www.ransomware.live/group/Pixelleaks"
+    ],
+    "id": "PixelLeaks-814"
+  },
+  {
+    "name": "Nokoyawa",
+    "aliases": [
+      "Nokoyawa"
+    ],
+    "origin": "Unknown",
+    "type": "Ransomware Gang",
+    "sophistication": "Mid",
+    "incidents": 36,
+    "status": "Dormant",
+    "firstSeen": "Mar 2022",
+    "targets": "Latin American organisations, concentrated in healthcare, financial services, government and manufacturing",
+    "summary": "A Latin America-focused double-extortion ransomware operation that launched a ransomware-as-a-service programme in early 2022 under the handle farnetwork. Nokoyawa drew wide attention in 2023 for exploiting a zero-day in the Windows Common Log File System, CVE-2023-28252, to gain local privilege escalation and spread across networks. That vulnerability was patched in May 2023 and the operation never found an equally scalable replacement, and the crew appears to have faded from public view since. Nokoyawa remains on the active threat-actor register as a dormant but reusable brand, with the last tracked claim recorded in August 2023.",
+    "notable": [
+      "Exploited the Windows CLFS zero-day CVE-2023-28252 for local privilege escalation and worm-like spreading",
+      "Ran a ransomware-as-a-service programme operated under the handle farnetwork",
+      "One of the most active Latin American crews of 2022-2023, hitting healthcare, finance and government",
+      "No credible claims since Aug 2023; the operation is assessed as dormant",
+      "The CLFS flaw was patched in May 2023, removing its main scaling mechanism"
+    ],
+    "lastSeen": "Aug 2023",
+    "lastSeenPrecision": "verified",
+    "sources": [
+      "https://www.galaxywarden.com/blog/threat/nokoyawa",
+      "https://www.ransomware.live/group/nokoyawa"
+    ],
+    "id": "Nokoyawa-815"
+  }
+]

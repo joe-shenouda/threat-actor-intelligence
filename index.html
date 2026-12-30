@@ -1,0 +1,1481 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-DYDFW7EL6L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-DYDFW7EL6L');
+</script>
+<script src="https://analytics.ahrefs.com/analytics.js" data-key="bockhczwysIaUHnTtBA0/w" async></script>
+<meta charset="utf-8"/>
+<link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2358A6FF' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 2.944a11.955 11.955 0 0 1 8.618 3.04A12.02 12.02 0 0 1 21 9c0 5.591-3.824 10.29-9 11.622-5.176-1.332-9-6.03-9-11.622 0-1.042.133-2.052.382-3.016A11.955 11.955 0 0 1 12 2.944z'/%3E%3Cpath d='m9 12 2 2 4-4'/%3E%3C/svg%3E" rel="icon" type="image/svg+xml"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Threat Actor Intelligence Platform · By Joe Shenouda</title>
+<meta name="description" content="Track 766 global cyber threat actors — ransomware gangs, nation-state APTs and e-crime groups — with severity, targets, campaigns and cited sources."/>
+<meta name="author" content="Joe Shenouda"/>
+<meta name="theme-color" content="#0D1117"/>
+<meta name="robots" content="index, follow"/>
+<link rel="canonical" href="https://www.shenouda.nl/threat-actor/"/>
+<meta property="og:type" content="website"/>
+<meta property="og:title" content="Threat Actor Intelligence Platform · By Joe Shenouda"/>
+<meta property="og:description" content="Track 766 cyber threat actors — ransomware, nation-state APTs and e-crime — with severity, targets, campaigns and sources."/>
+<meta property="og:url" content="https://www.shenouda.nl/threat-actor/"/>
+<meta property="og:site_name" content="Joseph Shenouda"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Threat Actor Intelligence Platform · By Joe Shenouda"/>
+<meta name="twitter:description" content="Track 766 cyber threat actors — ransomware, nation-state APTs and e-crime — with severity, targets, campaigns and sources."/>
+<style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        background-color: #0D1117;
+        color: #C9D1D9;
+        min-height: 100vh;
+      }
+
+      /* Colors */
+      :root {
+        --bg-dark: #0D1117;
+        --bg-light: #161B22;
+        --border: #30363D;
+        --text-primary: #C9D1D9;
+        --text-secondary: #8B949E;
+        --accent: #58A6FF;
+        --accent-hover: #82B8FF;
+        --soph-high: #F85149;
+        --soph-mid: #DBA22A;
+        --soph-low: #3FB950;
+        --soph-unknown: #8B949E;
+      }
+
+      /* Header */
+      .header {
+        background-color: var(--bg-light);
+        border-bottom: 1px solid var(--border);
+        padding: 16px;
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        backdrop-filter: blur(10px);
+      }
+
+      .header .container {
+        max-width: 1400px;
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .header h1 {
+        font-size: 24px;
+        font-weight: bold;
+        color: var(--text-primary);
+      }
+
+      .header p {
+        color: var(--text-secondary);
+        font-size: 14px;
+      }
+
+      .header-stats {
+        display: flex;
+        gap: 24px;
+        text-align: right;
+      }
+
+      .header-stats .stat-value {
+        font-size: 24px;
+        font-weight: 600;
+        color: var(--accent);
+      }
+
+      .header-stats .stat-label {
+        font-size: 12px;
+        color: var(--text-secondary);
+      }
+
+      /* Filters */
+      .filters {
+        padding: 16px;
+        background-color: var(--bg-light);
+        border-bottom: 1px solid var(--border);
+        position: sticky;
+        top: 81px;
+        z-index: 20;
+        backdrop-filter: blur(10px);
+      }
+
+      .filters .container {
+        max-width: 1400px;
+        margin: 0 auto;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        align-items: center;
+      }
+
+      .search-box {
+        flex-grow: 1;
+        min-width: 200px;
+      }
+
+      .filter-item {
+        flex: 1;
+        min-width: 150px;
+      }
+
+      input[type="text"], select {
+        width: 100%;
+        background-color: var(--bg-dark);
+        border: 1px solid var(--border);
+        border-radius: 6px;
+        padding: 8px 12px;
+        color: var(--text-primary);
+        font-size: 14px;
+      }
+
+      input[type="text"]:focus, select:focus {
+        outline: 2px solid var(--accent);
+        outline-offset: 1px;
+        border-color: var(--accent);
+      }
+
+      /* Main Content */
+      .main {
+        max-width: 1400px;
+        margin: 0 auto;
+        padding: 16px;
+      }
+
+      .main-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 16px;
+      }
+
+      .results-count {
+        color: var(--text-secondary);
+      }
+
+      .view-toggles {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        background-color: var(--bg-light);
+        padding: 4px;
+        border-radius: 8px;
+        border: 1px solid var(--border);
+      }
+
+      .view-toggle {
+        padding: 6px 12px;
+        font-size: 14px;
+        border-radius: 6px;
+        border: none;
+        background: transparent;
+        color: var(--text-secondary);
+        cursor: pointer;
+        transition: all 0.2s;
+      }
+
+      .view-toggle:hover {
+        background-color: var(--border);
+      }
+
+      .view-toggle.active {
+        background-color: var(--accent);
+        color: white;
+      }
+
+      /* Grid */
+      .actors-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+        gap: 16px;
+      }
+
+      /* Actor Card */
+      .actor-card {
+        display: flex;
+        flex-direction: column;
+        border-radius: 8px;
+        border: 1px solid var(--border);
+        background-color: var(--bg-light);
+        transition: all 0.3s;
+      }
+
+      .actor-card:hover {
+        box-shadow: 0 10px 30px rgba(88, 166, 255, 0.1);
+        transform: translateY(-4px);
+      }
+
+      .actor-card.high {
+        border-color: rgba(248, 81, 73, 0.5);
+      }
+
+      .actor-card.mid {
+        border-color: rgba(219, 162, 42, 0.5);
+      }
+
+      .actor-card.low {
+        border-color: rgba(63, 185, 80, 0.5);
+      }
+
+      .actor-card.unknown {
+        border-color: rgba(139, 148, 158, 0.5);
+      }
+
+      .actor-card-header {
+        padding: 16px;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .actor-card.high .actor-card-header {
+        background-color: rgba(248, 81, 73, 0.15);
+        border-bottom-color: rgba(248, 81, 73, 0.5);
+      }
+
+      .actor-card.mid .actor-card-header {
+        background-color: rgba(219, 162, 42, 0.15);
+        border-bottom-color: rgba(219, 162, 42, 0.5);
+      }
+
+      .actor-card.low .actor-card-header {
+        background-color: rgba(63, 185, 80, 0.15);
+        border-bottom-color: rgba(63, 185, 80, 0.5);
+      }
+
+      .actor-card.unknown .actor-card-header {
+        background-color: rgba(139, 148, 158, 0.15);
+        border-bottom-color: rgba(139, 148, 158, 0.5);
+      }
+
+      .actor-card-header-top {
+        display: flex;
+        justify-content: space-between;
+        align-items: start;
+      }
+
+      .actor-card h2 {
+        font-size: 20px;
+        font-weight: bold;
+        color: var(--text-primary);
+        padding-right: 16px;
+      }
+
+      .actor-incidents {
+        text-align: right;
+        flex-shrink: 0;
+      }
+
+      .actor-incidents .count {
+        font-size: 24px;
+        font-weight: bold;
+        color: var(--accent);
+      }
+
+      .actor-incidents .label {
+        font-size: 11px;
+        color: var(--text-secondary);
+        margin-top: -4px;
+      }
+
+      .actor-sophistication {
+        margin-top: 4px;
+        font-size: 13px;
+        font-weight: 600;
+      }
+
+      .actor-card.high .actor-sophistication {
+        color: var(--soph-high);
+      }
+
+      .actor-card.mid .actor-sophistication {
+        color: var(--soph-mid);
+      }
+
+      .actor-card.low .actor-sophistication {
+        color: var(--soph-low);
+      }
+
+      .actor-card.unknown .actor-sophistication {
+        color: var(--soph-unknown);
+      }
+
+      .actor-card-body {
+        padding: 16px;
+        font-size: 14px;
+        flex-grow: 1;
+      }
+
+      .actor-card-body > div {
+        display: flex;
+        align-items: center;
+        margin-bottom: 12px;
+      }
+
+      .actor-card-body svg {
+        width: 16px;
+        height: 16px;
+        margin-right: 8px;
+        color: var(--text-secondary);
+        flex-shrink: 0;
+      }
+
+      .actor-card-body .label {
+        color: var(--text-secondary);
+        margin-right: 8px;
+      }
+
+      .actor-card-body .value {
+        font-weight: 500;
+        color: var(--text-primary);
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+      }
+
+      .actor-card-footer {
+        padding: 16px;
+        border-top: 1px solid var(--border);
+        margin-top: auto;
+      }
+
+      .actor-card-footer h4 {
+        font-size: 11px;
+        color: var(--text-secondary);
+        margin-bottom: 8px;
+      }
+
+      .aliases-container {
+        max-height: 80px;
+        overflow-y: auto;
+        padding-right: 8px;
+      }
+
+      .aliases-container::-webkit-scrollbar {
+        width: 6px;
+      }
+
+      .aliases-container::-webkit-scrollbar-track {
+        background: var(--bg-dark);
+      }
+
+      .aliases-container::-webkit-scrollbar-thumb {
+        background-color: var(--border);
+        border-radius: 3px;
+      }
+
+      .aliases {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 4px;
+      }
+
+      .alias {
+        font-size: 11px;
+        background-color: var(--border);
+        color: var(--text-secondary);
+        padding: 4px 8px;
+        border-radius: 4px;
+      }
+
+      /* Chart View */
+      .chart-container {
+        background-color: var(--bg-light);
+        padding: 16px;
+        border-radius: 8px;
+        border: 1px solid var(--border);
+      }
+
+      .chart-container h3 {
+        font-size: 18px;
+        font-weight: 600;
+        color: var(--text-primary);
+        margin-bottom: 16px;
+      }
+
+      .chart-wrapper {
+        height: 500px;
+        overflow-x: auto;
+      }
+
+      .chart-table {
+        width: 100%;
+        border-collapse: collapse;
+        min-width: 800px;
+      }
+
+      .chart-table th, .chart-table td {
+        padding: 8px 12px;
+        text-align: left;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .chart-table th {
+        color: var(--text-secondary);
+        font-weight: 600;
+        font-size: 12px;
+        position: sticky;
+        top: 0;
+        background-color: var(--bg-light);
+      }
+
+      .chart-table td {
+        color: var(--text-primary);
+        font-size: 14px;
+      }
+
+      .chart-table tbody tr:hover {
+        background-color: var(--border);
+        cursor: pointer;
+      }
+
+      .chart-table tbody tr:focus {
+        background-color: var(--border);
+        outline: 2px solid var(--accent);
+        outline-offset: -2px;
+      }
+
+      .chart-table .incident-bar {
+        height: 20px;
+        background: linear-gradient(90deg, var(--accent), #1f6feb);
+        border-radius: 4px;
+        min-width: 4px;
+      }
+
+      /* Responsive */
+      @media (max-width: 768px) {
+        .header .container {
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 16px;
+        }
+
+        .header-stats {
+          width: 100%;
+          justify-content: space-around;
+        }
+
+        .actors-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .filter-item {
+          min-width: 120px;
+        }
+      }
+    
+      /* ===== Upgrade additions ===== */
+      .byline { color: var(--text-secondary); }
+      .byline a { color: var(--accent); text-decoration: none; }
+      .byline a:hover { text-decoration: underline; }
+      .updated-pill {
+        display:inline-block; margin-top:6px; font-size:12px; color:var(--text-secondary);
+        background:var(--bg-dark); border:1px solid var(--border); border-radius:999px; padding:2px 10px;
+      }
+      .updated-pill .dot { color:var(--soph-low); }
+      .toolbar-right { display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+      .export-btn {
+        padding:6px 12px; font-size:13px; border-radius:6px; cursor:pointer;
+        background:var(--bg-light); color:var(--text-primary); border:1px solid var(--border); transition:all .2s;
+      }
+      .export-btn:hover { border-color:var(--accent); color:var(--accent); }
+      /* status badges */
+      .status-badge {
+        display:inline-block; font-size:11px; font-weight:700; letter-spacing:.3px;
+        padding:2px 8px; border-radius:999px; border:1px solid transparent; text-transform:uppercase;
+      }
+      .s-highlyactive { color:#F85149; background:rgba(248,81,73,.15); border-color:rgba(248,81,73,.4); }
+      .s-active       { color:#DBA22A; background:rgba(219,162,42,.15); border-color:rgba(219,162,42,.4); }
+      .s-disrupted    { color:#58A6FF; background:rgba(88,166,255,.15); border-color:rgba(88,166,255,.4); }
+      .s-dormant      { color:#8B949E; background:rgba(139,148,158,.15); border-color:rgba(139,148,158,.4); }
+      .s-defunct      { color:#6E7681; background:rgba(110,118,129,.15); border-color:rgba(110,118,129,.4); }
+      .s-tracked      { color:#8B949E; background:rgba(139,148,158,.10); border-color:rgba(139,148,158,.3); }
+      .actor-card-header-badges { display:flex; gap:8px; align-items:center; margin-top:6px; flex-wrap:wrap; }
+      .actor-card.clickable { cursor:pointer; }
+      .intel-hint { color:var(--accent); font-size:12px; font-weight:600; margin-top:4px; opacity:.85; }
+      .actor-card.clickable:hover .intel-hint { opacity:1; }
+      /* modal */
+      .modal-overlay {
+        position:fixed; inset:0; background:rgba(1,4,9,.75); backdrop-filter:blur(4px);
+        display:none; align-items:flex-start; justify-content:center; z-index:50; padding:32px 16px; overflow-y:auto;
+      }
+      .modal-overlay.open { display:flex; }
+      .modal {
+        max-width:760px; width:100%; background:var(--bg-light); border:1px solid var(--border);
+        border-radius:12px; box-shadow:0 20px 60px rgba(0,0,0,.6); overflow:hidden;
+      }
+      .modal-head { padding:20px 24px; border-bottom:1px solid var(--border); position:relative; }
+      .modal-head h2 { font-size:24px; color:var(--text-primary); padding-right:40px; }
+      .modal-close {
+        position:absolute; top:16px; right:16px; background:transparent; border:none; color:var(--text-secondary);
+        font-size:24px; line-height:1; cursor:pointer; width:32px; height:32px; border-radius:6px;
+      }
+      .modal-close:hover { background:var(--border); color:var(--text-primary); }
+      .modal-body { padding:20px 24px; }
+      .modal-meta { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:12px; margin-bottom:20px; }
+      .modal-meta .cell { background:var(--bg-dark); border:1px solid var(--border); border-radius:8px; padding:10px 12px; }
+      .modal-meta .cell .k { font-size:11px; color:var(--text-secondary); text-transform:uppercase; letter-spacing:.4px; }
+      .modal-meta .cell .v { font-size:15px; color:var(--text-primary); font-weight:600; margin-top:2px; }
+      .modal-section { margin-bottom:18px; }
+      .modal-section h3 { font-size:13px; text-transform:uppercase; letter-spacing:.5px; color:var(--text-secondary); margin-bottom:8px; }
+      .modal-section p { color:var(--text-primary); line-height:1.6; font-size:14px; }
+      .modal-section ul { list-style:none; }
+      .modal-section li { padding:7px 0 7px 20px; position:relative; color:var(--text-primary); font-size:14px; line-height:1.5; border-bottom:1px solid rgba(48,54,61,.5); }
+      .modal-section li:last-child { border-bottom:none; }
+      .modal-section li::before { content:"\25B8"; position:absolute; left:0; color:var(--accent); }
+      .ref-links { display:flex; flex-wrap:wrap; gap:8px; }
+      .ref-links a {
+        font-size:13px; text-decoration:none; color:var(--accent); border:1px solid var(--border);
+        background:var(--bg-dark); padding:7px 12px; border-radius:6px; transition:all .2s;
+      }
+      .ref-links a:hover { border-color:var(--accent); background:rgba(88,166,255,.1); }
+      .modal-alias { display:inline-block; background:var(--bg-dark); border:1px solid var(--border); color:var(--text-secondary);
+        font-size:12px; padding:3px 8px; border-radius:4px; margin:0 6px 6px 0; }
+      .modal-disclaimer { font-size:12px; color:var(--text-secondary); border-top:1px solid var(--border); padding-top:14px; margin-top:6px; }
+      .modal-disclaimer a { color:var(--accent); text-decoration:none; }
+      /* footer */
+      .site-footer { border-top:1px solid var(--border); background:var(--bg-light); margin-top:32px; padding:28px 16px; }
+      .site-footer .container { max-width:1400px; margin:0 auto; display:flex; flex-wrap:wrap; gap:24px; justify-content:space-between; align-items:flex-start; }
+      .site-footer h4 { color:var(--text-primary); font-size:15px; margin-bottom:6px; }
+      .site-footer p, .site-footer li { color:var(--text-secondary); font-size:13px; line-height:1.7; }
+      .site-footer a { color:var(--accent); text-decoration:none; }
+      .site-footer a:hover { text-decoration:underline; }
+      .site-footer ul { list-style:none; }
+      .footer-brand strong { color:var(--text-primary); }
+      @media (max-width:680px){
+        .header-stats { gap:14px; }
+        .header-stats .stat-value { font-size:18px; }
+      }
+      .load-more-wrap { display:flex; flex-direction:column; align-items:center; gap:10px; padding:28px 0 8px; }
+      .load-status { color:var(--text-secondary); font-size:13px; }
+      .load-more-btn { padding:10px 20px; font-size:14px; }
+      #loadSentinel { height:1px; width:100%; }
+
+      .whats-new {
+        margin-top:10px; max-width:640px; font-size:12.5px; line-height:1.5; color:var(--text-secondary);
+        background:linear-gradient(135deg, rgba(88,166,255,.12), rgba(63,185,80,.08));
+        border:1px solid rgba(88,166,255,.35); border-radius:8px; padding:8px 12px;
+      }
+      .last-seen-chip {
+        display:inline-flex; align-items:center; gap:4px; font-size:11px; font-weight:600;
+        padding:2px 8px; border-radius:999px; background:rgba(88,166,255,.12); color:var(--accent);
+        border:1px solid rgba(88,166,255,.35); margin-left:6px; white-space:nowrap;
+      }
+      .last-seen-chip.est { background:rgba(139,148,158,.12); color:var(--text-secondary); border-color:rgba(139,148,158,.3); }
+      .actor-card.recent-hot { position:relative; }
+      .actor-card.recent-hot::before {
+        content:attr(data-recent); position:absolute; top:-10px; right:12px; z-index:2;
+        font-size:10px; font-weight:700; letter-spacing:.3px; color:#0D1117; background:var(--soph-low);
+        padding:3px 8px; border-radius:999px; box-shadow:0 2px 8px rgba(63,185,80,.5);
+      }
+      .hero-banner {
+        max-width:1400px; margin:0 auto 16px; padding:18px 20px; border-radius:12px;
+        background:linear-gradient(120deg, rgba(88,166,255,.14), rgba(219,162,42,.08));
+        border:1px solid rgba(88,166,255,.3); display:flex; flex-wrap:wrap; gap:16px; align-items:center; justify-content:space-between;
+      }
+      .hero-banner .hb-text h3 { font-size:16px; color:var(--text-primary); margin-bottom:4px; }
+      .hero-banner .hb-text p { font-size:13px; color:var(--text-secondary); max-width:640px; }
+      .hero-banner .hb-badges { display:flex; gap:10px; flex-wrap:wrap; }
+      .hb-badge { font-size:12px; font-weight:600; padding:6px 12px; border-radius:8px; background:var(--bg-dark); border:1px solid var(--border); color:var(--accent); }
+      .quick-filters { display:flex; gap:8px; flex-wrap:wrap; margin-top:10px; }
+      .qf-btn {
+        font-size:12px; padding:5px 12px; border-radius:999px; border:1px solid var(--border);
+        background:var(--bg-dark); color:var(--text-secondary); cursor:pointer; transition:all .2s;
+      }
+      .qf-btn:hover, .qf-btn.active { border-color:var(--accent); color:var(--accent); background:rgba(88,166,255,.1); }
+      @media (max-width:768px){ .whats-new{ max-width:100%; } .hero-banner{ padding:14px 16px; } }
+        </style>
+    <meta property="og:image" content="https://www.shenouda.nl/og/v2/threat-actor.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:image" content="https://www.shenouda.nl/og/v2/threat-actor.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Threat Actor Intelligence Platform · By Joe Shenouda", "url": "https://www.shenouda.nl/threat-actor/", "description": "A curated, continuously-updated intelligence platform tracking 766 global cyber threat actors — ransomware gangs, nation-state APTs and e-crime groups — with severity, origin, target sectors, notable campaigns and cited research sources. By Joe Shenouda.", "applicationCategory": "DeveloperApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "inLanguage": "en", "author": {"@type": "Person", "name": "Joseph Shenouda", "url": "https://www.shenouda.nl/"}, "publisher": {"@type": "Person", "name": "Joseph Shenouda", "url": "https://www.shenouda.nl/"}, "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script>
+</head>
+<body>
+<header class="header">
+<div class="container">
+<div>
+<h1>Threat Actor Intelligence Platform</h1>
+<p>Explore and analyze global cyber threats · <span class="byline">By <a href="https://www.shenouda.nl" target="_blank" rel="noopener">Joe Shenouda</a></span></p>
+<span class="updated-pill"><span class="dot">●</span> Intel refreshed monthly</span>
+<div class="whats-new" id="whatsNewBadge">✨ <strong>What's new:</strong> 26 new operations added — including 2027 Dataleaks, MedusaLocker, PayoutsKing, Pear, WhiteArmor, The Cabal and Emperador — all ransomware counts rebuilt from the public breach tracker, and this month's takedowns and sanctions folded into the Akira, Chaos, Qilin, The Gentlemen, StormBamboo and Shahid Kaveh profiles. <strong>766 profiles now link their research sources directly.</strong></div>
+</div>
+<div class="header-stats">
+<div>
+<p class="stat-value" id="totalActors">0</p>
+<p class="stat-label">Tracked Actors</p>
+</div>
+<div>
+<p class="stat-value" id="totalIncidents">0</p>
+<p class="stat-label">Logged Incidents</p>
+</div>
+<div>
+<p class="stat-value" id="activeGroups">0</p>
+<p class="stat-label">Active Groups</p>
+</div>
+<div>
+<p class="stat-value" id="highSeverity">0</p>
+<p class="stat-label">High-Severity</p>
+</div>
+</div>
+</div>
+</div>
+</header>
+<div class="filters">
+<div class="container">
+<div class="search-box">
+<input id="searchInput" placeholder="Search by name or alias..." type="text"/>
+</div>
+<div class="filter-item">
+<select id="originSelect">
+<option value="">All Origins</option>
+</select>
+</div>
+<div class="filter-item">
+<select id="typeSelect">
+<option value="">All Types</option>
+</select>
+</div>
+<div class="filter-item">
+<select id="sophisticationSelect">
+<option value="">All Sophistication</option>
+<option value="High">High</option>
+<option value="Mid">Mid</option>
+<option value="Low">Low</option>
+<option value="Unknown">Unknown</option>
+</select>
+</div>
+<div class="filter-item">
+<select id="statusSelect">
+<option value="">All Status</option>
+</select>
+</div>
+
+<div class="filter-item" style="flex:0 1 140px; min-width:120px;">
+<select id="yearSelect">
+<option value="">All Years</option>
+</select>
+</div>
+
+<div class="filter-item" style="flex:0 1 170px; min-width:140px;">
+<select id="precisionSelect">
+<option value="">Any Last-Seen Source</option>
+<option value="verified">Verified Last Seen</option>
+<option value="estimated">Estimated Last Seen</option>
+</select>
+</div>
+<div class="filter-item">
+<select id="sortSelect">
+<option value="incidents_desc">Sort by Incidents (High to Low)</option>
+<option value="incidents_asc">Sort by Incidents (Low to High)</option>
+<option value="name_asc">Sort by Name (A-Z)</option>
+<option value="name_desc">Sort by Name (Z-A)</option>
+<option value="soph_desc">Sort by Severity (High to Low)</option>
+<option value="lastseen_desc">Sort by Last Seen (Most Recent)</option>
+</select>
+</div>
+</div>
+</div>
+<div class="hero-banner">
+<div class="hb-text">
+<h3>🛰️ December 2026 Refresh</h3>
+<p><strong>766 threat actors</strong> across 13 actor types and 44 origins, carrying 33,352 tracked incidents. This month 26 operations were added, 26 existing profiles were re-based on the public breach tracker, and this month's enforcement actions were folded in: Akira and Chaos are now marked <strong>Disrupted</strong> after Operations Dystopia and Checkmate, while Qilin, The Gentlemen and N0n kept climbing. Every one of the 766 profiles links straight to the reporting it was built from.</p>
+<div class="quick-filters" id="quickFilters">
+<button class="qf-btn" data-qf="recent">⚡ Active in 2026</button>
+<button class="qf-btn" data-qf="high">🔴 High Sophistication</button>
+<button class="qf-btn" data-qf="ransomware">💰 Ransomware</button>
+<button class="qf-btn" data-qf="apt">🛰️ Nation-State / APT</button>
+<button class="qf-btn" data-qf="clear">Reset</button>
+</div>
+</div>
+<div class="hb-badges">
+<div class="hb-badge" id="verifiedBadge">427 verified Last Seen dates</div>
+<div class="hb-badge" id="mergedBadge">766 profiles with cited sources</div>
+</div>
+</div>
+<main class="main">
+<div class="main-header">
+<p class="results-count" id="resultsCount">0 results found</p>
+<div class="toolbar-right">
+<button class="export-btn" onclick="exportData('json')" title="Download current results as JSON">⤓ JSON</button>
+<button class="export-btn" onclick="exportData('csv')" title="Download current results as CSV">⤓ CSV</button>
+<div class="view-toggles">
+<button class="view-toggle active" id="gridViewBtn" onclick="setViewMode('grid')">Grid View</button>
+<button class="view-toggle" id="chartViewBtn" onclick="setViewMode('chart')">Chart View</button>
+</div>
+</div>
+</div>
+<div class="actors-grid" id="actorsGrid"></div>
+<div class="load-more-wrap" id="loadMoreWrap" style="display:none">
+<span class="load-status" id="loadStatus" aria-live="polite"></span>
+<button class="export-btn load-more-btn" id="loadMoreBtn" onclick="renderNextBatch()">Load more actors</button>
+<div id="loadSentinel" aria-hidden="true"></div>
+</div>
+<div class="chart-container" id="chartContainer" style="display: none;"></div>
+</main>
+<footer class="site-footer">
+<div class="container">
+<div class="footer-brand">
+<h4>Threat Actor Intelligence Platform</h4>
+<p>By <strong>Joe Shenouda</strong> — <a href="https://www.shenouda.nl" target="_blank" rel="noopener">www.shenouda.nl</a></p>
+<p>A curated, continuously-updated reference for tracking global cyber threat actors.</p>
+</div>
+<div>
+<h4>About the data</h4>
+<ul>
+<li>Severity, status, targets and notable campaigns reflect open-source reporting through Dec-2026 (2025-2026).</li>
+<li>Incident counts are tracked / observed figures, not exhaustive victim totals. For ransomware and extortion operations they are taken from a single public breach tracker and re-checked each month; for other actor classes they are analyst tallies.</li><li>Every profile links the reporting it was built from. 766 of 766 actors currently carry cited sources.</li>
+<li>Every actor now carries a "Last Seen" date — "Verified" means it's grounded in a specific cited event; "Est." means it's a best-available estimate derived from the actor's tracked status where public reporting doesn't specify an exact date.</li>
+<li>Click any actor for a full intelligence profile and research links.</li>
+</ul>
+</div>
+<div>
+<h4>Connect</h4>
+<ul>
+<li><a href="https://www.shenouda.nl" target="_blank" rel="noopener">shenouda.nl</a></li>
+<li>Intelligence &amp; advisory — Joe Shenouda</li>
+<li>&copy; <span id="footYear"></span> Joe Shenouda. For awareness &amp; defensive use.</li>
+</ul>
+</div>
+<footer class="site-related-footer" style="border-top:1px solid rgba(128,130,140,.25);max-width:960px;margin:3rem auto 0;padding:1.2rem 1rem 2.5rem;font-size:.78rem;line-height:1.9"><p class="related-work" style="margin:.9rem 0 0;line-height:1.9"><strong>Also published on shenouda.nl:</strong> <a style="display:inline" href="https://www.shenouda.nl/threat-actor/">Threat Actor Intelligence Platform</a> &middot; <a style="display:inline" href="https://www.shenouda.nl/comparison/">CTI Directory & Pricing Explorer</a> &middot; <a style="display:inline" href="https://www.shenouda.nl/cti-handbook/">Cyber Intel Handbook</a> &middot; <a style="display:inline" href="https://www.shenouda.nl/cyber-intel-en/">The Epic CTI Handbook</a> &middot; <a style="display:inline" href="https://www.shenouda.nl/2025-breach-audit/">2025 Global Corporate Breach Audit</a> &middot; <a style="display:inline" href="https://www.shenouda.nl/cybersecurity-essentials/">Cybersecurity Essentials, Master Edition</a> &middot; <a style="display:inline" href="https://www.shenouda.nl/red-blue-purple-team/">Red Blue Purple Teaming Strategy</a> &middot; <a style="display:inline" href="https://www.shenouda.nl/zen-osi-model/">The ZEN OSI Model</a> &middot; <a style="display:inline" href="https://www.shenouda.nl/index.html">Cyber Consult</a> &middot; <a style="display:inline" href="https://www.shenouda.nl/joe-shenouda-consult/">Insights &amp; Advisory</a> &middot; <a style="display:inline" href="https://www.shenouda.nl/projects/">All 213 projects</a></p></footer>
+    </div>
+  </footer>
+<div class="modal-overlay" id="modalOverlay" onclick="if(event.target===this)closeDetail()">
+<div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" tabindex="-1">
+<div class="modal-head">
+<h2 id="modalTitle"></h2>
+<button class="modal-close" onclick="closeDetail()" aria-label="Close">×</button>
+</div>
+<div class="modal-body" id="modalBody"></div>
+</div>
+</div>
+<script>
+
+
+
+      // State
+      let allActors = [];
+      let LATEST_SCORE = 0;
+      let LATEST_YEAR = '';
+      let filteredActors = [];
+      let renderedActors = 0;
+      const RENDER_BATCH = 40;
+      let searchTerm = '';
+      let selectedOrigin = '';
+      let selectedType = '';
+      let selectedSophistication = '';
+      let selectedStatus = '';
+      let selectedYear = '';
+      let selectedPrecision = '';
+      let sortBy = 'incidents_desc';
+      let viewMode = 'grid';
+
+      // DOM Elements
+      const totalActorsEl = document.getElementById('totalActors');
+      const totalIncidentsEl = document.getElementById('totalIncidents');
+      const resultsCountEl = document.getElementById('resultsCount');
+      const actorsGridEl = document.getElementById('actorsGrid');
+      const chartContainerEl = document.getElementById('chartContainer');
+      const searchInput = document.getElementById('searchInput');
+      const originSelect = document.getElementById('originSelect');
+      const typeSelect = document.getElementById('typeSelect');
+      const sophisticationSelect = document.getElementById('sophisticationSelect');
+      const statusSelect = document.getElementById('statusSelect');
+      const yearSelect = document.getElementById('yearSelect');
+      const precisionSelect = document.getElementById('precisionSelect');
+      const sortSelect = document.getElementById('sortSelect');
+      const gridViewBtn = document.getElementById('gridViewBtn');
+      const chartViewBtn = document.getElementById('chartViewBtn');
+      const loadMoreWrapEl = document.getElementById('loadMoreWrap');
+      const loadMoreBtnEl = document.getElementById('loadMoreBtn');
+      const loadStatusEl = document.getElementById('loadStatus');
+      const loadSentinelEl = document.getElementById('loadSentinel');
+
+      // Friendly label for a research-source URL
+      function sourceLabel(u) {
+        try {
+          const host = new URL(u).hostname.replace(/^www\./, '');
+          const map = {
+            'attack.mitre.org': 'MITRE ATT&CK',
+            'malpedia.caad.fkie.fraunhofer.de': 'Malpedia',
+            'ransomware.live': 'Ransomware.live',
+            'galaxywarden.com': 'GalaxyWarden tracker',
+            'atlas.brandefense.io': 'ATLAS tracker',
+            'cisa.gov': 'CISA',
+            'ic3.gov': 'FBI IC3',
+            'eset.com': 'ESET Research',
+            'microsoft.com': 'Microsoft Security',
+            'bleepingcomputer.com': 'BleepingComputer',
+            'therecord.media': 'The Record',
+            'cybermaxx.com': 'CyberMaxx SOC',
+            'ransomnews.com': 'Ransomnews',
+            'socradar.io': 'SOCRadar',
+            'mallory.ai': 'Mallory AI',
+            'zerofox.com': 'ZeroFox',
+            'wikipedia.org': 'Wikipedia',
+            'justice.gov': 'US DOJ',
+            'eurojust.europa.eu': 'Eurojust',
+            'europol.europa.eu': 'Europol',
+            'consilium.europa.eu': 'Council of the EU',
+            'volexity.com': 'Volexity',
+            'cloudsek.com': 'CloudSEK',
+            'hunt.io': 'Hunt.io',
+            'bitdefender.com': 'Bitdefender',
+            'reuters.com': 'Reuters',
+            'americanbanker.com': 'American Banker',
+            'darkreading.com': 'Dark Reading',
+            'securityweek.com': 'SecurityWeek',
+            'techradar.com': 'TechRadar',
+            'fortiguard.com': 'FortiGuard Labs',
+            'dragos.com': 'Dragos',
+            'checkpoint.com': 'Check Point Research',
+            'cirt.gov.jm': 'Jamaica CIRT',
+            'exposuredrift.com': 'ExposureDrift',
+            'offset7.com': 'OffSet7',
+            'privtools.eu': 'RansomPosts'
+          };
+          for (const k in map) if (host === k || host.endsWith('.' + k)) return map[k];
+          return host;
+        } catch (e) { return String(u); }
+      }
+
+      // ----- Detail modal -----
+      const modalOverlay = document.getElementById('modalOverlay');
+      const modalTitleEl = document.getElementById('modalTitle');
+      const modalBodyEl = document.getElementById('modalBody');
+      let lastFocusedEl = null;
+      // Trap Tab focus inside the modal while open
+      modalOverlay.addEventListener('keydown', (e) => {
+        if (e.key !== 'Tab' || !modalOverlay.classList.contains('open')) return;
+        const f = modalOverlay.querySelectorAll('a[href], button, [tabindex]:not([tabindex="-1"])');
+        if (!f.length) return;
+        const first = f[0], last = f[f.length - 1];
+        if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+        else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+      });
+
+      function refLinks(actor) {
+        const q = encodeURIComponent('"' + actor.name + '"');
+        const links = [
+          { label: 'MITRE ATT&CK', url: 'https://www.google.com/search?q=' + q + '+site:attack.mitre.org' },
+          { label: 'Malpedia', url: 'https://www.google.com/search?q=' + q + '+site:malpedia.caad.fkie.fraunhofer.de' },
+          { label: 'Latest news', url: 'https://news.google.com/search?q=' + encodeURIComponent(actor.name + ' cyber attack') }
+        ];
+        if (/ransom|crime|extortion|organized/i.test(actor.type)) {
+          links.push({ label: 'Ransomware.live', url: 'https://www.google.com/search?q=' + q + '+site:ransomware.live' });
+        }
+        return links;
+      }
+
+      function openDetail(actor) {
+        lastFocusedEl = document.activeElement;
+        const status = actor.status || 'Tracked';
+        const sCls = status.toLowerCase().replace(/[^a-z]/g, '');
+        modalTitleEl.innerHTML = escapeHtml(actor.name) +
+          ' <span class="status-badge s-' + sCls + '" style="vertical-align:middle">' + escapeHtml(status) + '</span>';
+
+        const meta = [
+          ['Sophistication', actor.sophistication],
+          ['Origin', actor.origin],
+          ['Type', actor.type],
+          ['Tracked Incidents', String(actor.incidents)]
+        ];
+        if (actor.firstSeen) meta.push(['First Seen', actor.firstSeen]);
+        if (actor.lastSeen) meta.push(['Last Seen', actor.lastSeen + (actor.lastSeenPrecision === 'estimated' ? ' (est.)' : ' (verified)')]);
+        if (actor.targets) meta.push(['Primary Targets', actor.targets]);
+
+        let html = '<div class="modal-meta">';
+        meta.forEach(([k, v]) => {
+          html += '<div class="cell"><div class="k">' + escapeHtml(k) + '</div><div class="v">' + escapeHtml(v) + '</div></div>';
+        });
+        html += '</div>';
+
+        if (actor.summary) {
+          html += '<div class="modal-section"><h3>Overview</h3><p>' + escapeHtml(actor.summary) + '</p></div>';
+        } else {
+          html += '<div class="modal-section"><h3>Overview</h3><p>Detailed profile not yet curated for this actor. Use the research links below for the latest open-source intelligence.</p></div>';
+        }
+
+        if (actor.notable && actor.notable.length) {
+          html += '<div class="modal-section"><h3>Notable Campaigns &amp; Events</h3><ul>' +
+            actor.notable.map(n => '<li>' + escapeHtml(n) + '</li>').join('') + '</ul></div>';
+        }
+
+        if (actor.aliases && actor.aliases.length > 1) {
+          html += '<div class="modal-section"><h3>Known Aliases (' + actor.aliases.length + ')</h3><div>' +
+            actor.aliases.map(a => '<span class="modal-alias">' + escapeHtml(a) + '</span>').join('') + '</div></div>';
+        }
+
+        html += '<div class="modal-section"><h3>Research &amp; Pivot</h3><div class="ref-links">' +
+          refLinks(actor).map(l => '<a href="' + l.url + '" target="_blank" rel="noopener">' + l.label + ' ↗</a>').join('') +
+          '</div></div>';
+
+        if (actor.sources && actor.sources.length) {
+          html += '<div class="modal-section"><h3>Research Sources (' + actor.sources.length + ')</h3><div class="ref-links">' +
+            actor.sources.map(u => '<a href="' + escapeAttr(u) + '" target="_blank" rel="noopener">' +
+              escapeHtml(sourceLabel(u)) + ' ↗</a>').join('') +
+            '</div></div>';
+        }
+
+        const precisionNote = actor.lastSeenPrecision === 'estimated'
+          ? 'This actor\'s Last Seen date is a best-available estimate (public reporting did not specify an exact date). '
+          : '';
+        html += '<div class="modal-disclaimer">Intelligence compiled from open-source reporting through Dec-2026. ' + precisionNote +
+          'Curated by <a href="https://www.shenouda.nl" target="_blank" rel="noopener">Joe Shenouda — shenouda.nl</a>. ' +
+          'For awareness and defensive use only.</div>';
+
+        modalBodyEl.innerHTML = html;
+        modalOverlay.classList.add('open');
+        document.body.style.overflow = 'hidden';
+        const cbtn = modalOverlay.querySelector('.modal-close');
+        if (cbtn) cbtn.focus();
+      }
+
+      function closeDetail() {
+        modalOverlay.classList.remove('open');
+        document.body.style.overflow = '';
+        if (lastFocusedEl && typeof lastFocusedEl.focus === 'function') lastFocusedEl.focus();
+      }
+
+      // ----- Export -----
+      function exportData(fmt) {
+        const rows = getFilteredAndSortedActors();
+        const fields = ['name', 'aliases', 'origin', 'type', 'sophistication', 'status', 'firstSeen', 'lastSeen', 'lastSeenPrecision', 'targets', 'incidents', 'sources'];
+        let blob, fname;
+        if (fmt === 'json') {
+          const data = rows.map(r => {
+            const o = {};
+            fields.forEach(f => { o[f] = (f === 'aliases') ? r.aliases : (f === 'sources') ? (r.sources || []) : (r[f] !== undefined ? r[f] : ''); });
+            o.notable = r.notable || [];
+            o.summary = r.summary || '';
+            return o;
+          });
+          blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
+          fname = 'threat-actors.json';
+        } else {
+          const esc = v => '"' + String(v == null ? '' : v).replace(/"/g, '""') + '"';
+          const lines = [fields.join(',')];
+          rows.forEach(r => {
+            lines.push(fields.map(f => esc(f === 'aliases' ? (r.aliases || []).join('; ') : (f === 'sources' ? (r.sources || []).join('; ') : (r[f] !== undefined ? r[f] : '')))).join(','));
+          });
+          blob = new Blob([lines.join('\n')], { type: 'text/csv' });
+          fname = 'threat-actors.csv';
+        }
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url; a.download = fname; a.click();
+        URL.revokeObjectURL(url);
+      }
+
+      // ----- Keyboard shortcuts -----
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') closeDetail();
+        if (e.key === '/' && document.activeElement !== searchInput) { e.preventDefault(); searchInput.focus(); }
+      });
+
+      // Footer year
+      (function(){ const fy = document.getElementById('footYear'); if (fy) fy.textContent = new Date().getFullYear(); })();
+
+      // Initialize filter options
+      function initFilters() {
+        const uniqueOrigins = [...new Set(allActors.map(a => a.origin))].sort();
+        const uniqueTypes = [...new Set(allActors.map(a => a.type))].sort();
+        const uniqueYears = [...new Set(allActors.map(a => (String(a.lastSeen || '').match(/(20\d{2})/) || [])[1]).filter(Boolean))].sort().reverse();
+        LATEST_YEAR = uniqueYears[0] || '';
+        if (yearSelect) {
+          uniqueYears.forEach(y => {
+            const option = document.createElement('option');
+            option.value = y;
+            option.textContent = y;
+            yearSelect.appendChild(option);
+          });
+        }
+        const rf = document.querySelector('.qf-btn[data-qf="recent"]');
+        if (rf && LATEST_YEAR) rf.textContent = '\u26a1 Active in ' + LATEST_YEAR;
+
+        uniqueOrigins.forEach(origin => {
+          const option = document.createElement('option');
+          option.value = origin;
+          option.textContent = origin;
+          originSelect.appendChild(option);
+        });
+
+        uniqueTypes.forEach(type => {
+          const option = document.createElement('option');
+          option.value = type;
+          option.textContent = type;
+          typeSelect.appendChild(option);
+        });
+        const statusOrder = ['Highly Active','Active','Disrupted','Dormant','Defunct','Tracked'];
+        const presentStatuses = new Set(allActors.map(a => a.status || 'Tracked'));
+        statusOrder.filter(s => presentStatuses.has(s)).forEach(status => {
+          const option = document.createElement('option');
+          option.value = status;
+          option.textContent = status;
+          statusSelect.appendChild(option);
+        });
+      }
+
+      // Filter and sort actors
+            // Shared filter predicate (used by grid toggle, chart, export)
+      function matchActor(actor) {
+        const searchLower = searchTerm.toLowerCase();
+        const matchesSearch = searchLower === '' ||
+          actor.name.toLowerCase().includes(searchLower) ||
+          (actor.type || '').toLowerCase().includes(searchLower) ||
+          (actor.aliases || []).some(alias => alias.toLowerCase().includes(searchLower));
+        const matchesOrigin = selectedOrigin === '' || actor.origin === selectedOrigin;
+        const matchesType = selectedType === '' || actor.type === selectedType;
+        const matchesSophistication = selectedSophistication === '' || actor.sophistication === selectedSophistication;
+        const matchesStatus = selectedStatus === '' || (actor.status || 'Tracked') === selectedStatus;
+        const matchesYear = selectedYear === '' || String(actor.lastSeen || '').indexOf(selectedYear) > -1;
+        const matchesPrecision = selectedPrecision === '' || (actor.lastSeenPrecision || 'estimated') === selectedPrecision;
+        return matchesSearch && matchesOrigin && matchesType && matchesSophistication && matchesStatus && matchesYear && matchesPrecision;
+      }
+
+      // Shared sort comparator
+      // Rough recency score from a free-text lastSeen value ("Jun 2024", "2025", "2026"...) for sorting only
+      const MONTH_RANK = {Jan:1,January:1,Feb:2,February:2,Mar:3,March:3,Apr:4,April:4,May:5,Jun:6,June:6,
+        Jul:7,July:7,Aug:8,August:8,Sep:9,Sept:9,September:9,Oct:10,October:10,Nov:11,November:11,Dec:12,December:12};
+      function lastSeenScore(actor) {
+        const v = actor.lastSeen;
+        if (!v) return 0;
+        const m = String(v).match(/([A-Za-z]+)\.?\s+(20\d{2})/);
+        if (m && MONTH_RANK[m[1]]) return parseInt(m[2], 10) * 12 + MONTH_RANK[m[1]];
+        const y = String(v).match(/(20\d{2})/);
+        if (y) return parseInt(y[1], 10) * 12;
+        return 0;
+      }
+
+      function sortComparator(a, b) {
+        switch (sortBy) {
+          case 'incidents_asc': return a.incidents - b.incidents;
+          case 'name_asc': return a.name.localeCompare(b.name);
+          case 'name_desc': return b.name.localeCompare(a.name);
+          case 'lastseen_desc': return lastSeenScore(b) - lastSeenScore(a) || b.incidents - a.incidents;
+          case 'soph_desc': {
+            const rank = { High: 3, Mid: 2, Low: 1, Unknown: 0 };
+            return (rank[b.sophistication] || 0) - (rank[a.sophistication] || 0) || b.incidents - a.incidents;
+          }
+          case 'incidents_desc':
+          default: return b.incidents - a.incidents;
+        }
+      }
+
+      // Filtered + sorted copy (chart view & export)
+      function getFilteredAndSortedActors() {
+        return allActors.filter(matchActor).sort(sortComparator);
+      }
+
+      // ---- Incremental (paginated) rendering — only build what is needed ----
+      function renderNextBatch() {
+        const frag = document.createDocumentFragment();
+        const end = Math.min(renderedActors + RENDER_BATCH, filteredActors.length);
+        for (let i = renderedActors; i < end; i++) {
+          frag.appendChild(createActorCard(filteredActors[i]));
+        }
+        actorsGridEl.appendChild(frag);
+        renderedActors = end;
+        updateLoadMore();
+      }
+
+      function updateLoadMore() {
+        const remaining = filteredActors.length - renderedActors;
+        loadMoreWrapEl.style.display = remaining > 0 ? 'flex' : 'none';
+        if (remaining > 0) {
+          loadMoreBtnEl.textContent = 'Load more actors (' + remaining.toLocaleString() + ' remaining)';
+        }
+        loadStatusEl.textContent = filteredActors.length
+          ? ('Showing ' + renderedActors.toLocaleString() + ' of ' + filteredActors.length.toLocaleString())
+          : '';
+      }
+
+      // Recompute filter + sort, then render only the first batch
+      function renderGrid() {
+        filteredActors = allActors.filter(matchActor).sort(sortComparator);
+        renderedActors = 0;
+        actorsGridEl.innerHTML = '';
+        resultsCountEl.textContent = filteredActors.length.toLocaleString() + ' results found';
+        renderNextBatch();
+      }
+
+      // Auto-append further batches as the user scrolls toward the end
+      function setupInfiniteScroll() {
+        if (!('IntersectionObserver' in window)) return;
+        const io = new IntersectionObserver((entries) => {
+          if (entries[0].isIntersecting && renderedActors < filteredActors.length) {
+            renderNextBatch();
+          }
+        }, { rootMargin: '300px' });
+        io.observe(loadSentinelEl);
+      }
+
+      // Render actor card
+      function createActorCard(actor) {
+        const card = document.createElement('div');
+        card.className = `actor-card ${actor.sophistication.toLowerCase()}`;
+        // Recent = within the last 12 months of the newest activity present in the
+        // dataset. Derived from the data so it cannot silently go stale.
+        const score = lastSeenScore(actor);
+        if (score && LATEST_SCORE && score >= LATEST_SCORE - 11) {
+          card.classList.add('recent-hot');
+          const yr = (String(actor.lastSeen || '').match(/(20\d{2})/) || [])[1] || '';
+          card.setAttribute('data-recent', yr ? '\u26a1 Active in ' + yr : '\u26a1 Recent activity');
+        }
+
+        const headerHtml = `
+          <div class="actor-card-header">
+            <div class="actor-card-header-top">
+              <h2>${escapeHtml(actor.name)}</h2>
+              <div class="actor-incidents">
+                <p class="count">${actor.incidents}</p>
+                <p class="label">Incidents</p>
+              </div>
+            </div>
+            <div class="actor-card-header-badges">
+              <span class="actor-sophistication">${escapeHtml(actor.sophistication)} Sophistication</span>
+              <span class="status-badge s-${(actor.status||'Tracked').toLowerCase().replace(/[^a-z]/g,'')}">${escapeHtml(actor.status||'Tracked')}</span>
+            </div>
+          </div>
+        `;
+
+        const bodyHtml = `
+          <div class="actor-card-body">
+            <div>
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2h8a2 2 0 002-2v-1a2 2 0 012-2h1.945M7.881 4.042A8.024 8.024 0 0112 3a8.024 8.024 0 014.119 1.042m-8.238 7.018a5 5 0 006.316 0" />
+              </svg>
+              <span class="label">Origin:</span>
+              <span class="value">${escapeHtml(actor.origin)}</span>
+            </div>
+            <div>
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+              </svg>
+              <span class="label">Type:</span>
+              <span class="value">${escapeHtml(actor.type)}</span>
+            </div>
+            ${actor.targets ? `
+            <div>
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8a4 4 0 100 8 4 4 0 000-8zM12 2v2m0 16v2m10-10h-2M4 12H2" />
+              </svg>
+              <span class="label">Targets:</span>
+              <span class="value">${escapeHtml(actor.targets)}</span>
+            </div>` : ''}
+            ${actor.firstSeen ? `
+            <div>
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+              <span class="label">First seen:</span>
+              <span class="value">${escapeHtml(actor.firstSeen)}</span>
+            </div>` : ''}
+            ${actor.lastSeen ? `
+            <div>
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+              </svg>
+              <span class="label">Last seen:</span>
+              <span class="value">${escapeHtml(actor.lastSeen)}</span>
+              <span class="last-seen-chip${actor.lastSeenPrecision === 'estimated' ? ' est' : ''}">${actor.lastSeenPrecision === 'estimated' ? 'Est.' : 'Verified'}</span>
+            </div>` : ''}
+            <div class="intel-hint">View full intel profile →</div>
+          </div>
+        `;
+
+        const aliasesHtml = `
+          <div class="actor-card-footer">
+            <h4>Aliases (${actor.aliases.length})</h4>
+            <div class="aliases-container">
+              <div class="aliases">
+                ${actor.aliases.map(alias => `<span class="alias">${escapeHtml(alias)}</span>`).join('')}
+              </div>
+            </div>
+          </div>
+        `;
+
+        card.innerHTML = headerHtml + bodyHtml + aliasesHtml;
+        card.classList.add('clickable');
+        card.setAttribute('tabindex', '0');
+        card.setAttribute('role', 'button');
+        card.setAttribute('aria-label', 'View intelligence profile for ' + actor.name);
+        card.addEventListener('click', () => openDetail(actor));
+        card.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openDetail(actor); }
+        });
+        return card;
+      }
+
+      // Escape HTML to prevent XSS
+      function escapeHtml(text) {
+        const div = document.createElement('div');
+        div.textContent = text;
+        return div.innerHTML;
+      }
+
+      // Escape for a double-quoted HTML attribute. escapeHtml() does not touch
+      // quotes, which is exactly what broke the old inline onclick handlers.
+      function escapeAttr(text) {
+        return String(text == null ? '' : text)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+
+      // Render chart view
+      function renderChartView(actors) {
+        const dataByCountry = new Map();
+
+        actors.forEach(actor => {
+          const country = actor.origin || 'Unknown';
+          if (!dataByCountry.has(country)) {
+            dataByCountry.set(country, { totalIncidents: 0, actorCount: 0 });
+          }
+          const current = dataByCountry.get(country);
+          current.totalIncidents += actor.incidents;
+          current.actorCount += 1;
+        });
+
+        const chartData = Array.from(dataByCountry.entries())
+          .map(([name, data]) => ({ name, ...data }))
+          .sort((a, b) => b.totalIncidents - a.totalIncidents);
+
+        const maxIncidents = Math.max(...chartData.map(d => d.totalIncidents), 1);
+
+        const tableHtml = `
+          <h3>Threat Origins by Incident Volume</h3>
+          <div class="chart-wrapper">
+            <table class="chart-table">
+              <thead>
+                <tr>
+                  <th>Country</th>
+                  <th>Actor Groups</th>
+                  <th>Total Incidents</th>
+                  <th>Incident Volume</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${chartData.map(row => `
+                  <tr data-origin="${escapeAttr(row.name)}" tabindex="0" role="button" aria-label="Filter by origin ${escapeAttr(row.name)}">
+                    <td>${escapeHtml(row.name)}</td>
+                    <td>${row.actorCount}</td>
+                    <td>${row.totalIncidents}</td>
+                    <td style="width: 40%;">
+                      <div class="incident-bar" style="width: ${(row.totalIncidents / maxIncidents) * 100}%;"></div>
+                    </td>
+                  </tr>
+                `).join('')}
+              </tbody>
+            </table>
+          </div>
+        `;
+
+        chartContainerEl.innerHTML = tableHtml;
+      }
+
+      // Select country from chart
+      function selectCountry(country) {
+        selectedOrigin = country;
+        originSelect.value = country;
+        setViewMode('grid');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      // Chart rows are wired by delegation, never by inline handlers, so an origin
+      // name containing a quote can never break the generated JavaScript.
+      function setupChartDelegation() {
+        chartContainerEl.addEventListener('click', (e) => {
+          const tr = e.target.closest('tr[data-origin]');
+          if (tr) selectCountry(tr.getAttribute('data-origin'));
+        });
+        chartContainerEl.addEventListener('keydown', (e) => {
+          if (e.key !== 'Enter' && e.key !== ' ') return;
+          const tr = e.target.closest('tr[data-origin]');
+          if (tr) { e.preventDefault(); selectCountry(tr.getAttribute('data-origin')); }
+        });
+      }
+
+      // Update UI
+      function updateUI() {
+        // Abort UI updates if the data payload failed to load — preserves the error message
+        if (!allActors || allActors.length === 0) return;
+        if (viewMode === 'grid') {
+          renderGrid();
+        } else {
+          const fa = allActors.filter(matchActor).sort(sortComparator);
+          resultsCountEl.textContent = fa.length.toLocaleString() + ' results found';
+          loadMoreWrapEl.style.display = 'none';
+          renderChartView(fa);
+        }
+      }
+
+      // Set view mode
+      function setViewMode(mode) {
+        viewMode = mode;
+        if (mode === 'grid') {
+          gridViewBtn.classList.add('active');
+          chartViewBtn.classList.remove('active');
+          actorsGridEl.style.display = 'grid';
+          chartContainerEl.style.display = 'none';
+        } else {
+          gridViewBtn.classList.remove('active');
+          chartViewBtn.classList.add('active');
+          actorsGridEl.style.display = 'none';
+          chartContainerEl.style.display = 'block';
+        }
+        updateUI();
+      }
+
+      // Update stats
+      function updateStats() {
+        totalActorsEl.textContent = allActors.length.toLocaleString();
+        const totalIncidents = allActors.reduce((sum, actor) => sum + actor.incidents, 0);
+        totalIncidentsEl.textContent = totalIncidents.toLocaleString();
+        const activeEl = document.getElementById('activeGroups');
+        const highEl = document.getElementById('highSeverity');
+        if (activeEl) activeEl.textContent = allActors.filter(a => a.status === 'Active' || a.status === 'Highly Active').length.toLocaleString();
+        if (highEl) highEl.textContent = allActors.filter(a => a.sophistication === 'High').length.toLocaleString();
+        const verifiedCount = allActors.filter(a => a.lastSeenPrecision === 'verified').length;
+        const vb = document.getElementById('verifiedBadge');
+        if (vb) vb.textContent = verifiedCount.toLocaleString() + ' verified Last Seen dates';
+      }
+
+      // ----- Quick filter chips (hero banner) -----
+      function setupQuickFilters() {
+        const wrap = document.getElementById('quickFilters');
+        if (!wrap) return;
+        wrap.addEventListener('click', (e) => {
+          const btn = e.target.closest('.qf-btn');
+          if (!btn) return;
+          wrap.querySelectorAll('.qf-btn').forEach(b => b.classList.remove('active'));
+          // Every quick filter maps onto a visible control so the user can
+          // always see what is applied, adjust it, or clear it.
+          const qf = btn.dataset.qf;
+          searchInput.value = '';
+          searchTerm = '';
+          selectedOrigin = '';
+          selectedType = '';
+          selectedSophistication = '';
+          selectedStatus = '';
+          selectedYear = '';
+          selectedPrecision = '';
+          originSelect.value = '';
+          typeSelect.value = '';
+          sophisticationSelect.value = '';
+          statusSelect.value = '';
+          if (yearSelect) yearSelect.value = '';
+          if (precisionSelect) precisionSelect.value = '';
+          sortBy = 'incidents_desc';
+          sortSelect.value = 'incidents_desc';
+          if (qf === 'recent') {
+            if (yearSelect && LATEST_YEAR) {
+              selectedYear = LATEST_YEAR;
+              yearSelect.value = LATEST_YEAR;
+            }
+            sortBy = 'lastseen_desc';
+            sortSelect.value = 'lastseen_desc';
+            btn.classList.add('active');
+          } else if (qf === 'high') {
+            selectedSophistication = 'High';
+            sophisticationSelect.value = 'High';
+            btn.classList.add('active');
+          } else if (qf === 'ransomware') {
+            selectedType = 'Ransomware Gang';
+            typeSelect.value = 'Ransomware Gang';
+            btn.classList.add('active');
+          } else if (qf === 'apt') {
+            selectedType = 'APT';
+            typeSelect.value = 'APT';
+            btn.classList.add('active');
+          }
+          updateUI();
+        });
+      }
+
+      // Event listeners
+      let searchDebounce;
+      searchInput.addEventListener('input', (e) => {
+        searchTerm = e.target.value;
+        clearTimeout(searchDebounce);
+        searchDebounce = setTimeout(updateUI, 120);
+      });
+
+      originSelect.addEventListener('change', (e) => {
+        selectedOrigin = e.target.value;
+        updateUI();
+      });
+
+      typeSelect.addEventListener('change', (e) => {
+        selectedType = e.target.value;
+        updateUI();
+      });
+
+      sophisticationSelect.addEventListener('change', (e) => {
+        selectedSophistication = e.target.value;
+        updateUI();
+      });
+
+      statusSelect.addEventListener('change', (e) => {
+        selectedStatus = e.target.value;
+        updateUI();
+      });
+
+      if (yearSelect) yearSelect.addEventListener('change', (e) => {
+        selectedYear = e.target.value;
+        updateUI();
+      });
+
+      if (precisionSelect) precisionSelect.addEventListener('change', (e) => {
+        selectedPrecision = e.target.value;
+        updateUI();
+      });
+
+      sortSelect.addEventListener('change', (e) => {
+        sortBy = e.target.value;
+        updateUI();
+      });
+
+      // Bootstrap: load decoupled intelligence data, then render once
+      async function boot() {
+        try {
+          const res = await fetch('intel-data.json', { cache: 'no-cache' });
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          allActors = await res.json();
+        LATEST_SCORE = allActors.reduce((m, a) => Math.max(m, lastSeenScore(a)), 0);
+        } catch (err) {
+          actorsGridEl.innerHTML = '<div style="padding:48px 16px;color:var(--text-secondary);grid-column:1/-1;text-align:center">' +
+            '<strong style="color:var(--text-primary)">Could not load intelligence data.</strong><br>' +
+            'Ensure <code>intel-data.json</code> is uploaded to the same folder as this page.<br>' +
+            '<span style="font-size:12px;opacity:.7">(' + (err && err.message ? err.message : 'fetch error') + ')</span></div>';
+          resultsCountEl.textContent = 'Data unavailable';
+          return;
+        }
+        initFilters();
+        setupChartDelegation();
+        updateStats();
+        setupInfiniteScroll();
+        setupQuickFilters();
+        updateUI();
+      }
+      boot();
+    </script>
+</body>
+</html>
