@@ -96,12 +96,12 @@ log.append('hero badges')
 # ---------- 5. meta descriptions ----------
 META = ('A curated, continuously-updated intelligence platform tracking ' + fmt(N) +
         ' global cyber threat actors, including ransomware gangs, nation-state APTs and e-crime groups, '
-        'with severity, origin, target sectors, notable campaigns and cited research sources. By Joe Shenouda.')
+        'with severity, origin, target sectors, notable campaigns and cited research sources. By Joseph Shenouda.')
 html = block(html, '<meta name="description" content="', '"/>', META, 'meta description')
 OG = ('Track ' + fmt(N) + ' global cyber threat actors including ransomware, nation-state APTs and e-crime, '
-      'with live severity, targets, notable campaigns and cited sources. By Joe Shenouda.')
+      'with live severity, targets, notable campaigns and cited sources. By Joseph Shenouda.')
 html = block(html, '<meta property="og:description" content="', '"/>', OG, 'og description')
-TW = ('Track ' + fmt(N) + ' global cyber threat actors with live severity, targets and notable campaigns. By Joe Shenouda.')
+TW = ('Track ' + fmt(N) + ' global cyber threat actors with live severity, targets and notable campaigns. By Joseph Shenouda.')
 html = block(html, '<meta name="twitter:description" content="', '"/>', TW, 'twitter description')
 log.append('meta descriptions')
 

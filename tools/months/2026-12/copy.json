@@ -1,0 +1,11 @@
+{
+ "status_pill": "Intel refreshed monthly",
+ "month_title": "December 2026 Refresh",
+ "whats_new": "✨ <strong>What's new:</strong> 26 new operations added, including 2027 Dataleaks, MedusaLocker, PayoutsKing, Pear, WhiteArmor, The Cabal and Emperador, with all ransomware counts rebuilt from the public breach tracker, and this month's takedowns and sanctions folded into the Akira, Chaos, Qilin, The Gentlemen, StormBamboo and Shahid Kaveh profiles. <strong>{WITH_SRC} profiles now link their research sources directly.</strong>",
+ "hero_paragraph": "<strong>{N} threat actors</strong> across {TYPES} actor types and {ORIGINS} origins, carrying {INC} tracked incidents. This month 26 operations were added, 26 existing profiles were re-based on the public breach tracker, and this month's enforcement actions were folded in: Akira and Chaos are now marked <strong>Disrupted</strong> after Operations Dystopia and Checkmate, while Qilin, The Gentlemen and N0n kept climbing. Every one of the {N} profiles links straight to the reporting it was built from.",
+ "meta_description": "Track {N} global cyber threat actors including ransomware gangs, nation-state APTs and e-crime groups, with severity, targets, campaigns and cited sources.",
+ "og_description": "Track {N} cyber threat actors including ransomware, nation-state APTs and e-crime, with severity, targets, campaigns and sources.",
+ "twitter_description": "Track {N} cyber threat actors including ransomware, nation-state APTs and e-crime, with severity, targets, campaigns and sources.",
+ "cutoff_short": "Dec-2026",
+ "previous_cutoff_short": "Nov-2026"
+}
