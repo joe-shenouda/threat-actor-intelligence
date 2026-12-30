@@ -21,8 +21,29 @@ GATES (hard failures unless listed as a warning):
 Run from the project root:  python tools/validate_nov2026.py
 """
 import io, json, os, re, sys, collections
+from html.parser import HTMLParser
 
 sys.stdout.reconfigure(encoding="utf-8")
+class _VisibleText(HTMLParser):
+    """Collect text outside script and style elements without regex tag stripping."""
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.parts = []
+        self.skip = 0
+
+    def handle_starttag(self, tag, attrs):
+        if tag.lower() in ("script", "style"):
+            self.skip += 1
+
+    def handle_endtag(self, tag):
+        if tag.lower() in ("script", "style") and self.skip:
+            self.skip -= 1
+
+    def handle_data(self, data):
+        if not self.skip:
+            self.parts.append(data)
+
+
 DATA = "intel-data.json"
 
 actors = json.load(open(DATA, encoding="utf-8"))
@@ -262,7 +283,9 @@ if page:
     n_dec = len(re.findall(r"(?:November|December) 2026 Refresh", page))
     if n_dec != 1:
         errors.append("index.html carries %d dated 'Month 2026 Refresh' notices; exactly one is allowed" % n_dec)
-    visible = re.sub(r"<script\b[^>]*>[\s\S]*?</script\s*>|<style\b[^>]*>[\s\S]*?</style\s*>", " ", page, flags=re.IGNORECASE)
+    parser = _VisibleText()
+    parser.feed(page)
+    visible = " ".join(parser.parts)
     months = re.findall(r"\b(?:November|December)\b", visible)
     if len(months) != 1:
         errors.append("index.html visible copy mentions November/December %d times; the update month must appear once (hero heading only)" % len(months))
