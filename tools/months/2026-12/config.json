@@ -1,0 +1,18 @@
+{
+ "month": "2026-12",
+ "month_title": "December 2026 Refresh",
+ "new_actors": "tools/new_actors_dec2026.json",
+ "updates_existing": "tools/updates_existing_dec2026.json",
+ "tracker_evidence": "tools/tracker_evidence_dec2026.json",
+ "tracker_skip": [
+  "leakeddata",
+  "babuk2",
+  "meow",
+  "hive"
+ ],
+ "tracker_manual": {
+  "monti": "Monti Gang"
+ },
+ "prune_ledger": "tools/dead_urls.json",
+ "copy": "tools/months/2026-12/copy.json"
+}

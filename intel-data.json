@@ -923,7 +923,6 @@
     "sources": [
       "https://attack.mitre.org/groups/G0045/",
       "https://krypt3ia.wordpress.com/2026/06/11/threat-intelligence-report-apt10-funky-flagpole-menupass-stone-panda/",
-      "https://atlas.brandefense.io/threat-actors-database/apt10",
       "https://www.crowdstrike.com/en-us/blog/two-birds-one-stone-panda/"
     ]
   },
@@ -3163,7 +3162,6 @@
     "firstSeen": "2017",
     "targets": "Government and intelligence personnel, journalists and NGOs across the Middle East, South Asia and Africa",
     "sources": [
-      "https://atlas.brandefense.io/threat-actors-database/bahamut",
       "https://mallory.ai/actors/019abb75-d1cf-7c08-8cd4-c324f4cce478"
     ]
   },
@@ -5554,7 +5552,6 @@
     "firstSeen": "Nov 2018",
     "sources": [
       "https://secureresearch.com/threat-actors/gold-dupont.html",
-      "https://atlas.brandefense.io/threat-actors-database/gold-dupont",
       "https://ransomwarewire.com/articles/ransomexx-enterprise-ransomware-group-profile-2026/",
       "https://www.galaxywarden.com/blog/threat/ransomexx"
     ],
@@ -5650,8 +5647,7 @@
     "firstSeen": "Jan 2016",
     "sources": [
       "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=Opera1er",
-      "https://www.group-ib.com/blog/money-mules/",
-      "https://atlas.brandefense.io/threat-actors-database/opera1er"
+      "https://www.group-ib.com/blog/money-mules/"
     ]
   },
   {
@@ -5962,8 +5958,7 @@
     "sources": [
       "https://blog.talosintelligence.com/highlighting-ta866-asylum-ambuscade/",
       "https://www.proofpoint.com/us/blog/threat-insight/operation-endgame-quakes-rhadamanthys",
-      "https://secureresearch.com/threat-actors/ta866.html",
-      "https://atlas.brandefense.io/threat-actors-database/asylum-ambuscade"
+      "https://secureresearch.com/threat-actors/ta866.html"
     ]
   },
   {
@@ -6224,8 +6219,7 @@
     "firstSeen": "Dec 2019",
     "sources": [
       "https://secureresearch.com/threat-actors/viking-spider.html",
-      "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=Viking%20Spider",
-      "https://atlas.brandefense.io/threat-actors-database/viking-spider"
+      "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=Viking%20Spider"
     ]
   },
   {
@@ -6802,8 +6796,7 @@
     "firstSeen": "Jan 2018",
     "sources": [
       "https://secureresearch.com/threat-actors/anthropoid-spider.html",
-      "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=EmpireMonkey%2C%20CobaltGoblin",
-      "https://atlas.brandefense.io/threat-actors-database/empiremonkey"
+      "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=EmpireMonkey%2C%20CobaltGoblin"
     ]
   },
   {
@@ -7132,7 +7125,6 @@
     "targets": "Technology and IT organisations, including cryptocurrency-sector companies in Western markets",
     "firstSeen": "Jan 2012",
     "sources": [
-      "https://atlas.brandefense.io/threat-actors-database/dev-0215",
       "https://atlas.brandefense.io/threat-actors-database/pearl-sleet",
       "https://learn.microsoft.com/en-us/defender-xdr/microsoft-threat-actor-naming"
     ]
@@ -10960,8 +10952,7 @@
     "lastSeenPrecision": "verified",
     "targets": "Finance and other targeted organisations in Europe and Central America (ATLAS maps three countries including the UK and Austria)",
     "sources": [
-      "https://www.microsoft.com/security/blog/2022/07/27/untangling-knotweed-european-private-sector-offensive-actor-using-0-day-exploits",
-      "https://atlas.brandefense.io/threat-actors-database/knotweed"
+      "https://www.microsoft.com/security/blog/2022/07/27/untangling-knotweed-european-private-sector-offensive-actor-using-0-day-exploits"
     ],
     "firstSeen": "2022"
   },
@@ -12506,8 +12497,7 @@
     "targets": "Journalists, political opposition figures, NGO workers and civil society (Europe, North America, Middle East)",
     "firstSeen": "2021",
     "sources": [
-      "https://www.securitystudies.info/cyber/actors/carmine-tsunami/",
-      "https://atlas.brandefense.io/threat-actors-database/quadream"
+      "https://www.securitystudies.info/cyber/actors/carmine-tsunami/"
     ]
   },
   {

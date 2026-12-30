@@ -1,0 +1,11 @@
+{
+ "month": "YYYY-MM",
+ "month_title": "Month YYYY Refresh",
+ "new_actors": "tools/months/YYYY-MM/new_actors.json",
+ "updates_existing": "tools/months/YYYY-MM/updates_existing.json",
+ "tracker_evidence": "tools/months/YYYY-MM/tracker_evidence.json",
+ "tracker_skip": [],
+ "tracker_manual": {},
+ "prune_ledger": "tools/dead_urls.json",
+ "copy": "tools/months/YYYY-MM/copy.json"
+}

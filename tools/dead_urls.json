@@ -32,7 +32,17 @@
   "https://www.theguardian.com/technology/2015/jul/20/ashley-madison-hack-attack-fraud",
   "https://www.trendmicro.com/content/dam/trendmicro/global/en/research/23/what-socs-need-to-know-about-water-dybbuk-a-bec-actor-using-criminal-open-source-toolkits/iocs-what-socs-need-to-know-about-water-dybbuk-a-bec-actor-using-criminal-open-source-toolkits.txt",
   "https://www.vice.com/en/article/inside-lizard-squad-twitter-psn-xbox-ddos-attack/",
-  "https://www.welivesecurity.com/2021/12/09/moustachedbouncer-cyberespionage-campaigns-against-belarusian-diplomatic-entities/"
+  "https://www.welivesecurity.com/2021/12/09/moustachedbouncer-cyberespionage-campaigns-against-belarusian-diplomatic-entities/",
+  "https://atlas.brandefense.io/threat-actors-database/apt10",
+  "https://atlas.brandefense.io/threat-actors-database/asylum-ambuscade",
+  "https://atlas.brandefense.io/threat-actors-database/bahamut",
+  "https://atlas.brandefense.io/threat-actors-database/dev-0215",
+  "https://atlas.brandefense.io/threat-actors-database/empiremonkey",
+  "https://atlas.brandefense.io/threat-actors-database/gold-dupont",
+  "https://atlas.brandefense.io/threat-actors-database/knotweed",
+  "https://atlas.brandefense.io/threat-actors-database/opera1er",
+  "https://atlas.brandefense.io/threat-actors-database/quadream",
+  "https://atlas.brandefense.io/threat-actors-database/viking-spider"
  ],
  "count": 33
 }

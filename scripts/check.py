@@ -46,9 +46,9 @@ def main():
     check("Also published on shenouda.nl" in html and "All 213 projects" in html, "shenouda.nl footer present")
     check("<script type=\"application/ld+json\">" in html, "JSON-LD block present")
 
-    proc = subprocess.run([sys.executable, str(ROOT / "tools" / "validate_dec2026.py")],
+    proc = subprocess.run([sys.executable, str(ROOT / "tools" / "validate_month.py")],
                           cwd=str(ROOT), capture_output=True, text=True, timeout=180)
-    check(proc.returncode == 0, "tools/validate_dec2026.py exits 0")
+    check(proc.returncode == 0, "tools/validate_month.py exits 0")
     if proc.returncode != 0:
         print(proc.stdout[-800:])
         print(proc.stderr[-400:])
