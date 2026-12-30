@@ -262,7 +262,7 @@ if page:
     n_dec = len(re.findall(r"(?:November|December) 2026 Refresh", page))
     if n_dec != 1:
         errors.append("index.html carries %d dated 'Month 2026 Refresh' notices; exactly one is allowed" % n_dec)
-    visible = re.sub(r"<script[\s\S]*?</script>|<style[\s\S]*?</style>", " ", page)
+    visible = re.sub(r"<script[\s\S]*?</script>|<style[\s\S]*?</style>", " ", page, flags=re.IGNORECASE)
     months = re.findall(r"\b(?:November|December)\b", visible)
     if len(months) != 1:
         errors.append("index.html visible copy mentions November/December %d times; the update month must appear once (hero heading only)" % len(months))
